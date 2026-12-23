@@ -1,0 +1,152 @@
+{
+ "vaardigheden": [
+  {
+   "naam": "Chronologie en periodisering",
+   "wat": "Je zet gebeurtenissen in de juiste volgorde en plaatst ze in een tijdvak of periode. Een indeling in periodes is door mensen bedacht: ze hangt af van de vraag die je stelt en van je standpunt. De indeling Oudheid, Middeleeuwen en Nieuwe Tijd past bijvoorbeeld vooral bij de westerse geschiedenis.",
+   "stappen": [
+    "Zoek per gebeurtenis een houvast: jaartal, persoon of kenmerkend aspect.",
+    "Bepaal eerst de vroegste en de laatste gebeurtenis.",
+    "Vul de rest in met oorzaak en gevolg: wat moest er eerst gebeuren?",
+    "Controleer of je alle nummers precies één keer hebt gebruikt."
+   ],
+   "zin": "De juiste volgorde is ..., want ... moest eerst gebeuren voordat ... mogelijk werd.",
+   "fout": "Je raadt op gevoel en vergeet te controleren of een gevolg niet vóór zijn oorzaak staat.",
+   "oefening": {
+    "bron": "",
+    "q": "Zet de volgende gebeurtenissen in de juiste volgorde, van vroeger naar later: 1 vrouwen krijgen in Nederland actief kiesrecht; 2 Thorbeckes grondwet voert ministeriële verantwoordelijkheid in; 3 de Bataafse Republiek ontstaat; 4 de Duitse bezetter schakelt het parlement uit; 5 Kuyper richt de ARP op.",
+    "punten": 2,
+    "model": "De juiste volgorde is 3 (1795), 2 (1848), 5 (1879), 1 (1919), 4 (1940). Geheel juist: 2 punten. Als na het weglaten van één gebeurtenis de rest goed staat: 1 punt."
+   }
+  },
+  {
+   "naam": "Oorzaak en gevolg",
+   "wat": "Je verklaart waarom iets gebeurde en wat eruit voortkwam. Oorzaken verschillen: een aanleiding is de laatste druppel, een structurele oorzaak werkt lang door en een incidentele is eenmalig. Let ook op direct of indirect, bedoeld of onbedoeld, en op politiek, economisch, sociaal of cultureel.",
+   "stappen": [
+    "Onderstreep welk soort oorzaak of gevolg de vraag wil.",
+    "Noem de oorzaak zo concreet mogelijk.",
+    "Schrijf de tussenstap op met daardoor of waardoor.",
+    "Eindig met het gevolg dat in de vraag staat.",
+    "Controleer of het soort klopt, bijvoorbeeld economisch of politiek."
+   ],
+   "zin": "Een ... oorzaak is dat ..., waardoor ..., met als gevolg dat ...",
+   "fout": "Je noemt twee losse feiten zonder uit te leggen hoe het ene tot het andere leidde.",
+   "oefening": {
+    "bron": "Uit een brief van textielbaas Gerrit Holterman uit Enschede aan zijn broer, 12 maart 1889 (fictief): Sinds de nieuwe stoommachine draait, heb ik minder geschoolde wevers nodig. De lonen konden omlaag en de winst steeg. Maar nu vergaderen de arbeiders elke zaterdag in een zaaltje achter de herberg. Ze willen een vakbond en zelfs stemrecht. Dat had ik niet voorzien toen ik de machine bestelde.",
+    "q": "Toon met de bron aan dat de aanschaf van de stoommachine een bedoeld economisch gevolg en een onbedoeld politiek of sociaal gevolg had.",
+    "punten": 2,
+    "model": "Bedoeld economisch gevolg: door de machine waren minder geschoolde wevers nodig, waardoor de loonkosten daalden en de winst steeg (1 punt). Onbedoeld gevolg: arbeiders gingen zich organiseren en eisten een vakbond en stemrecht; Holterman schrijft dat hij dat niet had voorzien (1 punt)."
+   }
+  },
+  {
+   "naam": "Continuïteit en verandering",
+   "wat": "Je vergelijkt twee momenten en laat zien wat hetzelfde bleef en wat anders werd. Verandering kan snel gaan, zoals bij een revolutie, of langzaam. Vaak bestaan oud en nieuw naast elkaar in dezelfde tijd.",
+   "stappen": [
+    "Schrijf de twee momenten op die je vergelijkt.",
+    "Kies één punt van vergelijking, bijvoorbeeld kiesrecht.",
+    "Beschrijf de situatie op beide momenten.",
+    "Trek de conclusie en gebruik het woord continuïteit of verandering."
+   ],
+   "zin": "In ... was ..., terwijl in ...; dat is een verandering omdat ... Er is ook continuïteit, want ... bleef ...",
+   "fout": "Je beschrijft maar één moment, waardoor er geen vergelijking is en dus geen continuïteit of verandering blijkt.",
+   "oefening": {
+    "bron": "Uit het dagboek van dienstbode Neeltje Vos in Leiden, 5 juli 1922 (fictief): Vandaag heb ik voor het eerst gestemd voor de Tweede Kamer. Moeder had dat nooit gedacht. In het lokaal stond ik in dezelfde rij als mijnheer. Thuis was alles weer gewoon: ik diende het eten op, mijnheer las de krant voor en niemand vroeg wat ik van de uitslag dacht.",
+    "q": "Noem een verandering en een continuïteit in de positie van vrouwen die uit de bron blijken.",
+    "punten": 2,
+    "model": "Verandering: Neeltje mag voor het eerst stemmen, terwijl vrouwen vóór 1919 geen actief kiesrecht hadden (1 punt). Continuïteit: in het dagelijks leven bleef zij ondergeschikt, want zij dient het eten op en niemand vraagt naar haar mening (1 punt)."
+   }
+  },
+  {
+   "naam": "Betrouwbaarheid van bronnen",
+   "wat": "Je beoordeelt of je kunt geloven wat een bron zegt over een bepaald onderwerp. Dat hangt af van de maker, het doel, het publiek en de afstand in tijd en plaats. Een bron is nooit in het algemeen betrouwbaar, alleen voor een bepaalde vraag.",
+   "stappen": [
+    "Lees waarvoor de bron betrouwbaar moet zijn.",
+    "Bekijk maker, datum, soort bron, doel en publiek.",
+    "Kies een argument dat bij deze bron past.",
+    "Leg uit of dit de informatie geloofwaardiger maakt of juist minder.",
+    "Sluit af met een duidelijke conclusie."
+   ],
+   "zin": "De bron is wel/niet betrouwbaar voor een onderzoek naar ..., omdat de maker ..., waardoor de informatie ...",
+   "fout": "Je schrijft alleen dat de maker erbij was, maar legt niet uit wat dat betekent voor de geloofwaardigheid.",
+   "oefening": {
+    "bron": "Uit een jaarverslag van fabrieksdirecteur Willem Brandsma voor zijn aandeelhouders, januari 1875 (fictief): Onze arbeiders zijn tevreden en gezond. De werkdag is stevig, maar niemand klaagt. In de spinzaal is de lucht dankzij twee nieuwe ramen uitstekend. Bezoekers prijzen de orde. Ik zie daarom geen enkele reden om geld uit te geven aan kortere werktijden of duurdere veiligheidsmaatregelen.",
+    "q": "Beredeneer met een argument over de maker of het doel waarom deze bron minder betrouwbaar is voor een onderzoek naar arbeidsomstandigheden rond 1875.",
+    "punten": 2,
+    "model": "De maker is directeur en wil zijn aandeelhouders overtuigen dat het goed gaat en dat extra uitgaven niet nodig zijn (1 punt). Hij heeft er dus belang bij klachten en slechte omstandigheden weg te laten, waardoor zijn beeld waarschijnlijk te gunstig is (1 punt)."
+   }
+  },
+  {
+   "naam": "Representativiteit en bruikbaarheid",
+   "wat": "Representatief betekent dat een bron of voorbeeld geldt voor een grotere groep. Bruikbaar betekent dat een bron informatie geeft die bij je onderzoeksvraag past. Een bron kan dus eenzijdig en toch heel bruikbaar zijn, bijvoorbeeld als je juist die mening onderzoekt.",
+   "stappen": [
+    "Schrijf de onderzoeksvraag of de grotere groep op.",
+    "Representatief: is de maker of het geval gewoon voor die groep?",
+    "Bruikbaar: welk stukje informatie beantwoordt de vraag?",
+    "Haal bewijs uit de bron of de bijschriften.",
+    "Trek een conclusie over precies deze vraag."
+   ],
+   "zin": "De bron is wel/niet representatief voor ..., omdat ...; hij is bruikbaar voor een onderzoek naar ..., want je leest dat ...",
+   "fout": "Je verwart representatief met betrouwbaar: een eerlijke bron kan nog steeds over een uitzondering gaan.",
+   "oefening": {
+    "bron": "Uit een interview met Truus Hermans, dochter van een Utrechtse arts, in een buurtblad van mei 1969 (fictief): Ik studeer sociologie en woon op kamers. Mijn vrienden en ik bezetten vorige week een zaal, omdat we willen meebeslissen. Naar de kerk ga ik niet meer. Mijn neven in het dorp vinden ons maar vreemd. Zij werken op de boerderij en zitten elke zondag gewoon naast hun ouders.",
+    "q": "Leg uit waarom de bron niet zonder meer representatief is voor Nederlandse jongeren in 1969, maar wel bruikbaar is voor een onderzoek naar democratisering.",
+    "punten": 2,
+    "model": "Niet representatief: Truus is een studerende artsendochter in de stad, terwijl veel jongeren niet studeerden; haar neven leven bijvoorbeeld heel anders (1 punt). Wel bruikbaar: zij vertelt dat studenten een zaal bezetten omdat ze willen meebeslissen, en dat laat het streven naar inspraak zien (1 punt)."
+   }
+  },
+  {
+   "naam": "Standplaatsgebondenheid",
+   "wat": "Iedereen kijkt naar de wereld vanuit een eigen plek: tijd, land, geloof, beroep en sociale positie kleuren wat je ziet en vindt. Dat geldt voor mensen uit het verleden, voor historici en ook voor jou. Standplaatsgebonden is niet hetzelfde als liegen.",
+   "stappen": [
+    "Zoek wie de maker is: tijd, plaats, groep en positie.",
+    "Noem de opvatting die uit de bron blijkt.",
+    "Verbind die twee met omdat.",
+    "Noem zo nodig hoe iemand met een andere standplaats zou oordelen."
+   ],
+   "zin": "De maker is ..., daardoor vindt hij of zij dat ...; dat blijkt uit ...",
+   "fout": "Je noemt wel de achtergrond van de maker, maar koppelt die niet aan een uitspraak in de bron.",
+   "oefening": {
+    "bron": "Uit een ingezonden brief van dominee Hendrik Terpstra in een Friese krant, 20 november 1878 (fictief): De nieuwe schoolwet treft ons hard. Christelijke ouders betalen belasting voor de openbare school en daarna nog eens voor de eigen school. Een kind zonder Bijbel opvoeden is als een schip zonder roer. Laat de overheid het recht van ouders eerbiedigen en onze scholen eerlijk behandelen.",
+    "q": "Leg uit dat het oordeel van Terpstra over de schoolwet standplaatsgebonden is. Gebruik de bron.",
+    "punten": 2,
+    "model": "Terpstra is predikant en hoort bij de orthodoxe protestanten, die onderwijs op grond van de Bijbel willen (1 punt). Daardoor ziet hij de wet als onrecht: hij vergelijkt een kind zonder Bijbel met een schip zonder roer en vindt dubbele betaling oneerlijk. Een liberaal kon dezelfde wet als verbetering van het onderwijs zien (1 punt voor koppeling met de bron)."
+   }
+  },
+  {
+   "naam": "Feiten, meningen en interpretatie",
+   "wat": "Een feit kun je controleren, een mening is een oordeel van iemand. Een interpretatie zit ertussen: een historicus legt feiten uit en verbindt ze, met argumenten. Daarom kunnen twee historici met dezelfde feiten tot verschillende verklaringen komen.",
+   "stappen": [
+    "Vraag je af: kan ik dit controleren met bronnen?",
+    "Zoek woorden die een oordeel verraden, zoals terecht of helaas.",
+    "Zoek verbanden of verklaringen: dat wijst op interpretatie.",
+    "Citeer kort en zeg erbij waarom het feit, mening of interpretatie is."
+   ],
+   "zin": "De uitspraak ... is een feit/mening/interpretatie, omdat ...",
+   "fout": "Je noemt een uitspraak een feit omdat je het ermee eens bent of omdat er een jaartal in staat.",
+   "oefening": {
+    "bron": "Uit een schoolboek van geschiedenisdocent Karel Wessels, 1996 (fictief): In 1917 werd het algemeen mannenkiesrecht ingevoerd. De politieke leiders sloten dit compromis vooral omdat de oorlog in Europa hen aan eenheid deed hechten. Het is een schande dat vrouwen daarbij nog niet zelf mochten stemmen. In 1919 kregen ook zij het actief kiesrecht.",
+    "q": "Haal uit de bron een feit, een mening en een interpretatie. Leg bij de interpretatie uit waarom het geen feit is.",
+    "punten": 3,
+    "model": "Feit: in 1917 werd het algemeen mannenkiesrecht ingevoerd, of in 1919 volgde actief vrouwenkiesrecht (1 punt). Mening: het is een schande dat vrouwen nog niet mochten stemmen (1 punt). Interpretatie: het compromis kwam vooral door de oorlog; dit is een verklaring waarbij de auteur één oorzaak het zwaarst laat wegen, en een andere historicus kan dat anders zien (1 punt)."
+   }
+  },
+  {
+   "naam": "Betekenis nu en waardeoordelen",
+   "wat": "Je legt uit wat het verleden betekent voor het heden: wat werkt nog door, wat herdenken we en waarom? Oordelen over vroeger hangen af van waarden, en die verschillen per tijd en groep. Je mag oordelen, als je argumenten geeft en laat zien welke waarde je gebruikt.",
+   "stappen": [
+    "Noem de gebeurtenis en wat die in haar eigen tijd betekende.",
+    "Leg uit welk spoor je nu nog ziet.",
+    "Benoem de waarde achter het oordeel, zoals gelijkheid of vrijheid.",
+    "Vergelijk met de waarden van toen.",
+    "Onderbouw je oordeel met een historisch argument."
+   ],
+   "zin": "... is nu nog van betekenis, omdat ...; het oordeel dat ... steunt op de waarde ..., terwijl men toen ... belangrijker vond.",
+   "fout": "Je oordeelt alleen met normen van nu en legt niet uit hoe mensen destijds dachten.",
+   "oefening": {
+    "bron": "Uit een toespraak van raadslid Samira de Wit bij een monument, 1 juli 2021 (fictief): In 1863 werd de slavernij in Suriname en op de Caribische eilanden bij wet afgeschaft. Eigenaren kregen geld, de vrijgemaakten niet. Velen moesten nog tien jaar onder contract werken. Wie gelijkheid serieus neemt, moet deze geschiedenis kennen. Daarom staan wij hier elk jaar samen stil.",
+    "q": "Leg uit welke waarde achter het oordeel van De Wit zit en waarom de afschaffing van de slavernij volgens haar nu nog betekenis heeft.",
+    "punten": 2,
+    "model": "De waarde is gelijkheid of rechtvaardigheid: zij wijst erop dat eigenaren wel geld kregen en vrijgemaakten niet (1 punt). Volgens haar heeft deze geschiedenis nu betekenis, omdat je haar moet kennen om gelijkheid serieus te nemen; daarom wordt zij jaarlijks herdacht (1 punt)."
+   }
+  }
+ ]
+}

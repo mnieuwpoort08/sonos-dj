@@ -1,0 +1,1814 @@
+[
+ {
+  "n": 26,
+  "tv": 6,
+  "titel": "de wetenschappelijke revolutie",
+  "kort": "Kennis door waarnemen en rekenen",
+  "uitleg": "In de zeventiende eeuw veranderde de manier waarop geleerden kennis verzamelden. Zij vertrouwden niet langer vooral op de Bijbel en klassieke schrijvers, maar op waarneming, experiment, wiskunde en logisch redeneren. Dat bouwde voort op de kritische houding van de renaissance en werd versneld door nieuwe instrumenten, zoals de telescoop en de microscoop. Daardoor ontstond het beeld van een natuur die volgens vaste wetten werkt. Dat vertrouwen in de rede vormde de basis voor de verlichting.",
+  "voorbeelden": [
+   {
+    "naam": "Galilei richt zijn telescoop op de hemel",
+    "jaar": "1610",
+    "waarom": "Hij zag manen rond Jupiter draaien. Zijn eigen waarneming ondergroef zo het gezaghebbende beeld dat alles om de aarde draait."
+   },
+   {
+    "naam": "Newton publiceert de Principia",
+    "jaar": "1687",
+    "waarom": "Hij beschreef beweging en zwaartekracht met wiskundige wetten die op aarde en in de hemel gelden. Dat laat het geloof in algemene natuurwetten zien."
+   },
+   {
+    "naam": "Van Leeuwenhoek ziet micro-organismen",
+    "jaar": "jaren 1670",
+    "waarom": "Met zelfgemaakte microscopen ontdekte hij leven dat in geen enkel oud boek stond. Nieuwe kennis kwam dus uit waarneming."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "empirisme",
+    "d": "De opvatting dat kennis voortkomt uit zintuiglijke waarneming en ervaring."
+   },
+   {
+    "t": "rationalisme",
+    "d": "De opvatting dat het verstand de belangrijkste bron van kennis is."
+   },
+   {
+    "t": "natuurwet",
+    "d": "Een vaste regel waarmee verschijnselen in de natuur altijd en overal verlopen."
+   },
+   {
+    "t": "heliocentrisch wereldbeeld",
+    "d": "Het beeld waarin de zon in het midden staat en de aarde daaromheen draait."
+   }
+  ],
+  "ezel": "WEW: Waarnemen, Experimenteren, Wiskunde. Zeg WEW tegen oude boeken.",
+  "verwar": "Niet hetzelfde als de verlichting (KA 27). De wetenschappelijke revolutie onderzoekt vooral de natuur, de verlichting past het redeneren toe op de samenleving.",
+  "open": {
+   "q": "Leg uit waarom de wetenschappelijke revolutie een voorwaarde was voor het verlichte denken van de achttiende eeuw.",
+   "punten": 2,
+   "model": "In de wetenschappelijke revolutie bleek dat je met waarneming en verstand vaste wetten in de natuur kunt ontdekken (1). Verlichte denkers namen dat vertrouwen in de rede over en zochten ook in politiek, godsdienst en economie naar redelijke principes (1)."
+  },
+  "mc": [
+   {
+    "q": "Een zeventiende-eeuwse arts snijdt lijken open om te controleren of een klassieke schrijver gelijk had. Waarom past dit bij de wetenschappelijke revolutie?",
+    "o": [
+     "Hij wil de kennis uit de oudheid in ere herstellen",
+     "Hij stelt eigen waarneming boven overgeleverd gezag",
+     "Hij wil met geneeskunde de samenleving hervormen",
+     "Hij zoekt in de natuur een bewijs voor de Bijbel"
+    ],
+    "c": 1,
+    "why": "De arts toetst een oude autoriteit aan eigen onderzoek, de kern van de nieuwe methode. Oude kennis in ere herstellen lijkt logisch, maar past bij de renaissance: hier wordt die kennis juist gecontroleerd."
+   },
+   {
+    "q": "Welke ontwikkeling is een gevolg van de wetenschappelijke revolutie?",
+    "o": [
+     "Het ontstaan van het humanisme in Italië",
+     "De verspreiding van de reformatie in Europa",
+     "De opkomst van de eerste middeleeuwse universiteiten",
+     "Het groeiende geloof dat de natuur vaste wetten volgt"
+    ],
+    "c": 3,
+    "why": "Door onderzoek en wiskunde groeide het beeld van een natuur met vaste wetten. Het humanisme verleidt omdat het ook kritisch was, maar het ging aan de wetenschappelijke revolutie vooraf en was een van de wortels ervan."
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "tv": 7,
+  "titel": "rationeel optimisme en 'verlicht denken' dat werd toegepast op alle terreinen van de samenleving: godsdienst, politiek, economie en sociale verhoudingen",
+  "kort": "De rede verbetert de samenleving",
+  "uitleg": "Verlichte denkers geloofden dat mensen met hun verstand de samenleving konden begrijpen en verbeteren. Dat optimisme kwam voort uit het succes van de wetenschappelijke revolutie. Daardoor stelden zij gevestigde machten ter discussie: de kerk, het absolutisme, de standen en het mercantilisme. Hun ideeën verspreidden zich via boeken, salons, genootschappen en de Encyclopédie. Dat ondermijnde het ancien régime en leverde argumenten voor de democratische revoluties.",
+  "voorbeelden": [
+   {
+    "naam": "Montesquieu, Over de geest van de wetten",
+    "jaar": "1748",
+    "waarom": "Hij beredeneerde dat vrijheid gevaar loopt als alle macht in één hand ligt. Met zijn scheiding der machten paste hij verlicht denken toe op de politiek."
+   },
+   {
+    "naam": "Adam Smith, The Wealth of Nations",
+    "jaar": "1776",
+    "waarom": "Hij keerde zich tegen mercantilistische overheidsbemoeienis en verwachtte welvaart van vrije concurrentie. Dat is verlicht denken over de economie."
+   },
+   {
+    "naam": "De Encyclopédie van Diderot en d'Alembert",
+    "jaar": "1751-1772",
+    "waarom": "Dit naslagwerk ordende kennis en verspreidde die onder een breder publiek. Daaruit spreekt het geloof dat kennis de mens vooruithelpt."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "rede",
+    "d": "Het menselijk verstand, volgens verlichte denkers de beste gids voor kennis en bestuur."
+   },
+   {
+    "t": "trias politica",
+    "d": "De scheiding van wetgevende, uitvoerende en rechterlijke macht."
+   },
+   {
+    "t": "volkssoevereiniteit",
+    "d": "Het idee dat de hoogste macht bij het volk ligt en niet bij een vorst."
+   },
+   {
+    "t": "deïsme",
+    "d": "Het geloof dat God de wereld heeft geschapen maar daarna niet meer ingrijpt."
+   },
+   {
+    "t": "tolerantie",
+    "d": "Het accepteren van mensen met een andere overtuiging of godsdienst."
+   }
+  ],
+  "ezel": "GPES: Godsdienst, Politiek, Economie, Sociale verhoudingen. Onthoud: Goed Prakkiseren En Schrijven.",
+  "verwar": "Bij KA 27 gaat het om ideeën van denkers. Voeren vorsten zulke ideeën van bovenaf in, dan is het KA 28; leiden ze tot een omwenteling met een grondwet, dan is het KA 30.",
+  "open": {
+   "q": "Leg met een voorbeeld uit dat verlichte denkers de macht van absolute vorsten ter discussie stelden.",
+   "punten": 2,
+   "model": "Bijvoorbeeld: Montesquieu wilde de wetgevende, uitvoerende en rechterlijke macht scheiden (1). Dat botste met het absolutisme, waarin de vorst deze machten in één hand verenigde op grond van goddelijk recht (1). Rousseau met de volkssoevereiniteit is ook goed."
+  },
+  "mc": [
+   {
+    "q": "Een schrijver uit 1760 vindt dat de staat ondernemers met rust moet laten, omdat welvaart dan vanzelf groeit. Op welk terrein past hij het verlichte denken toe?",
+    "o": [
+     "Op de economie, als kritiek op het mercantilisme",
+     "Op de politiek, als kritiek op het absolutisme",
+     "Op de godsdienst, als kritiek op de staatskerk",
+     "Op de sociale verhoudingen, als kritiek op standen"
+    ],
+    "c": 0,
+    "why": "De schrijver wil minder overheidsbemoeienis met handel en bedrijf en bestrijdt zo het mercantilisme. Politiek lijkt passend omdat de staat genoemd wordt, maar hij bespreekt niet wie er regeert."
+   },
+   {
+    "q": "Waarom wordt het verlichte denken optimistisch genoemd?",
+    "o": [
+     "Omdat denkers verwachtten dat God ellende zou oplossen",
+     "Omdat denkers de bestaande standen rechtvaardig vonden",
+     "Omdat denkers geloofden dat de rede vooruitgang brengt",
+     "Omdat denkers de oudheid als onovertroffen beschouwden"
+    ],
+    "c": 2,
+    "why": "Verlichte denkers verwachtten dat de samenleving beter wordt als mensen hun verstand gebruiken. De bewondering voor de oudheid past eerder bij de renaissance, terwijl verlichters juist naar de toekomst keken."
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "tv": 7,
+  "titel": "voortbestaan van het ancien régime met pogingen om het vorstelijk bestuur op eigentijdse verlichte wijze vorm te geven (verlicht absolutisme)",
+  "kort": "Verlicht hervormen, zelf de baas blijven",
+  "uitleg": "In de achttiende eeuw bleven in veel Europese landen de standensamenleving en de macht van vorsten bestaan. Tegelijk wonnen verlichte ideeën terrein. Sommige vorsten voerden daarom hervormingen door, zoals betere rechtspraak, meer godsdienstige tolerantie en onderwijs. Ze wilden hun staat ook sterker en efficiënter maken, mede door de concurrentie met andere staten. Hun absolute macht gaven zij niet op, waardoor de voorrechten van adel en geestelijkheid grotendeels overeind bleven.",
+  "voorbeelden": [
+   {
+    "naam": "Frederik II van Pruisen",
+    "jaar": "regeerde 1740-1786",
+    "waarom": "Hij perkte het martelen in de rechtspraak sterk in, liet verschillende godsdiensten toe en ontving Voltaire aan zijn hof. Toch besliste hij alles zelf en bleef de adel bevoorrecht."
+   },
+   {
+    "naam": "Jozef II van Oostenrijk",
+    "jaar": "1781",
+    "waarom": "Hij gaf protestanten meer godsdienstvrijheid en schafte de persoonlijke lijfeigenschap in Bohemen af. Hij legde dit van bovenaf op, zonder inspraak."
+   },
+   {
+    "naam": "Catharina II van Rusland",
+    "jaar": "1767",
+    "waarom": "Ze riep een commissie bijeen voor nieuwe wetten met verlichte uitgangspunten. Een nieuw wetboek kwam er niet en de lijfeigenschap bleef, wat de grenzen van het verlicht absolutisme toont."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "ancien régime",
+    "d": "De samenleving met standen, privileges en vorstelijke macht zoals die vóór de Franse Revolutie bestond."
+   },
+   {
+    "t": "verlicht absolutisme",
+    "d": "Bestuur waarbij een absolute vorst verlichte hervormingen doorvoert zonder macht af te staan."
+   },
+   {
+    "t": "privilege",
+    "d": "Een voorrecht voor een groep of persoon, zoals vrijstelling van belasting."
+   },
+   {
+    "t": "standensamenleving",
+    "d": "Een samenleving waarin geboorte grotendeels je rechten en plichten bepaalt."
+   }
+  ],
+  "ezel": "Verlichte vorst: het licht gaat aan, maar de koning houdt zelf de schakelaar vast.",
+  "verwar": "Bij KA 23 streeft een vorst naar absolute macht en beroept hij zich vaak op God. Bij KA 28 rechtvaardigt hij die macht met nut en verlichte hervormingen.",
+  "open": {
+   "q": "Beredeneer dat het verlicht absolutisme zowel een breuk als continuïteit liet zien.",
+   "punten": 2,
+   "model": "Breuk: vorsten voerden hervormingen door op basis van verlichte ideeën, zoals meer tolerantie of het inperken van martelen (1). Continuïteit: de vorst hield de absolute macht en de standensamenleving bleef bestaan (1)."
+  },
+  "mc": [
+   {
+    "q": "Welke maatregel past het best bij het verlicht absolutisme?",
+    "o": [
+     "Een koning laat een gekozen parlement de wetten maken",
+     "Een koning verdrijft alle onderdanen met een ander geloof",
+     "Een koning legt zijn volk eigenmachtig een milder strafrecht op",
+     "Een koning treedt af nadat burgers een grondwet eisen"
+    ],
+    "c": 2,
+    "why": "Milder strafrecht is een verlichte hervorming en de koning beslist er zelf over: dat is de combinatie. Een parlement laten beslissen klinkt verlicht, maar dan is de vorst niet meer absoluut."
+   },
+   {
+    "q": "Waarom voerden vorsten in de achttiende eeuw verlichte hervormingen door?",
+    "o": [
+     "Ze wilden de volkssoevereiniteit in hun land invoeren",
+     "Ze wilden hun staat sterker en doelmatiger besturen",
+     "Ze werden daartoe door democratische grondwetten gedwongen",
+     "Ze wilden de standen en alle privileges laten verdwijnen"
+    ],
+    "c": 1,
+    "why": "Een goed bestuurde staat leverde meer inkomsten en macht op, terwijl de vorst zijn positie behield. Volkssoevereiniteit is wel een verlicht idee, maar zou de eigen absolute macht juist beëindigen."
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "tv": 7,
+  "titel": "uitbouw van de Europese overheersing, met name in de vorm van plantagekoloniën en de daarmee verbonden transatlantische slavenhandel, en de opkomst van het abolitionisme",
+  "kort": "Plantages, slavenhandel en verzet daartegen",
+  "uitleg": "In de achttiende eeuw breidden Europeanen hun plantagekoloniën in Amerika uit, omdat de vraag naar suiker, koffie, tabak en katoen groeide. Het zware werk lieten zij doen door tot slaaf gemaakte Afrikanen. Daardoor nam de trans-Atlantische slavenhandel sterk toe: in totaal werden ruim twaalf miljoen mensen onder dwang ingescheept, van wie bijna twee miljoen de overtocht niet overleefden. Tot slaaf gemaakten verzetten zich met vlucht, sabotage en opstand. In Europa en Amerika groeide op grond van verlichte en christelijke ideeën het abolitionisme, dat in de negentiende eeuw bijdroeg aan afschaffing.",
+  "voorbeelden": [
+   {
+    "naam": "Plantagekolonie Suriname",
+    "jaar": "18e eeuw",
+    "waarom": "Op honderden plantages werkten tot slaaf gemaakte Afrikanen onder gewelddadige dwang voor de Europese markt. Dat verbindt overheersing, plantage-economie en slavenhandel."
+   },
+   {
+    "naam": "De opstand op Saint-Domingue",
+    "jaar": "1791-1804",
+    "waarom": "Tot slaaf gemaakten kwamen in opstand en vochten zich vrij. Uit de Franse plantagekolonie ontstond het onafhankelijke Haïti."
+   },
+   {
+    "naam": "Brits abolitionisme",
+    "jaar": "1787-1807",
+    "waarom": "Activisten als Clarkson, Equiano en Wilberforce voerden campagne met geschriften en petities. In 1807 verbood het parlement de Britse slavenhandel, maar nog niet de slavernij."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "plantagekolonie",
+    "d": "Een kolonie waar grote landbouwbedrijven één of enkele gewassen verbouwen voor de export."
+   },
+   {
+    "t": "trans-Atlantische slavenhandel",
+    "d": "De gedwongen verscheping van Afrikanen over de Atlantische Oceaan om als slaaf verkocht te worden."
+   },
+   {
+    "t": "driehoekshandel",
+    "d": "Handelsroute met goederen naar Afrika, tot slaaf gemaakten naar Amerika en plantageproducten naar Europa."
+   },
+   {
+    "t": "abolitionisme",
+    "d": "De beweging die streed voor afschaffing van slavenhandel en slavernij."
+   },
+   {
+    "t": "marrons",
+    "d": "Mensen die de slavernij ontvluchtten en eigen gemeenschappen stichtten, bijvoorbeeld in Suriname."
+   }
+  ],
+  "ezel": "",
+  "verwar": "KA 25 gaat over het begin van een wereldeconomie, met handelsposten en compagnieën in de zeventiende eeuw. KA 29 draait om plantages, slavenhandel en het abolitionisme; het modern imperialisme (KA 33) hoort bij de industrialisatie.",
+  "open": {
+   "q": "Leg uit welk verband er bestond tussen de groei van plantagekoloniën en de trans-Atlantische slavenhandel.",
+   "punten": 2,
+   "model": "Plantages produceerden arbeidsintensieve gewassen, zoals suiker, voor een groeiende Europese markt en hadden daarvoor veel arbeidskrachten nodig (1). Plantagehouders gebruikten daarvoor tot slaaf gemaakte Afrikanen, waardoor de vraag naar mensen en dus de slavenhandel toenam (1)."
+  },
+  "mc": [
+   {
+    "q": "Een Britse pamfletschrijver stelt in 1788 dat slavenhandel strijdig is met de natuurlijke rechten van ieder mens. Welke combinatie herken je?",
+    "o": [
+     "Verlicht denken en modern imperialisme",
+     "Handelskapitalisme en verlicht absolutisme",
+     "Absolutisme en trans-Atlantische slavenhandel",
+     "Verlicht denken en het abolitionisme"
+    ],
+    "c": 3,
+    "why": "Natuurlijke rechten zijn een verlicht argument en het doel is afschaffing, dus abolitionisme. Modern imperialisme verleidt omdat het over overheersing gaat, maar dat hoort bij de late negentiende eeuw."
+   },
+   {
+    "q": "Wat veranderde er door de Britse wet van 1807?",
+    "o": [
+     "De handel in slaven werd voor Britten verboden",
+     "De slavernij werd in alle Britse koloniën beëindigd",
+     "De vrijgemaakten kregen in Groot-Brittannië kiesrecht",
+     "De plantages in de Britse koloniën werden gesloten"
+    ],
+    "c": 0,
+    "why": "De wet verbood de slavenhandel. De slavernij zelf bleef nog bestaan; de Britse wet die daar een eind aan maakte, kwam pas in 1833. Dat onderscheid tussen handel en slavernij wordt vaak vergeten."
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "tv": 7,
+  "titel": "de democratische revoluties in westerse landen met als gevolg discussies over grondwetten, grondrechten en staatsburgerschap",
+  "kort": "Van onderdaan naar burger met rechten",
+  "uitleg": "Eind achttiende eeuw kwamen burgers in onder meer Amerika, Frankrijk en de Republiek in opstand tegen de bestaande macht. Verlichte ideeën over volkssoevereiniteit en natuurlijke rechten kwamen samen met onvrede over belastingen, privileges en gebrek aan inspraak. Daardoor werd het gezag van vorsten en standen aangetast. Er kwamen grondwetten die de macht verdeelden en rechten vastlegden. Meteen ontstond discussie over de vraag wie als volwaardig burger telde, want vrouwen, armen en tot slaaf gemaakten werden vaak uitgesloten.",
+  "voorbeelden": [
+   {
+    "naam": "De Amerikaanse Revolutie",
+    "jaar": "1776-1787",
+    "waarom": "De kolonisten verklaarden zich onafhankelijk met een beroep op onvervreemdbare rechten. In 1787 volgde een grondwet met machtenscheiding, terwijl de slavernij bleef bestaan."
+   },
+   {
+    "naam": "De Franse Revolutie",
+    "jaar": "1789",
+    "waarom": "De Verklaring van de rechten van de mens en de burger stelde gelijkheid voor de wet centraal. Olympe de Gouges eiste in 1791 dat die rechten ook voor vrouwen golden."
+   },
+   {
+    "naam": "De Bataafse Revolutie",
+    "jaar": "1795-1798",
+    "waarom": "Patriotten grepen met Franse steun de macht in de Republiek. De Staatsregeling van 1798 werd de eerste grondwet van Nederland."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "grondwet",
+    "d": "De hoogste wet van een staat, waarin bestuur en rechten van burgers zijn vastgelegd."
+   },
+   {
+    "t": "grondrechten",
+    "d": "Basisrechten die burgers beschermen tegen de overheid, zoals vrijheid van meningsuiting."
+   },
+   {
+    "t": "staatsburgerschap",
+    "d": "De status van volwaardig lid van een staat, met rechten en plichten."
+   },
+   {
+    "t": "democratische revolutie",
+    "d": "Een omwenteling waarbij burgers de macht van vorst of standen vervangen door inspraak van het volk."
+   }
+  ],
+  "ezel": "ABC van revoluties: Amerika 1776, Bastille 1789, en de Bataven volgen in 1795: Cadeautje uit Parijs.",
+  "verwar": "KA 35 gaat over de geleidelijke uitbreiding van kiesrecht na 1800. KA 30 gaat over de omwentelingen rond 1776-1800 zelf en het debat over grondwet en burgerschap.",
+  "open": {
+   "q": "Leg uit dat de Franse Revolutie leidde tot discussie over staatsburgerschap.",
+   "punten": 2,
+   "model": "De revolutie verving onderdanen en standen door burgers met gelijke rechten (1). Daardoor ontstond de vraag wie die rechten kreeg; zo eiste Olympe de Gouges ze op voor vrouwen, die politiek uitgesloten bleven (1). Het onderscheid tussen actieve en passieve burgers is ook goed."
+  },
+  "mc": [
+   {
+    "q": "Waarom past de Amerikaanse grondwet van 1787 bij dit kenmerkend aspect?",
+    "o": [
+     "Hij gaf aan alle inwoners meteen gelijke politieke rechten",
+     "Hij legde een machtenverdeling vast namens het volk",
+     "Hij verving de Britse koning door een Amerikaanse vorst",
+     "Hij maakte een einde aan de slavernij in de zuidelijke staten"
+    ],
+    "c": 1,
+    "why": "De grondwet beroept zich op het volk en verdeelt de macht, precies waar de revolutie om draaide. Gelijke rechten voor iedereen klinkt passend, maar vrouwen en tot slaaf gemaakten bleven uitgesloten."
+   },
+   {
+    "q": "Welke eis past het best bij een democratische revolutionair uit de jaren 1790?",
+    "o": [
+     "De vorst moet uit eigen beweging verstandiger regeren",
+     "De arbeiders moeten de fabrieken gemeenschappelijk bezitten",
+     "De burgers moeten door een grondwet beschermd worden",
+     "De kerk moet toezicht houden op de wetten van de staat"
+    ],
+    "c": 2,
+    "why": "Een grondwet die burgers beschermt was een kerneis. Een vorst die zelf verstandiger regeert hoort bij het verlicht absolutisme, waarin burgers juist geen macht krijgen."
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "tv": 8,
+  "titel": "de industriële revolutie die in de westerse wereld de basis legde voor een industriële samenleving",
+  "kort": "Machines veranderen werk en samenleving",
+  "uitleg": "Vanaf ongeveer 1760 gingen Britse ondernemers machines gebruiken die later door stoom werden aangedreven. Dat kon doordat er steenkool, kapitaal, arbeidskrachten en grote afzetmarkten waren. Daardoor verschoof de productie van huisnijverheid naar fabrieken. In de negentiende eeuw verspreidde de industrialisatie zich over onder meer België, Duitsland en de Verenigde Staten. Het gevolg was een nieuwe samenleving, met snelgroeiende steden, een arbeidersklasse en een machtige ondernemende burgerij.",
+  "voorbeelden": [
+   {
+    "naam": "De verbeterde stoommachine van James Watt",
+    "jaar": "1769",
+    "waarom": "Zijn patent maakte stoomkracht veel zuiniger. Fabrieken werden daardoor op termijn minder afhankelijk van waterkracht en konden dichter bij steden staan."
+   },
+   {
+    "naam": "Spoorlijn Liverpool-Manchester",
+    "jaar": "1830",
+    "waarom": "Treinen vervoerden katoen, goederen en reizigers snel en goedkoop. Dat vergrootte de markt en stimuleerde ijzer- en kolenindustrie."
+   },
+   {
+    "naam": "De groei van Manchester",
+    "jaar": "ca. 1770-1850",
+    "waarom": "De stad groeide door de katoenindustrie uit tot een grote fabrieksstad. Zo zie je hoe industrialisatie samenging met verstedelijking."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "industriële revolutie",
+    "d": "De overgang van handmatige productie naar machinale productie in fabrieken."
+   },
+   {
+    "t": "industriële samenleving",
+    "d": "Een samenleving waarin industrie de belangrijkste bron van werk en welvaart is."
+   },
+   {
+    "t": "mechanisatie",
+    "d": "Het vervangen van menselijke of dierlijke arbeid door machines."
+   },
+   {
+    "t": "urbanisatie",
+    "d": "De groei van steden doordat steeds meer mensen er gaan wonen."
+   },
+   {
+    "t": "huisnijverheid",
+    "d": "Productie van goederen thuis, vaak naast het werk op het land."
+   }
+  ],
+  "ezel": "SKAM maakt fabrieken: Steenkool, Kapitaal, Arbeiders, Markten.",
+  "verwar": "KA 31 gaat over de verandering in productie en samenleving zelf. Het debat over armoede en slechte arbeidsomstandigheden dat eruit volgde is de sociale kwestie (KA 32).",
+  "open": {
+   "q": "Geef een oorzaak en een gevolg van de industriële revolutie in Groot-Brittannië.",
+   "punten": 2,
+   "model": "Oorzaak, bijvoorbeeld: er was veel steenkool en kapitaal, waardoor ondernemers in stoommachines konden investeren (1). Gevolg, bijvoorbeeld: werk verplaatste zich naar fabrieken, waardoor mensen naar de steden trokken en die snel groeiden (1)."
+  },
+  "mc": [
+   {
+    "q": "Welke verandering laat het duidelijkst zien dat een industriële samenleving ontstaat?",
+    "o": [
+     "Boeren weven in de winter thuis stoffen voor een koopman",
+     "Kooplieden richten een compagnie op voor handel in Azië",
+     "Ambachtslieden organiseren zich samen in een stedelijk gilde",
+     "Gezinnen verhuizen massaal naar steden met veel fabrieken"
+    ],
+    "c": 3,
+    "why": "De trek naar fabriekssteden toont dat industrie het werk en de woonplaats van mensen bepaalt. Thuis weven levert ook textiel op, maar dat is huisnijverheid: de productievorm die juist werd verdrongen."
+   },
+   {
+    "q": "Waarom was de aanleg van spoorwegen zowel gevolg als aanjager van de industrialisatie?",
+    "o": [
+     "Stoomtechniek maakte treinen mogelijk en treinen vergrootten markten",
+     "Koloniën vroegen om treinen en treinen vervingen de zeeschepen",
+     "Boeren betaalden het spoor en het spoor verkleinde de steden",
+     "Gilden bouwden locomotieven en die versterkten hun monopolie"
+    ],
+    "c": 0,
+    "why": "Spoorwegen kwamen voort uit stoom- en ijzertechniek en zorgden daarna voor goedkoop vervoer en meer vraag naar kolen en ijzer. Koloniën kregen later ook spoor, maar treinen vervingen de scheepvaart niet."
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "tv": 8,
+  "titel": "discussies over de 'sociale kwestie'",
+  "kort": "Debat over ellende van arbeiders",
+  "uitleg": "Door de industrialisatie leefden veel arbeiders in armoede: lage lonen, lange werkdagen, kinderarbeid en ongezonde woningen. Vanaf ongeveer het midden van de negentiende eeuw zagen steeds meer mensen dit als een maatschappelijk probleem. De vraag was wie het moest oplossen: arbeiders zelf, werkgevers, kerken of de staat. Liberalen vreesden vaak voor te veel staatsbemoeienis, terwijl socialisten het hele systeem wilden veranderen. De discussie, plus angst voor onrust, leidde ten slotte tot sociale wetten.",
+  "voorbeelden": [
+   {
+    "naam": "Het Kinderwetje van Van Houten",
+    "jaar": "1874",
+    "waarom": "De wet verbood fabrieksarbeid door kinderen onder de twaalf. Het debat ging over de vraag of de staat mocht ingrijpen in bedrijf en gezin."
+   },
+   {
+    "naam": "De sociale verzekeringen van Bismarck",
+    "jaar": "1883-1889",
+    "waarom": "Duitsland voerde verzekeringen in tegen ziekte, ongevallen en ouderdom. Bismarck wilde arbeiders ook aan de staat binden en de socialisten de wind uit de zeilen nemen."
+   },
+   {
+    "naam": "Paus Leo XIII, Rerum Novarum",
+    "jaar": "1891",
+    "waarom": "De paus veroordeelde uitbuiting, maar ook de socialistische klassenstrijd. Het laat een confessioneel antwoord op de sociale kwestie zien."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "sociale kwestie",
+    "d": "Het vraagstuk van de slechte leef- en werkomstandigheden van arbeiders en wat daaraan moest gebeuren."
+   },
+   {
+    "t": "sociale wetgeving",
+    "d": "Wetten die burgers, vooral arbeiders, beschermen tegen slechte omstandigheden en risico's."
+   },
+   {
+    "t": "vakbond",
+    "d": "Een organisatie van werknemers die samen opkomt voor betere arbeidsvoorwaarden."
+   },
+   {
+    "t": "staatsonthouding",
+    "d": "De opvatting dat de overheid zich zo min mogelijk met economie en samenleving bemoeit."
+   }
+  ],
+  "ezel": "Bij de sociale kwestie staat het vraagteken centraal: niet alleen ellende, maar wie lost het op?",
+  "verwar": "Armoede door fabrieken alleen is nog KA 31. Pas als mensen erover debatteren of een oplossing voorstellen, is het KA 32; de stromingen zelf vallen onder KA 36.",
+  "open": {
+   "q": "Leg uit waarom liberalen en socialisten verschillend dachten over de oplossing van de sociale kwestie.",
+   "punten": 2,
+   "model": "Veel liberalen hechtten aan individuele vrijheid en een vrije markt en wilden de rol van de staat beperkt houden (1). Socialisten zagen het kapitalisme als oorzaak van de ellende en wilden de productieverhoudingen veranderen of de staat laten ingrijpen (1)."
+  },
+  "mc": [
+   {
+    "q": "In 1885 schrijft een fabrikant dat een wettelijke maximale werkdag de vrijheid van werkgever en arbeider aantast. Waarvoor is dit een voorbeeld?",
+    "o": [
+     "Een socialistisch standpunt over de klassenstrijd",
+     "Een liberaal standpunt in de sociale kwestie",
+     "Een confessioneel standpunt over naastenliefde",
+     "Een feministisch standpunt over loonarbeid"
+    ],
+    "c": 1,
+    "why": "De fabrikant verdedigt contractvrijheid en wijst staatsingrijpen af, een liberaal argument in het debat. Een socialist zou juist betogen dat de arbeider in zo'n contract nauwelijks vrije keuze heeft."
+   },
+   {
+    "q": "Welk motief speelde mee bij Bismarck toen hij sociale verzekeringen invoerde?",
+    "o": [
+     "Hij wilde de vakbonden meer politieke macht geven",
+     "Hij wilde de industrie laten krimpen ten gunste van boeren",
+     "Hij wilde arbeiders van het socialisme weghouden",
+     "Hij wilde het Duitse keizerschap geleidelijk afschaffen"
+    ],
+    "c": 2,
+    "why": "Bismarck hoopte dat verzekerde arbeiders trouw zouden zijn aan de staat en minder snel socialistisch stemden. Meer macht voor vakbonden lijkt sociaal, maar hij bestreed de arbeidersbeweging juist."
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "tv": 8,
+  "titel": "de moderne vorm van imperialisme die verband hield met de industrialisatie",
+  "kort": "Industrielanden veroveren wereldwijd gebied",
+  "uitleg": "Tussen ongeveer 1870 en 1914 brachten westerse landen grote delen van Afrika en Azië onder hun bestuur. De industrie had grondstoffen en afzetmarkten nodig, en ondernemers zochten plaatsen om te investeren. Nationale rivaliteit en het racistische idee van een beschavingsopdracht versterkten die drang. Stoomschepen, moderne wapens, de telegraaf en kinine maakten snelle verovering mogelijk. Daardoor verloren miljoenen mensen hun zelfbestuur, vaak met veel geweld en uitbuiting.",
+  "voorbeelden": [
+   {
+    "naam": "De Conferentie van Berlijn",
+    "jaar": "1884-1885",
+    "waarom": "Westerse landen maakten afspraken over de verdeling van Afrika. Afrikaanse vertegenwoordigers waren er niet bij, wat de machtsongelijkheid laat zien."
+   },
+   {
+    "naam": "Congo-Vrijstaat van Leopold II",
+    "jaar": "1885-1908",
+    "waarom": "Voor de winning van onder meer rubber werd de bevolking met extreem geweld tot arbeid gedwongen. De vraag naar rubber kwam uit de industrie."
+   },
+   {
+    "naam": "De Atjehoorlog",
+    "jaar": "1873-ca. 1914",
+    "waarom": "Nederland veroverde na langdurige en bloedige strijd Atjeh op Sumatra. Het wilde zijn gezag over de hele archipel vestigen, ook vanwege handel en concurrentie."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "modern imperialisme",
+    "d": "Het streven van industrielanden om gebieden elders volledig politiek en economisch te beheersen, ca. 1870-1914."
+   },
+   {
+    "t": "afzetmarkt",
+    "d": "Een gebied waar bedrijven hun producten kunnen verkopen."
+   },
+   {
+    "t": "beschavingsmissie",
+    "d": "Het idee dat westerlingen andere volken hun beschaving moesten brengen, gebruikt als rechtvaardiging van overheersing."
+   },
+   {
+    "t": "sociaal-darwinisme",
+    "d": "De misvatting dat volken net als diersoorten strijden om te overleven en dat de sterkste mag heersen."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Bij eerdere expansie (KA 25 en 29) ging het vooral om handelsposten en plantages. Bij modern imperialisme willen industrielanden hele gebieden besturen vanwege grondstoffen, afzet en prestige.",
+  "open": {
+   "q": "Leg met twee argumenten uit dat het moderne imperialisme samenhing met de industrialisatie.",
+   "punten": 2,
+   "model": "Argument 1: fabrieken hadden grondstoffen en afzetmarkten nodig, waardoor koloniën aantrekkelijk werden (1). Argument 2: industriële techniek, zoals stoomschepen en machinegeweren, maakte het mogelijk grote gebieden te veroveren en te besturen (1)."
+  },
+  "mc": [
+   {
+    "q": "Waardoor verschilt het moderne imperialisme van de Europese expansie in de zeventiende eeuw?",
+    "o": [
+     "Europeanen dreven voor het eerst handel met Azië",
+     "Europeanen gebruikten voor het eerst geweld overzee",
+     "Europeanen zochten voor het eerst winst buiten Europa",
+     "Europeanen bestuurden nu veel vaker ook het binnenland"
+    ],
+    "c": 3,
+    "why": "In de late negentiende eeuw wilden industrielanden hele gebieden beheersen in plaats van vooral kustposten. Geweld en winstbejag kwamen in de zeventiende eeuw ook al volop voor, dus daar zit het verschil niet."
+   },
+   {
+    "q": "Een Duitse politicus pleit in 1884 voor koloniën omdat Duitslands fabrieken anders hun producten niet kwijtraken. Welk motief noemt hij?",
+    "o": [
+     "Een economisch motief, namelijk afzetmarkten",
+     "Een politiek motief, namelijk nationaal prestige",
+     "Een cultureel motief, namelijk een beschavingstaak",
+     "Een godsdienstig motief, namelijk de zending"
+    ],
+    "c": 0,
+    "why": "Hij spreekt over de verkoop van fabrieksproducten en dus over afzet. Prestige speelde ook mee bij koloniale rivaliteit, maar staat niet in zijn redenering: lees bij zulke bronnen wat er echt wordt betoogd."
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "tv": 8,
+  "titel": "de opkomst van emancipatiebewegingen",
+  "kort": "Achtergestelde groepen eisen gelijke rechten",
+  "uitleg": "In de negentiende eeuw organiseerden achtergestelde groepen zich om gelijke rechten en kansen te krijgen. Arbeiders, vrouwen, katholieken, orthodoxe protestanten en zwarte Amerikanen beriepen zich op het gelijkheidsideaal van de verlichting en de democratische revoluties. Industrialisatie, verstedelijking en betere scholing maakten het makkelijker om elkaar te vinden. Met verenigingen, kranten, petities en stakingen zetten zij de politiek onder druk. Daardoor kwamen er stap voor stap meer rechten, zoals kiesrecht en gelijkstelling van onderwijs.",
+  "voorbeelden": [
+   {
+    "naam": "Seneca Falls Convention",
+    "jaar": "1848",
+    "waarom": "Amerikaanse activisten stelden een verklaring op waarin zij gelijke rechten voor vrouwen eisten, waaronder kiesrecht. Een achtergestelde groep kwam zo georganiseerd voor zichzelf op."
+   },
+   {
+    "naam": "Vereeniging voor Vrouwenkiesrecht",
+    "jaar": "1894",
+    "waarom": "Nederlandse vrouwen voerden via deze vereniging actie voor stemrecht. Aletta Jacobs werd een van hun bekendste leiders."
+   },
+   {
+    "naam": "De Nederlandse schoolstrijd",
+    "jaar": "1878-1917",
+    "waarom": "Katholieken en protestanten eisten dat de staat hun scholen gelijk zou bekostigen. Dat was de emancipatie van confessionele groepen, in 1917 bekroond in de grondwet."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "emancipatie",
+    "d": "Het streven van een achtergestelde groep naar gelijke rechten en een gelijkwaardige positie."
+   },
+   {
+    "t": "arbeidersbeweging",
+    "d": "Vakbonden en partijen die opkwamen voor de belangen van arbeiders."
+   },
+   {
+    "t": "eerste feministische golf",
+    "d": "Vrouwenbeweging van ca. 1870-1920, gericht op kiesrecht, onderwijs en betaald werk."
+   },
+   {
+    "t": "schoolstrijd",
+    "d": "De politieke strijd om gelijke overheidsbekostiging van bijzonder en openbaar onderwijs."
+   }
+  ],
+  "ezel": "VAK-werk: Vrouwen, Arbeiders en Kerkelijke groepen emanciperen zich.",
+  "verwar": "KA 35 gaat over het resultaat: steeds meer mensen mogen politiek meedoen. KA 34 gaat over de georganiseerde groep die voor zichzelf gelijke rechten opeist.",
+  "open": {
+   "q": "Leg uit waardoor industrialisatie bijdroeg aan de opkomst van een emancipatiebeweging van arbeiders.",
+   "punten": 2,
+   "model": "Door industrialisatie werkten en woonden veel arbeiders dicht bij elkaar in slechte omstandigheden, waardoor zij hun gedeelde belang herkenden (1). Daardoor konden zij zich makkelijker organiseren in vakbonden en partijen om betere rechten te eisen (1)."
+  },
+  "mc": [
+   {
+    "q": "Welke gebeurtenis is het beste voorbeeld van een emancipatiebeweging?",
+    "o": [
+     "Een liberale minister ontwerpt een nieuwe grondwet",
+     "Een groep vrouwen richt een kiesrechtvereniging op",
+     "Een rijke fabrikant laat woningen voor arbeiders bouwen",
+     "Een socialistische denker schrijft over klassenstrijd"
+    ],
+    "c": 1,
+    "why": "Vrouwen organiseren zich hier zelf om hun achterstelling te beëindigen. De fabrikant verbetert wel het leven van arbeiders, maar dan komt de hulp van boven en is het een reactie op de sociale kwestie."
+   },
+   {
+    "q": "Op welk gedachtegoed bouwden veel negentiende-eeuwse emancipatiebewegingen voort?",
+    "o": [
+     "Op het mercantilistische idee van staatsmacht en export",
+     "Op het middeleeuwse idee van een vaste standenorde",
+     "Op het verlichte idee van gelijke rechten voor mensen",
+     "Op het absolutistische idee van het goddelijk recht"
+    ],
+    "c": 2,
+    "why": "Wie gelijkheid eist, kan zich beroepen op verlichte natuurrechten en de verklaringen uit de democratische revoluties. Een vaste standenorde rechtvaardigde ongelijkheid juist."
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "tv": 8,
+  "titel": "voortschrijdende democratisering, met deelname van steeds meer mannen en vrouwen aan het politieke proces",
+  "kort": "Steeds meer mensen mogen stemmen",
+  "uitleg": "In de negentiende en vroege twintigste eeuw kregen parlementen meer macht en kregen steeds meer inwoners kiesrecht. Eerst mochten alleen welgestelde mannen stemmen, omdat het kiesrecht vaak van betaalde belasting afhing. Door druk van liberalen, socialisten en emancipatiebewegingen werd die groep stap voor stap groter. Regeringen gaven soms ook toe uit angst voor revolutie. Daardoor ontstonden massapartijen en volgde in veel landen algemeen kiesrecht, voor vrouwen meestal later dan voor mannen.",
+  "voorbeelden": [
+   {
+    "naam": "De grondwetsherziening van Thorbecke",
+    "jaar": "1848",
+    "waarom": "Ministers moesten zich voortaan verantwoorden tegenover het parlement en de Tweede Kamer werd rechtstreeks gekozen. Alleen mannen die genoeg belasting betaalden mochten stemmen, dus het was een eerste stap."
+   },
+   {
+    "naam": "Britse Reform Acts",
+    "jaar": "1832, 1867 en 1884",
+    "waarom": "Bij elke wet kregen meer mannen stemrecht. Deze reeks laat goed zien dat democratisering geleidelijk verliep."
+   },
+   {
+    "naam": "Algemeen kiesrecht in Nederland",
+    "jaar": "1917 en 1919",
+    "waarom": "In 1917 kregen alle volwassen mannen kiesrecht en vrouwen het recht om gekozen te worden. In 1919 volgde actief kiesrecht voor vrouwen, die in 1922 voor het eerst landelijk stemden."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "censuskiesrecht",
+    "d": "Kiesrecht alleen voor wie een minimumbedrag aan belasting betaalt."
+   },
+   {
+    "t": "algemeen kiesrecht",
+    "d": "Kiesrecht voor alle volwassen burgers, zonder eis van bezit of geslacht."
+   },
+   {
+    "t": "ministeriële verantwoordelijkheid",
+    "d": "Ministers, en niet de koning, moeten zich tegenover het parlement verantwoorden."
+   },
+   {
+    "t": "actief en passief kiesrecht",
+    "d": "Het recht om te stemmen en het recht om gekozen te worden."
+   },
+   {
+    "t": "massapartij",
+    "d": "Een politieke partij met veel leden en aanhang onder brede lagen van de bevolking."
+   }
+  ],
+  "ezel": "17 hij, 19 zij: in 1917 stemrecht voor alle mannen, in 1919 voor alle vrouwen.",
+  "verwar": "KA 30 draait om revoluties en het invoeren van grondwetten rond 1800. KA 35 gaat over het geleidelijk vergroten van politieke deelname daarna.",
+  "open": {
+   "q": "Beredeneer dat de grondwet van 1848 wel een stap richting democratie was, maar nog geen volledige democratie opleverde.",
+   "punten": 2,
+   "model": "Wel een stap: door ministeriële verantwoordelijkheid en directe verkiezingen kreeg het parlement meer macht tegenover de koning (1). Niet volledig: door het censuskiesrecht mocht maar een kleine groep mannen stemmen, vrouwen en armen niet (1)."
+  },
+  "mc": [
+   {
+    "q": "Welke volgorde past bij de democratisering in Nederland?",
+    "o": [
+     "Censuskiesrecht, mannenkiesrecht, vrouwenkiesrecht",
+     "Mannenkiesrecht, vrouwenkiesrecht, censuskiesrecht",
+     "Vrouwenkiesrecht, censuskiesrecht, mannenkiesrecht",
+     "Censuskiesrecht, vrouwenkiesrecht, mannenkiesrecht"
+    ],
+    "c": 0,
+    "why": "Na het censuskiesrecht kwamen algemeen mannenkiesrecht in 1917 en actief vrouwenkiesrecht in 1919. Vrouwen vóór mannen lijkt soms aannemelijk omdat Jacobs al in 1883 wilde stemmen, maar dat werd toen afgewezen."
+   },
+   {
+    "q": "Welke bron is het bruikbaarst om voortschrijdende democratisering aan te tonen?",
+    "o": [
+     "Een fabrieksreglement met boetes voor te laat komen",
+     "Een spotprent over de levensstijl van een koning",
+     "Een kaart met nieuwe spoorlijnen rond een hoofdstad",
+     "Een overzicht van het aandeel kiezers tussen 1850 en 1920"
+    ],
+    "c": 3,
+    "why": "Democratisering gaat over steeds meer deelname en dat zie je in een reeks kiezersaandelen. Een spotprent over de koning kan politieke kritiek tonen, maar bewijst geen groeiende deelname."
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "tv": 8,
+  "titel": "de opkomst van politiek-maatschappelijke stromingen: liberalisme, nationalisme, socialisme, confessionalisme en feminisme",
+  "kort": "Vijf ismen willen de samenleving inrichten",
+  "uitleg": "In de negentiende eeuw ontstonden stromingen met elk een eigen beeld van een goede samenleving. De verlichting en de Franse Revolutie hadden de oude orde aangetast en de industrialisatie bracht nieuwe tegenstellingen. Liberalen wilden vrijheid en een grondwet, nationalisten een staat voor hun volk en socialisten gelijkheid. Confessionelen baseerden hun politiek op het geloof en feministen eisten gelijke rechten voor vrouwen. Deze stromingen vormden partijen en verenigingen, waardoor politiek een zaak van bredere groepen werd.",
+  "voorbeelden": [
+   {
+    "naam": "Marx en Engels, Communistisch Manifest",
+    "jaar": "1848",
+    "waarom": "Zij riepen arbeiders op zich te verenigen tegen de bezittende klasse. Dit werd een grondtekst van het socialisme en communisme."
+   },
+   {
+    "naam": "De eenwording van Duitsland",
+    "jaar": "1871",
+    "waarom": "Bismarck smeedde na oorlogen een Duits Keizerrijk en maakte gebruik van nationalistische gevoelens. Zo droeg het nationalisme bij aan het ontstaan van een nieuwe staat."
+   },
+   {
+    "naam": "De Antirevolutionaire Partij van Abraham Kuyper",
+    "jaar": "1879",
+    "waarom": "Deze eerste landelijke Nederlandse partij verenigde orthodoxe protestanten. Zij is een voorbeeld van confessionalisme in de politiek."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "liberalisme",
+    "d": "Stroming die individuele vrijheid, grondrechten en een beperkte overheid centraal stelt."
+   },
+   {
+    "t": "socialisme",
+    "d": "Stroming die gelijkheid nastreeft en gemeenschappelijk bezit of sterke controle van productiemiddelen wil."
+   },
+   {
+    "t": "nationalisme",
+    "d": "Stroming die de verbondenheid met het eigen volk centraal stelt en vaak een eigen staat wil."
+   },
+   {
+    "t": "confessionalisme",
+    "d": "Stroming die politiek wil bedrijven op grondslag van het geloof."
+   },
+   {
+    "t": "feminisme",
+    "d": "Stroming die streeft naar gelijke rechten en kansen voor vrouwen en mannen."
+   }
+  ],
+  "ezel": "CoLiNaSoFe: Confessionalisme, Liberalisme, Nationalisme, Socialisme, Feminisme. Klinkt als een verre badplaats.",
+  "verwar": "Een stroming (KA 36) is een visie op de hele samenleving, een emancipatiebeweging (KA 34) strijdt voor gelijke rechten van een groep. Feminisme en socialisme kunnen daarom bij beide passen; je uitleg beslist.",
+  "open": {
+   "q": "Leg uit dat het nationalisme in de negentiende eeuw zowel samenbindend als ontwrichtend kon werken.",
+   "punten": 2,
+   "model": "Samenbindend: het bracht mensen met dezelfde taal of cultuur bijeen in één staat, zoals bij de Duitse eenwording in 1871 (1). Ontwrichtend: in rijken met veel volken, zoals Oostenrijk-Hongarije, eisten volken meer zelfstandigheid, waardoor de staat onder druk kwam (1)."
+  },
+  "mc": [
+   {
+    "q": "Een partijprogramma uit 1890 stelt dat de overheid Gods geboden moet eerbiedigen en christelijke scholen moet steunen. Bij welke stroming hoort dit?",
+    "o": [
+     "Bij het liberalisme",
+     "Bij het nationalisme",
+     "Bij het confessionalisme",
+     "Bij het socialisme"
+    ],
+    "c": 2,
+    "why": "Geloof is hier de grondslag van de politiek, dus het is confessionalisme. Liberalen verdedigden ook vrijheid van onderwijs, maar steunden hun politiek niet op Gods geboden en veel van hen gaven de voorkeur aan openbaar onderwijs."
+   },
+   {
+    "q": "Welk verschil bestond er tussen klassieke liberalen en socialisten?",
+    "o": [
+     "Liberalen wilden een sterke koning, socialisten een grondwet",
+     "Liberalen beschermden privébezit, socialisten wilden dat inperken",
+     "Liberalen baseerden zich op geloof, socialisten op de natie",
+     "Liberalen wilden standen terug, socialisten juist vrije handel"
+    ],
+    "c": 1,
+    "why": "Voor liberalen hoorde eigendom bij vrijheid, terwijl socialisten het bezit van productiemiddelen als bron van ongelijkheid zagen. Liberalen steunden zelf een grondwet, dus een sterke koning is geen liberaal ideaal."
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "tv": 9,
+  "titel": "de rol van moderne propaganda- en communicatiemiddelen en vormen van massaorganisatie",
+  "kort": "Massa's bereiken en organiseren",
+  "uitleg": "In de eerste helft van de twintigste eeuw konden politici en regeringen in korte tijd miljoenen mensen bereiken. Dat kwam door nieuwe media zoals radio en film, naast kranten en affiches, en doordat meer mensen konden lezen en stemmen. In de wereldoorlogen gebruikten regeringen propaganda om steun en offers te vragen. Totalitaire regimes gingen verder: zij beheersten alle media en organiseerden burgers in jeugdbonden en massabijeenkomsten. Daardoor kregen zij greep op meningen en dagelijks leven.",
+  "voorbeelden": [
+   {
+    "naam": "Propagandaministerie van Goebbels",
+    "jaar": "1933",
+    "waarom": "Het nazibewind bracht pers, radio en film onder controle. De goedkope Volksempfänger bracht de stem van het regime in veel huiskamers."
+   },
+   {
+    "naam": "Reichsparteitag in Neurenberg en de film Triumph des Willens",
+    "jaar": "1934-1935",
+    "waarom": "Honderdduizenden deelnemers toonden eenheid en gehoorzaamheid. De film van Leni Riefenstahl verspreidde dat beeld onder een veel groter publiek."
+   },
+   {
+    "naam": "Britse rekruteringsaffiches",
+    "jaar": "1914",
+    "waarom": "Affiches met minister Kitchener riepen mannen op zich als soldaat te melden. Dat toont dat ook democratieën propaganda inzetten."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "propaganda",
+    "d": "Eenzijdige informatie die bedoeld is om mensen voor een idee of leider te winnen."
+   },
+   {
+    "t": "massamedia",
+    "d": "Communicatiemiddelen waarmee je een groot publiek tegelijk bereikt."
+   },
+   {
+    "t": "massaorganisatie",
+    "d": "Een grote organisatie die brede groepen mobiliseert, zoals een jeugdbond of partij."
+   },
+   {
+    "t": "censuur",
+    "d": "Controle vooraf of achteraf waarbij de overheid ongewenste uitingen verbiedt."
+   },
+   {
+    "t": "indoctrinatie",
+    "d": "Het systematisch en eenzijdig opdringen van denkbeelden."
+   }
+  ],
+  "ezel": "RAF: Radio, Affiche, Film. Daarmee raakt de boodschap razendsnel bij de massa.",
+  "verwar": "KA 38 gaat over de totalitaire staat en ideologie als geheel. KA 37 gaat over de middelen: hoe je massa's bereikt en organiseert, ook in democratieën.",
+  "open": {
+   "q": "Leg uit waarom de radio in de jaren dertig een geschikt propagandamiddel was voor een totalitair regime.",
+   "punten": 2,
+   "model": "Via de radio bereikte een leider miljoenen mensen tegelijk en rechtstreeks, ook wie weinig las (1). Doordat de staat de zenders beheerste, hoorden mensen vooral één boodschap, waardoor het regime de publieke opinie kon sturen (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom was de Hitlerjugend voor het naziregime belangrijk?",
+    "o": [
+     "Zij gaf jongeren inspraak in het bestuur van de partij",
+     "Zij verving het leger bij de verdediging van de grenzen",
+     "Zij hield jongeren buiten politiek en militaire vorming",
+     "Zij vormde jongeren al vroeg volgens de nazi-ideologie"
+    ],
+    "c": 3,
+    "why": "Als massaorganisatie bracht zij jongeren buiten school en gezin de denkbeelden van het regime bij. Inspraak past niet bij het leidersbeginsel, waarin gehoorzaamheid van bovenaf werd geëist."
+   },
+   {
+    "q": "Welke conclusie past bij het gebruik van oorlogsaffiches door Groot-Brittannië in 1914?",
+    "o": [
+     "Ook parlementaire staten gebruikten moderne propaganda",
+     "Alleen dictaturen probeerden de bevolking te beïnvloeden",
+     "Het Britse bestuur werd door propaganda totalitair",
+     "Affiches speelden na de komst van radio geen rol meer"
+    ],
+    "c": 0,
+    "why": "Groot-Brittannië had een parlement en gebruikte toch propaganda om soldaten te werven. Propaganda koppel je snel aan dictaturen, maar daar was de controle over alle media en burgers juist het onderscheidende kenmerk."
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "tv": 9,
+  "titel": "het in praktijk brengen van de totalitaire ideologieën communisme en fascisme/nationaalsocialisme",
+  "kort": "Totale staatsmacht in naam van ideologie",
+  "uitleg": "Na de Eerste Wereldoorlog kwamen in Rusland, Italië en Duitsland bewegingen aan de macht die de hele samenleving naar hun ideologie wilden vormen. Oorlogsellende, economische crisis en teleurstelling in de democratie gaven hun aanhang. Communisten wilden een klasseloze samenleving, fascisten een sterke natie onder één leider en nationaalsocialisten bovendien een raszuivere volksgemeenschap. In de praktijk ontstonden eenpartijstaten met terreur, censuur en een leiderscultus. Daardoor verloren burgers hun vrijheid en vielen miljoenen slachtoffers.",
+  "voorbeelden": [
+   {
+    "naam": "Collectivisatie onder Stalin",
+    "jaar": "vanaf 1929",
+    "waarom": "Boeren moesten land en vee afstaan aan collectieve bedrijven. Dwang en opgelegde graanleveringen droegen bij aan een hongersnood met miljoenen doden, onder meer in Oekraïne."
+   },
+   {
+    "naam": "De Machtigingswet en gelijkschakeling",
+    "jaar": "1933",
+    "waarom": "Hitler kon voortaan wetten maken zonder parlement. Partijen, vakbonden en media werden uitgeschakeld of onder nazicontrole gebracht."
+   },
+   {
+    "naam": "Mussolini vestigt een dictatuur in Italië",
+    "jaar": "1922-1926",
+    "waarom": "Na de Mars op Rome werd Mussolini premier. Daarna schakelde hij de oppositie uit en bouwde een fascistische eenpartijstaat."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "totalitarisme",
+    "d": "Een systeem waarin de staat het hele openbare en persoonlijke leven wil beheersen."
+   },
+   {
+    "t": "communisme",
+    "d": "Ideologie die streeft naar een klasseloze samenleving zonder privébezit van productiemiddelen."
+   },
+   {
+    "t": "fascisme",
+    "d": "Ideologie die natie, leider, strijd en gehoorzaamheid boven het individu stelt."
+   },
+   {
+    "t": "nationaalsocialisme",
+    "d": "Duitse variant van het fascisme waarin rassenleer en antisemitisme centraal staan."
+   },
+   {
+    "t": "gelijkschakeling",
+    "d": "Het onder controle van de nazi's brengen van alle organisaties en instellingen."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Absolutisme (KA 23) concentreert macht bij een vorst, maar beheerst niet ieders denken. Een totalitair regime wil met ideologie, massaorganisatie en terreur ook gezin, school en meningen sturen.",
+  "open": {
+   "q": "Noem een overeenkomst tussen communisme en nationaalsocialisme in de praktijk en een verschil in ideologie.",
+   "punten": 2,
+   "model": "Overeenkomst: beide regimes vestigden een eenpartijstaat met censuur, terreur en leiderscultus (1). Verschil: het communisme ging uit van klassenstrijd en streefde naar een klasseloze samenleving, het nationaalsocialisme ging uit van rassenleer en een raszuivere volksgemeenschap (1)."
+  },
+  "mc": [
+   {
+    "q": "Welk kenmerk onderscheidt het nationaalsocialisme van het communisme?",
+    "o": [
+     "Het gebruik van een geheime politie tegen vijanden",
+     "De verheerlijking van een onaantastbare politieke leider",
+     "De overtuiging dat rassen ongelijkwaardig zijn",
+     "De uitschakeling van andere politieke partijen"
+    ],
+    "c": 2,
+    "why": "Rassenleer was de kern van de nazi-ideologie, terwijl het communisme van klassen uitging. Leiderscultus en geheime politie zijn verleidelijke antwoorden, maar kwamen ook onder Stalin voor."
+   },
+   {
+    "q": "Waarom is de collectivisatie in de Sovjet-Unie een voorbeeld van totalitaire politiek?",
+    "o": [
+     "De staat gaf boeren vrijheid om hun oogst zelf te verkopen",
+     "De staat dwong een ideologisch plan af in het dagelijks leven",
+     "De staat herstelde de macht van adellijke grootgrondbezitters",
+     "De staat liet boeren in vrije verkiezingen over land beslissen"
+    ],
+    "c": 1,
+    "why": "Het communistische ideaal zonder privébezit werd met dwang doorgevoerd, tot in het bedrijf van elke boer. Zelf verkopen was in de jaren twintig onder de NEP deels toegestaan, maar dat werd nu juist teruggedraaid."
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "tv": 9,
+  "titel": "de crisis van het wereldkapitalisme",
+  "kort": "Beurskrach wordt wereldwijde depressie",
+  "uitleg": "In oktober 1929 stortten de aandelenkoersen in New York in, nadat speculatie, geleend geld en overproductie een zeepbel hadden veroorzaakt. Banken gingen failliet, bedrijven ontsloegen personeel en de vraag naar producten daalde. Doordat Amerikaanse leningen werden teruggetrokken en landen hun markten afschermden, verspreidde de crisis zich over de wereld. Miljoenen mensen werden werkloos, waardoor het vertrouwen in het vrije kapitalisme en vaak ook in de democratie afnam. Regeringen gingen daarom op verschillende manieren meer in de economie ingrijpen.",
+  "voorbeelden": [
+   {
+    "naam": "De beurskrach op Wall Street",
+    "jaar": "oktober 1929",
+    "waarom": "De koersval vernietigde spaargeld en vertrouwen. Het was het begin van een neerwaartse spiraal in de Verenigde Staten en daarbuiten."
+   },
+   {
+    "naam": "Massawerkloosheid in Duitsland",
+    "jaar": "1932",
+    "waarom": "Ongeveer zes miljoen Duitsers waren als werkloos geregistreerd. De wanhoop vergrootte de aanhang van extreme partijen zoals de NSDAP en de KPD."
+   },
+   {
+    "naam": "De New Deal van Roosevelt",
+    "jaar": "vanaf 1933",
+    "waarom": "De Amerikaanse overheid startte werkprojecten en kreeg meer toezicht op banken. Dat brak met het idee dat de markt zichzelf wel herstelt."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "beurskrach",
+    "d": "Een plotselinge en sterke daling van aandelenkoersen."
+   },
+   {
+    "t": "overproductie",
+    "d": "De situatie waarin meer wordt gemaakt dan mensen kunnen of willen kopen."
+   },
+   {
+    "t": "protectionisme",
+    "d": "Bescherming van de eigen economie, bijvoorbeeld met hoge invoerrechten."
+   },
+   {
+    "t": "New Deal",
+    "d": "Het pakket hervormingen en werkprojecten waarmee Roosevelt de crisis bestreed."
+   },
+   {
+    "t": "Dawesplan",
+    "d": "Regeling uit 1924 voor Duitse herstelbetalingen, gekoppeld aan Amerikaanse leningen."
+   }
+  ],
+  "ezel": "BBB: Beurs klapt, Banken vallen, Banen weg. In die volgorde.",
+  "verwar": "De Republiek van Weimar kende al in 1923 een crisis: hyperinflatie. In 1929 begon een andere, wereldwijde crisis met dalende prijzen en massawerkloosheid.",
+  "open": {
+   "q": "Leg uit waardoor een beurskrach in New York ook Duitsland zwaar trof.",
+   "punten": 2,
+   "model": "De Duitse economie steunde na het Dawesplan sterk op Amerikaanse leningen (1). Na de krach haalden Amerikaanse banken hun geld terug, waardoor Duitse bedrijven en banken failliet gingen en de werkloosheid opliep (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom brak de New Deal met de gangbare liberale economische opvattingen?",
+    "o": [
+     "De staat ging zelf werk scheppen en banken controleren",
+     "De staat bracht alle Amerikaanse fabrieken in eigendom",
+     "De staat verlaagde de uitgaven om de markt rust te geven",
+     "De staat schafte de vrije verkiezingen tijdelijk helemaal af"
+    ],
+    "c": 0,
+    "why": "Roosevelt liet de overheid actief ingrijpen, terwijl liberalen vooral op zelfherstel van de markt vertrouwden. Alle fabrieken overnemen zou communistisch zijn: de New Deal wilde het kapitalisme juist redden."
+   },
+   {
+    "q": "Welk politiek gevolg had de economische crisis in Duitsland?",
+    "o": [
+     "Het verdrag van Versailles werd daardoor ondertekend",
+     "De keizer keerde daardoor terug op de Duitse troon",
+     "De gematigde partijen wonnen daardoor alle verkiezingen",
+     "De extreme partijen kregen daardoor veel meer stemmen"
+    ],
+    "c": 3,
+    "why": "Werkloosheid en wanhoop dreven kiezers naar de NSDAP en de KPD, terwijl gematigde partijen steun verloren. Versailles werd al in 1919 getekend en is dus geen gevolg."
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "tv": 9,
+  "titel": "het voeren van twee wereldoorlogen",
+  "kort": "Twee totale oorlogen op wereldschaal",
+  "uitleg": "Tussen 1914 en 1918 en tussen 1939 en 1945 vochten grote machtsblokken oorlogen uit op meerdere continenten. Aan de eerste droegen bondgenootschappen, nationalisme, militarisme en imperialisme bij; de aanslag in Sarajevo was de aanleiding. De tweede kwam vooral voort uit de expansiepolitiek van nazi-Duitsland, Japan en Italië. Onvrede over Versailles en de economische crisis hadden daarvoor in Duitsland de bodem gelegd. Door industrie en techniek werden het totale oorlogen met tientallen miljoenen doden. Daardoor verzwakte Europa en werden de Verenigde Staten en de Sovjet-Unie supermachten.",
+  "voorbeelden": [
+   {
+    "naam": "De Slag aan de Somme",
+    "jaar": "1916",
+    "waarom": "Machinegeweren, artillerie en loopgraven zorgden voor ruim een miljoen doden en gewonden zonder doorbraak. De slag toont de geïndustrialiseerde massaoorlog."
+   },
+   {
+    "naam": "De Duitse inval in Polen",
+    "jaar": "1 september 1939",
+    "waarom": "Hitler wilde Lebensraum in het oosten veroveren. Groot-Brittannië en Frankrijk verklaarden daarop de oorlog, waarmee in Europa de Tweede Wereldoorlog begon."
+   },
+   {
+    "naam": "De aanval op Pearl Harbor",
+    "jaar": "7 december 1941",
+    "waarom": "Japan viel de Amerikaanse vloot op Hawaii aan. Daardoor raakten de Verenigde Staten direct in de oorlog betrokken en werd het conflict echt mondiaal."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "totale oorlog",
+    "d": "Een oorlog waarin de hele economie en bevolking worden ingezet."
+   },
+   {
+    "t": "bondgenootschap",
+    "d": "Een afspraak tussen landen om elkaar bij oorlog te steunen."
+   },
+   {
+    "t": "loopgravenoorlog",
+    "d": "Een oorlog waarin legers zich ingraven en nauwelijks terrein winnen."
+   },
+   {
+    "t": "appeasement",
+    "d": "De politiek om een agressor concessies te doen in de hoop oorlog te voorkomen."
+   },
+   {
+    "t": "Verdrag van Versailles",
+    "d": "Het vredesverdrag uit 1919 dat Duitsland gebied, wapens en herstelbetalingen kostte."
+   }
+  ],
+  "ezel": "BINT maakt de lont van 1914: Bondgenootschappen, Imperialisme, Nationalisme, Troepenopbouw. Sarajevo is het lucifertje.",
+  "verwar": "KA 40 gaat over oorzaken, verloop en gevolgen van de oorlogen. Draait de vraag om massavernietigingswapens of burgers als slachtoffer en deelnemer, dan is het KA 43.",
+  "open": {
+   "q": "Leg het verschil uit tussen de aanleiding en een dieperliggende oorzaak van de Eerste Wereldoorlog.",
+   "punten": 2,
+   "model": "De aanleiding was de moord op Franz Ferdinand in Sarajevo in juni 1914, die het conflict direct in gang zette (1). Een dieperliggende oorzaak was bijvoorbeeld het stelsel van bondgenootschappen, waardoor een regionaal conflict kon uitgroeien tot een grote oorlog (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom noemen historici de Eerste Wereldoorlog een totale oorlog?",
+    "o": [
+     "Alle landen van de wereld vochten mee aan het front",
+     "De oorlog eindigde in de totale bezetting van Duitsland",
+     "De hele economie en bevolking werden ingeschakeld",
+     "De legers vochten van begin tot eind met atoomwapens"
+    ],
+    "c": 2,
+    "why": "Ook het thuisfront werkte mee, bijvoorbeeld vrouwen in munitiefabrieken. Totaal slaat dus niet op deelname van alle landen: verschillende staten, waaronder Nederland, bleven neutraal."
+   },
+   {
+    "q": "Welk verband bestaat er tussen het Verdrag van Versailles en de Tweede Wereldoorlog?",
+    "o": [
+     "Het verdrag verplichtte Duitsland om Polen aan te vallen",
+     "Het verdrag wekte wrok die Hitler politiek uitbuitte",
+     "Het verdrag gaf Duitsland zijn koloniën in Afrika terug",
+     "Het verdrag verbond Duitsland militair met Frankrijk"
+    ],
+    "c": 1,
+    "why": "Hitler won steun met de belofte de als vernederend ervaren vrede ongedaan te maken. Het verdrag was een voedingsbodem, geen verplichting tot oorlog: de aanval op Polen was een keuze van het naziregime."
+   }
+  ]
+ },
+ {
+  "n": 41,
+  "tv": 9,
+  "titel": "racisme en discriminatie die leidden tot genocide, in het bijzonder op de joden",
+  "kort": "Van uitsluiting tot massamoord",
+  "uitleg": "De nazi's bouwden hun politiek op een rassenleer waarin joden als minderwaardig en gevaarlijk werden voorgesteld. Zij sloten aan bij eeuwenoud antisemitisme en gaven joden de schuld van de nederlaag van 1918 en de crisis. Na 1933 volgden stap voor stap boycots, ontslag, ontrechting en geweld. Tijdens de oorlog, vooral na de inval in de Sovjet-Unie in 1941, ging dit over in systematische massamoord. Ongeveer zes miljoen joden werden vermoord; ook Roma en Sinti werden slachtoffer van genocide en mensen met een beperking van massamoord.",
+  "voorbeelden": [
+   {
+    "naam": "De Neurenberger wetten",
+    "jaar": "1935",
+    "waarom": "Joden verloren hun Duitse staatsburgerschap en mochten niet meer met niet-joden trouwen. Discriminatie werd zo staatsbeleid."
+   },
+   {
+    "naam": "De Kristallnacht",
+    "jaar": "9-10 november 1938",
+    "waarom": "Nazi's vernielden synagogen en winkels, vermoordden joden en sloten ongeveer 30.000 joodse mannen op in kampen. De vervolging ging over in openlijk, georganiseerd geweld."
+   },
+   {
+    "naam": "Wannseeconferentie en vernietigingskampen",
+    "jaar": "1942",
+    "waarom": "Hoge functionarissen stemden de moord op de Europese joden bestuurlijk af. In kampen zoals Auschwitz-Birkenau, Sobibor en Treblinka werden mensen op industriële wijze vermoord."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "genocide",
+    "d": "Handelingen met de bedoeling een volk of bevolkingsgroep geheel of gedeeltelijk uit te roeien."
+   },
+   {
+    "t": "Holocaust of Shoah",
+    "d": "De systematische moord op ongeveer zes miljoen joden door nazi-Duitsland en helpers."
+   },
+   {
+    "t": "antisemitisme",
+    "d": "Vooroordelen, discriminatie en haat tegen joden."
+   },
+   {
+    "t": "rassenleer",
+    "d": "De onjuiste theorie dat mensen in hogere en lagere rassen te verdelen zijn."
+   },
+   {
+    "t": "deportatie",
+    "d": "Het gedwongen wegvoeren van mensen naar een andere plaats, zoals een kamp."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Racisme en discriminatie zijn nog niet hetzelfde als genocide: daarbij is het doel een groep te vernietigen. KA 38 gaat over de ideologie en staat, KA 41 over de vervolging en moord die eruit volgden.",
+  "open": {
+   "q": "Leg aan de hand van twee stappen uit dat de vervolging van joden door nazi-Duitsland geleidelijk verergerde.",
+   "punten": 2,
+   "model": "Bijvoorbeeld: in 1935 ontnamen de Neurenberger wetten joden hun rechten als burger (1). Vanaf 1941 en 1942 ging de vervolging over in systematische massamoord door massa-executies en in vernietigingskampen (1). Andere juiste stappen in de goede volgorde zijn ook goed."
+  },
+  "mc": [
+   {
+    "q": "Wat veranderde er voor joodse Duitsers door de Neurenberger wetten van 1935?",
+    "o": [
+     "Zij werden meteen naar vernietigingskampen gebracht",
+     "Zij kregen een eigen staat binnen het Duitse Rijk",
+     "Zij moesten allemaal dienst nemen in het Duitse leger",
+     "Zij verloren wettelijk hun rechten als staatsburger"
+    ],
+    "c": 3,
+    "why": "De wetten legden de uitsluiting juridisch vast. Vernietigingskampen worden er vaak direct aan gekoppeld, maar die kwamen pas tijdens de oorlog: de vervolging verliep in stappen."
+   },
+   {
+    "q": "Welke omstandigheid droeg bij aan de overgang van vervolging naar systematische massamoord?",
+    "o": [
+     "De oorlog in het oosten, die de nazipolitiek radicaliseerde",
+     "De economische crisis, die in 1941 haar dieptepunt bereikte",
+     "Het Verdrag van Versailles, dat jodenvervolging voorschreef",
+     "De Duitse nederlaag, die de vervolging voor het eerst opriep"
+    ],
+    "c": 0,
+    "why": "Na de inval in de Sovjet-Unie in 1941 begonnen massa-executies en kwam een groot aantal joden onder nazibestuur. De economische crisis hielp Hitler aan de macht, maar had haar dieptepunt al rond 1932."
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "tv": 9,
+  "titel": "de Duitse bezetting van Nederland",
+  "kort": "Leven onder bezetting, 1940-1945",
+  "uitleg": "Op 10 mei 1940 viel Duitsland het neutrale Nederland binnen; na het bombardement op Rotterdam gaf het leger zich over. Hitler stelde een burgerlijk bestuur in onder Seyss-Inquart, dat het Nederlandse ambtenarenapparaat grotendeels liet doorwerken. Eerst probeerde de bezetter de bevolking voor zich te winnen, maar vanaf 1941 werd het regime harder. Joden werden geregistreerd, uitgesloten en weggevoerd, terwijl mannen tot arbeid in Duitsland werden gedwongen. De bevolking reageerde met aanpassing, samenwerking of verzet, tot de bevrijding in 1944 en 1945.",
+  "voorbeelden": [
+   {
+    "naam": "De Februaristaking",
+    "jaar": "25-26 februari 1941",
+    "waarom": "Tienduizenden mensen in en rond Amsterdam staakten tegen de razzia's op joden. De bezetter sloeg de staking met geweld neer en trad daarna harder op."
+   },
+   {
+    "naam": "Deportaties via Westerbork",
+    "jaar": "1942-1944",
+    "waarom": "Ruim honderdduizend mensen, vooral joden, werden vanuit dit kamp weggevoerd. Ongeveer driekwart van de joden in Nederland overleefde de oorlog niet."
+   },
+   {
+    "naam": "De Hongerwinter",
+    "jaar": "1944-1945",
+    "waarom": "Na de spoorwegstaking blokkeerde de bezetter tijdelijk voedseltransporten naar het westen. Door tekorten aan voedsel en brandstof stierven minstens 20.000 mensen."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "collaboratie",
+    "d": "Samenwerking met de bezetter."
+   },
+   {
+    "t": "accommodatie",
+    "d": "Je aanpassen aan de bezetting om het gewone leven zo veel mogelijk door te laten gaan."
+   },
+   {
+    "t": "verzet",
+    "d": "Handelingen die de bezetter bewust tegenwerken, zoals onderduikhulp of illegale kranten."
+   },
+   {
+    "t": "Arbeitseinsatz",
+    "d": "De gedwongen tewerkstelling van mensen uit bezette gebieden voor de Duitse economie."
+   },
+   {
+    "t": "razzia",
+    "d": "Een georganiseerde klopjacht waarbij groepen mensen worden opgepakt."
+   }
+  ],
+  "ezel": "",
+  "verwar": "KA 41 gaat over de genocide als geheel, KA 42 over alles wat de bezetting in Nederland betekende. De deportatie van Nederlandse joden kan bij beide passen; stem je uitleg af op het gevraagde KA.",
+  "open": {
+   "q": "Leg uit waarom de bezetter vanaf 1941 harder ging optreden in Nederland.",
+   "punten": 2,
+   "model": "Protest zoals de Februaristaking maakte duidelijk dat de bevolking zich niet vrijwillig voor het nationaalsocialisme liet winnen (1). Bovendien vergde de oorlog steeds meer arbeiders en goederen, waardoor de bezetter dwang gebruikte, zoals de Arbeitseinsatz (1)."
+  },
+  "mc": [
+   {
+    "q": "Een burgemeester blijft in 1941 aan omdat hij erger hoopt te voorkomen en voert Duitse regels uit. Hoe typeer je zijn houding het best?",
+    "o": [
+     "Als actief gewapend verzet",
+     "Als accommodatie",
+     "Als ideologische collaboratie",
+     "Als neutraliteitspolitiek"
+    ],
+    "c": 1,
+    "why": "Hij past zich aan zonder overtuigd nazi te zijn, dus accommodatie past het best. Ideologische collaboratie vereist steun aan de nazi-ideeën, al konden de gevolgen van uitvoerende medewerking ook ernstig zijn."
+   },
+   {
+    "q": "Wat was de directe aanleiding van de Februaristaking in 1941?",
+    "o": [
+     "De voedseltekorten in de grote steden",
+     "De invoering van dwangarbeid in Duitsland",
+     "De razzia's op joodse mannen in Amsterdam",
+     "De landing van geallieerden in Normandië"
+    ],
+    "c": 2,
+    "why": "De eerste grote razzia's in Amsterdam brachten arbeiders en anderen tot staken. Voedseltekorten horen vooral bij de Hongerwinter van 1944-1945, dus veel later in de bezetting."
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "tv": 9,
+  "titel": "verwoestingen op niet eerder vertoonde schaal door massavernietigingswapens en de betrokkenheid van de burgerbevolking bij oorlogvoering",
+  "kort": "Massavernietiging treft ook burgers",
+  "uitleg": "In de twintigste eeuw maakten wetenschap en industrie wapens mogelijk die in korte tijd enorme aantallen mensen konden doden. In de Eerste Wereldoorlog werd op grote schaal gifgas gebruikt, in de Tweede Wereldoorlog volgden grootschalige bombardementen en de atoombom. Omdat burgers in fabrieken voor de oorlog werkten, zagen legers steden als doelwit. Daardoor verdween de scheiding tussen front en thuisfront. In de Tweede Wereldoorlog vielen dan ook meer doden onder burgers dan onder militairen.",
+  "voorbeelden": [
+   {
+    "naam": "Gifgas bij Ieper",
+    "jaar": "1915",
+    "waarom": "Duitse troepen zetten op grote schaal chloorgas in. Het was een begin van het gebruik van chemische massavernietigingswapens aan het westfront."
+   },
+   {
+    "naam": "Het bombardement op Hamburg",
+    "jaar": "juli 1943",
+    "waarom": "Geallieerde vliegtuigen veroorzaakten een vuurstorm waarin tienduizenden inwoners omkwamen. De aanval trof industrie en burgers tegelijk."
+   },
+   {
+    "naam": "Hiroshima en Nagasaki",
+    "jaar": "6 en 9 augustus 1945",
+    "waarom": "Twee Amerikaanse atoombommen doodden tot eind 1945 naar schatting meer dan 100.000 mensen, vooral burgers. Kort daarna capituleerde Japan."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "massavernietigingswapen",
+    "d": "Een nucleair, chemisch of biologisch wapen dat zeer veel slachtoffers tegelijk kan maken."
+   },
+   {
+    "t": "thuisfront",
+    "d": "De bevolking die niet vecht, maar de oorlog wel ondersteunt en ondergaat."
+   },
+   {
+    "t": "strategisch bombardement",
+    "d": "Een aanval op steden of industrie om economie en moreel van de vijand te breken."
+   },
+   {
+    "t": "oorlogsindustrie",
+    "d": "Bedrijven die wapens en andere goederen voor de oorlog maken."
+   }
+  ],
+  "ezel": "",
+  "verwar": "KA 45 gaat over de dreiging van een atoomoorlog in de Koude Oorlog. KA 43 gaat over werkelijke verwoesting en over burgers als slachtoffer en deelnemer in de tijd van de wereldoorlogen.",
+  "open": {
+   "q": "Leg uit waardoor burgers in de wereldoorlogen op twee manieren bij de oorlogvoering betrokken raakten.",
+   "punten": 2,
+   "model": "Als deelnemer: burgers werkten bijvoorbeeld in wapenfabrieken, waardoor zij de oorlog mede mogelijk maakten (1). Als slachtoffer: legers bombardeerden steden om productie en moreel te breken, waardoor veel burgers omkwamen (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom werden steden in de Tweede Wereldoorlog vaak gebombardeerd?",
+    "o": [
+     "Aanvallers wilden productie en moreel van de vijand breken",
+     "Verdragen wezen steden aan als het enige wettige slagveld",
+     "Burgers waren uit de meeste industriesteden al vertrokken",
+     "Bommenwerpers konden militaire doelen buiten steden niet bereiken"
+    ],
+    "c": 0,
+    "why": "In een totale oorlog draagt de hele samenleving de strijd, dus werden fabrieken en bevolking doelwit. Militaire doelen buiten steden werden ook aangevallen; steden kozen legers dus bewust."
+   },
+   {
+    "q": "Welke bron past het best bij dit kenmerkend aspect?",
+    "o": [
+     "Een foto van diplomaten bij het tekenen van een verdrag",
+     "Een grafiek van aandelenkoersen in New York rond 1929",
+     "Een affiche dat boeren oproept lid te worden van een partij",
+     "Een foto van een woonwijk na een groot luchtbombardement"
+    ],
+    "c": 3,
+    "why": "Een verwoeste woonwijk toont zowel de schaal van vernietiging als het lot van burgers. Een affiche kan ook uit oorlogstijd komen, maar een oproep van een partij hoort bij propaganda en massaorganisatie."
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "tv": 9,
+  "titel": "vormen van verzet tegen het West-Europese imperialisme",
+  "kort": "Gekoloniseerde volken komen in verzet",
+  "uitleg": "In de eerste helft van de twintigste eeuw groeide in koloniën het nationaal bewustzijn. Een kleine, vaak westers opgeleide elite leerde ideeën als vrijheid en zelfbeschikking kennen en gebruikte die tegen de overheerser. De wereldoorlogen versterkten dit: koloniën leverden soldaten en grondstoffen, maar kregen zelden de gehoopte rechten terug. Ook bleken Europese landen kwetsbaar, zeker toen Japan in Azië koloniën veroverde. Het verzet liep uiteen van partijen en boycots tot opstanden en legde de basis voor de latere dekolonisatie.",
+  "voorbeelden": [
+   {
+    "naam": "Gandhi en de Zoutmars",
+    "jaar": "1930",
+    "waarom": "Gandhi liep naar zee om zelf zout te winnen, tegen het Britse monopolie in. Het was geweldloze burgerlijke ongehoorzaamheid tegen het koloniale gezag."
+   },
+   {
+    "naam": "Oprichting van de PNI door Soekarno",
+    "jaar": "1927",
+    "waarom": "Deze partij wilde een onafhankelijk Indonesië en weigerde samenwerking met het koloniale bestuur. Nederland arresteerde Soekarno in 1929."
+   },
+   {
+    "naam": "Het bloedbad van Amritsar",
+    "jaar": "1919",
+    "waarom": "Troepen onder Brits bevel schoten op ongewapende Indiërs, terwijl India in de oorlog soldaten had geleverd. De verontwaardiging versterkte het Indiase nationalisme."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "nationaal bewustzijn",
+    "d": "Het besef samen een volk te vormen met een eigen identiteit en recht op zelfbestuur."
+   },
+   {
+    "t": "zelfbeschikkingsrecht",
+    "d": "Het idee dat een volk zelf over zijn bestuur en toekomst mag beslissen."
+   },
+   {
+    "t": "burgerlijke ongehoorzaamheid",
+    "d": "Het bewust en openlijk overtreden van wetten die men onrechtvaardig vindt, zonder geweld."
+   },
+   {
+    "t": "non-coöperatie",
+    "d": "Het weigeren om met het koloniale bestuur samen te werken."
+   }
+  ],
+  "ezel": "",
+  "verwar": "KA 44 gaat over het groeiende verzet en nationaal bewustzijn in de eerste helft van de eeuw. De werkelijke onafhankelijkheid en het einde van de westerse overheersing vallen onder KA 46.",
+  "open": {
+   "q": "Leg uit waardoor een wereldoorlog het nationaal bewustzijn in koloniën versterkte.",
+   "punten": 2,
+   "model": "Koloniën leverden soldaten en middelen en verwachtten daarvoor meer zelfbestuur, maar die verwachting werd vaak teleurgesteld (1). Daardoor groeide het gevoel dat het eigen volk alleen door onafhankelijkheid gelijke rechten zou krijgen (1). Ook goed: Japanse overwinningen toonden dat de kolonisator niet onoverwinnelijk was, waardoor nationalisten zelfvertrouwen kregen."
+  },
+  "mc": [
+   {
+    "q": "Waarom kwamen veel nationalistische leiders in koloniën uit een westers opgeleide elite?",
+    "o": [
+     "Zij wilden het koloniale bestuur vooral in stand houden",
+     "Zij hadden kennis van westerse ideeën over zelfbeschikking",
+     "Zij werden door het moederland als leiders aangesteld",
+     "Zij kwamen als enigen met de Europeanen in aanraking"
+    ],
+    "c": 1,
+    "why": "Door hun opleiding kenden zij begrippen als vrijheid en natie en konden zij de tegenstelling met de koloniale praktijk aanwijzen. Zij waren niet de enigen die Europeanen meemaakten: ook boeren en arbeiders ondergingen het koloniale bestuur."
+   },
+   {
+    "q": "Hoe beïnvloedde de Japanse bezetting van Nederlands-Indië het nationalisme daar?",
+    "o": [
+     "Zij verzwakte het, omdat alle leiders naar Europa vluchtten",
+     "Zij had geen invloed, omdat de Nederlanders bleven besturen",
+     "Zij versterkte het, omdat het Nederlandse gezag snel instortte",
+     "Zij versterkte het, omdat Japan direct onafhankelijkheid gaf"
+    ],
+    "c": 2,
+    "why": "De snelle nederlaag in 1942 brak het aanzien van Nederland en gaf nationalisten ruimte. Japan gaf geen directe onafhankelijkheid: het beloofde die pas laat en Soekarno en Hatta riepen haar uit na de Japanse capitulatie."
+   }
+  ]
+ },
+ {
+  "n": 45,
+  "tv": 10,
+  "titel": "de verdeling van de wereld in twee ideologische blokken in de greep van een wapenwedloop en de daaruit voortvloeiende dreiging van een atoomoorlog",
+  "kort": "Oost tegen West onder atoomdreiging",
+  "uitleg": "Na 1945 viel het bondgenootschap tussen de Verenigde Staten en de Sovjet-Unie uiteen. Het kapitalistische en democratische Westen stond tegenover het communistische Oosten, en beide wantrouwden elkaars bedoelingen. Daardoor ontstonden invloedssferen en militaire bondgenootschappen: de NAVO en het Warschaupact. Omdat geen van beide wilde achterblijven, bouwden zij steeds meer kernwapens. De angst voor wederzijdse vernietiging voorkwam een directe oorlog, maar in landen als Korea en Vietnam werd wel gevochten.",
+  "voorbeelden": [
+   {
+    "naam": "De Blokkade van Berlijn",
+    "jaar": "1948-1949",
+    "waarom": "Stalin sloot de toegangswegen over land naar West-Berlijn af en het Westen bevoorraadde de stad door de lucht. Berlijn werd zo het zichtbare breukvlak tussen de blokken."
+   },
+   {
+    "naam": "De Cubacrisis",
+    "jaar": "oktober 1962",
+    "waarom": "Sovjetraketten op Cuba brachten de wereld dicht bij een atoomoorlog. De leiders sloten een compromis, waarna een directe verbinding en eerste kernwapenafspraken volgden."
+   },
+   {
+    "naam": "Het INF-verdrag",
+    "jaar": "1987",
+    "waarom": "Reagan en Gorbatsjov spraken af hun middellange- en kortereafstandsraketten op land te vernietigen. Dat laat zien hoe ontspanning de wapenwedloop afremde."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Koude Oorlog",
+    "d": "De vijandschap tussen Oost en West van ongeveer 1945 tot 1991, zonder directe oorlog tussen de supermachten."
+   },
+   {
+    "t": "containment",
+    "d": "De Amerikaanse politiek om uitbreiding van het communisme tegen te houden."
+   },
+   {
+    "t": "wapenwedloop",
+    "d": "Een wedstrijd waarin tegenstanders steeds meer en betere wapens willen hebben."
+   },
+   {
+    "t": "afschrikking",
+    "d": "Een aanval voorkomen door te dreigen met een vernietigende tegenaanval."
+   },
+   {
+    "t": "invloedssfeer",
+    "d": "Een gebied waarin een grote mogendheid grote invloed op andere staten heeft."
+   }
+  ],
+  "ezel": "NAVO in 1949, Warschaupact in 1955: eerst sluit West zich aaneen, zes jaar later volgt Oost.",
+  "verwar": "De verwoesting van Hiroshima hoort bij KA 43. Bij KA 45 gaat het om de dreiging van zo'n oorlog tussen twee ideologische blokken.",
+  "open": {
+   "q": "Leg uit waarom kernwapens in de Koude Oorlog zowel dreiging als terughoudendheid veroorzaakten.",
+   "punten": 2,
+   "model": "Dreiging: beide blokken konden elkaar met steeds meer kernwapens vernietigen, waardoor een conflict kon uitlopen op een ramp (1). Terughoudendheid: omdat een aanval een vernietigend antwoord zou uitlokken, vermeden de supermachten een directe oorlog (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom was de Berlijnse Muur uit 1961 een symbool van de ideologische tegenstelling?",
+    "o": [
+     "Hij beschermde West-Berlijn tegen Sovjetraketten",
+     "Hij markeerde de grens tussen Duitsland en Polen",
+     "Hij werd door de NAVO als verdedigingslinie gebouwd",
+     "Hij hield Oost-Duitsers weg uit het vrije Westen"
+    ],
+    "c": 3,
+    "why": "De DDR bouwde de muur om de vlucht van inwoners naar het Westen te stoppen. Hij was dus geen westerse verdediging: juist het communistische bestuur sloot zijn eigen bevolking in."
+   },
+   {
+    "q": "Welke gebeurtenis past bij de poging om communistische uitbreiding tegen te houden?",
+    "o": [
+     "Het Amerikaanse Marshallplan van 1947",
+     "De oprichting van het Warschaupact in 1955",
+     "De Russische inval in Hongarije in 1956",
+     "De val van de Berlijnse Muur in 1989"
+    ],
+    "c": 0,
+    "why": "De Verenigde Staten gaven economische hulp, mede omdat armoede het communisme aantrekkelijk kon maken. Het Warschaupact was ook een blokmaatregel, maar dan van de Sovjet-Unie en haar bondgenoten."
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "tv": 10,
+  "titel": "de dekolonisatie die een eind maakte aan de westerse hegemonie in de wereld",
+  "kort": "Koloniën worden onafhankelijke staten",
+  "uitleg": "Na de Tweede Wereldoorlog werden in enkele decennia tientallen koloniën in Azië en Afrika onafhankelijk. Europese landen waren verzwakt, terwijl nationalistische bewegingen juist sterker waren geworden. Bovendien steunden de Verenigde Staten en de Sovjet-Unie het oude koloniale stelsel meestal niet. Soms verliep de overdracht door onderhandeling, soms na een bloedige oorlog. Daardoor verloor West-Europa zijn overheersende positie en kwamen nieuwe staten op, al bleven economische afhankelijkheid en grensconflicten vaak bestaan.",
+  "voorbeelden": [
+   {
+    "naam": "Indonesië",
+    "jaar": "1945-1949",
+    "waarom": "Soekarno en Hatta riepen op 17 augustus 1945 de onafhankelijkheid uit. Nederland voerde een gewelddadige oorlog en droeg onder internationale druk in december 1949 de soevereiniteit over."
+   },
+   {
+    "naam": "India en Pakistan",
+    "jaar": "1947",
+    "waarom": "Groot-Brittannië trok zich terug en Brits-Indië werd gesplitst. De deling leidde tot massale volksverhuizing en geweld met honderdduizenden tot mogelijk een miljoen doden."
+   },
+   {
+    "naam": "Het Afrikajaar",
+    "jaar": "1960",
+    "waarom": "Zeventien Afrikaanse landen werden in één jaar onafhankelijk. Dat maakt het tempo zichtbaar waarin de Europese macht verdween."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "dekolonisatie",
+    "d": "Het proces waarin koloniën onafhankelijke staten worden."
+   },
+   {
+    "t": "hegemonie",
+    "d": "Overheersende macht van een land of groep landen over andere."
+   },
+   {
+    "t": "soevereiniteitsoverdracht",
+    "d": "De officiële overdracht van het hoogste gezag aan een nieuwe staat."
+   },
+   {
+    "t": "Derde Wereld",
+    "d": "Benaming uit de Koude Oorlog voor landen buiten beide blokken, vaak voormalige koloniën."
+   },
+   {
+    "t": "neokolonialisme",
+    "d": "Blijvende, vooral economische, afhankelijkheid van voormalige koloniën."
+   }
+  ],
+  "ezel": "",
+  "verwar": "KA 44 gaat over verzet en nationaal bewustzijn tijdens de koloniale overheersing, vooral voor 1950. KA 46 gaat over het onafhankelijk worden en het verlies van westerse macht.",
+  "open": {
+   "q": "Leg uit waarom de Tweede Wereldoorlog de dekolonisatie versnelde. Noem een reden in Europa en een reden in de koloniën.",
+   "punten": 2,
+   "model": "In Europa: landen kwamen verarmd en militair verzwakt uit de oorlog, waardoor zij hun koloniën moeilijker konden behouden (1). In de koloniën: nationalisten waren sterker geworden, bijvoorbeeld doordat Japan de westerse machthebbers had verslagen en het koloniale gezag was aangetast (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom zetten de Verenigde Staten Nederland in 1949 onder druk om Indonesië los te laten?",
+    "o": [
+     "Zij wilden Indonesië zelf als Amerikaanse kolonie besturen",
+     "Zij vonden dat Nederland te weinig soldaten had gestuurd",
+     "Zij vreesden dat de oorlog het communisme zou versterken",
+     "Zij wilden dat Japan het bestuur in de archipel terugkreeg"
+    ],
+    "c": 2,
+    "why": "Amerika zag in Soekarno's regering, die een communistische opstand had neergeslagen, een beter bolwerk tegen het communisme dan in een koloniale oorlog. Zelf besturen was niet het doel, al wilde het wel invloed."
+   },
+   {
+    "q": "Welke uitspraak laat het einde van de westerse hegemonie het duidelijkst zien?",
+    "o": [
+     "In 1885 maakten Europese landen afspraken over heel Afrika",
+     "In 1960 traden veel nieuwe Afrikaanse staten toe tot de VN",
+     "In 1919 behielden Groot-Brittannië en Frankrijk hun koloniën",
+     "In 1957 richtten zes West-Europese landen de EEG op"
+    ],
+    "c": 1,
+    "why": "Voormalige koloniën namen als soevereine staten deel aan de wereldpolitiek. De oprichting van de EEG is ook na de oorlog, maar gaat over Europese eenwording en niet over het verlies van koloniale macht."
+   }
+  ]
+ },
+ {
+  "n": 47,
+  "tv": 10,
+  "titel": "de eenwording van Europa",
+  "kort": "Samenwerken voor vrede en welvaart",
+  "uitleg": "Na twee wereldoorlogen zochten West-Europese landen een manier om nieuwe oorlog te voorkomen. Zij begonnen in de jaren vijftig met samenwerking in kolen en staal en breidden die uit tot een gemeenschappelijke markt. Ook wederopbouw, de dreiging van de Sovjet-Unie en Amerikaanse steun stimuleerden de samenwerking. Daardoor droegen lidstaten steeds meer bevoegdheden over. Na het einde van de Koude Oorlog ontstonden de Europese Unie en de euro en traden veel Midden- en Oost-Europese landen toe, terwijl discussie over nationale zelfstandigheid bleef.",
+  "voorbeelden": [
+   {
+    "naam": "Europese Gemeenschap voor Kolen en Staal",
+    "jaar": "1951-1952",
+    "waarom": "Frankrijk, West-Duitsland, Italië en de Benelux plaatsten kolen en staal onder gezamenlijk gezag. Daardoor werd het moeilijker om in het geheim een oorlog tegen elkaar voor te bereiden."
+   },
+   {
+    "naam": "Verdrag van Rome",
+    "jaar": "1957",
+    "waarom": "De zes landen richtten de Europese Economische Gemeenschap op. Samenwerking in één sector groeide uit tot een gemeenschappelijke markt."
+   },
+   {
+    "naam": "Verdrag van Maastricht",
+    "jaar": "1992",
+    "waarom": "Lidstaten legden de basis voor de Europese Unie en de latere euro. De samenwerking werd dus ook politiek en monetair."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "supranationaal",
+    "d": "Boven de staten: besluiten van een gezamenlijk orgaan binden de lidstaten."
+   },
+   {
+    "t": "Europese integratie",
+    "d": "Het proces waarin Europese landen steeds nauwer samenwerken en bevoegdheden delen."
+   },
+   {
+    "t": "gemeenschappelijke markt",
+    "d": "Een gebied waarin goederen, diensten, personen en kapitaal vrij kunnen bewegen."
+   },
+   {
+    "t": "soevereiniteit",
+    "d": "Het recht van een staat om zelf de hoogste beslissingen te nemen."
+   }
+  ],
+  "ezel": "KEM: Kolen en staal (1951), EEG (1957), Maastricht (1992). Europa groeit van staal naar munt.",
+  "verwar": "Verwar de EU niet met de NAVO. De NAVO is een militair bondgenootschap met de Verenigde Staten (KA 45), de EU begon als economische samenwerking van Europese landen.",
+  "open": {
+   "q": "Leg uit dat de oprichting van de EGKS zowel een economisch als een politiek doel had.",
+   "punten": 2,
+   "model": "Economisch: gezamenlijk beheer van kolen en staal hielp bij wederopbouw en handel (1). Politiek: omdat deze grondstoffen nodig zijn voor wapens en onder gezamenlijk toezicht kwamen, werd een nieuwe oorlog tussen vooral Frankrijk en Duitsland minder waarschijnlijk (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom begon de Europese samenwerking juist met kolen en staal?",
+    "o": [
+     "Deze producten waren onmisbaar voor de oorlogsindustrie",
+     "Deze producten werden alleen in Frankrijk gewonnen",
+     "Deze producten waren nodig voor de invoering van de euro",
+     "Deze producten kwamen vooral uit de Europese koloniën"
+    ],
+    "c": 0,
+    "why": "Wie kolen en staal samen beheert, maakt heimelijke bewapening moeilijk en stimuleert tegelijk de wederopbouw. De euro kwam pas decennia later en speelde in 1951 geen rol."
+   },
+   {
+    "q": "Welk gevolg had het einde van de Koude Oorlog voor de Europese eenwording?",
+    "o": [
+     "De Europese landen schaften hun gezamenlijke markt af",
+     "De zes oprichters traden uit de Europese samenwerking",
+     "De Sovjet-Unie werd een van de lidstaten van de EU",
+     "De voormalige Oostbloklanden konden later lid worden"
+    ],
+    "c": 3,
+    "why": "Toen de deling van Europa verdween, konden landen als Polen en Hongarije in 2004 toetreden. De Sovjet-Unie viel in 1991 uiteen en werd nooit lid, al traden de Baltische staten wel toe."
+   }
+  ]
+ },
+ {
+  "n": 48,
+  "tv": 10,
+  "titel": "de toenemende westerse welvaart die vanaf de jaren zestig van de twintigste eeuw aanleiding gaf tot ingrijpende sociaal-culturele veranderingsprocessen",
+  "kort": "Welvaart maakt losser en mondiger",
+  "uitleg": "Na de wederopbouw groeide de westerse economie snel en stegen de lonen. Mensen kregen meer vrije tijd, consumptiegoederen, onderwijs en sociale zekerheid. Daardoor werden zij minder afhankelijk van gezin, kerk en traditionele autoriteiten. Vooral jongeren ontwikkelden een eigen cultuur en stelden gezag ter discussie, waarbij televisie nieuwe ideeën snel verspreidde. Dat leidde onder meer tot ontkerkelijking, ontzuiling, seksuele vrijheid en een tweede feministische golf.",
+  "voorbeelden": [
+   {
+    "naam": "Provo in Amsterdam",
+    "jaar": "1965-1967",
+    "waarom": "Jongeren daagden met ludieke acties politie en regenten uit. Het laat zien hoe een welvarende generatie traditioneel gezag bekritiseerde."
+   },
+   {
+    "naam": "Dolle Mina",
+    "jaar": "vanaf 1970",
+    "waarom": "Deze actiegroep eiste onder meer kinderopvang, gelijke kansen en zeggenschap over het eigen lichaam. Zij hoort bij de tweede feministische golf."
+   },
+   {
+    "naam": "Studentenopstand in Parijs",
+    "jaar": "mei 1968",
+    "waarom": "Studenten protesteerden tegen autoritaire verhoudingen en miljoenen arbeiders staakten. Meer onderwijs en mondigheid vertaalden zich in roep om inspraak."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "verzorgingsstaat",
+    "d": "Een staat die burgers bestaanszekerheid biedt via zorg, onderwijs en uitkeringen."
+   },
+   {
+    "t": "ontzuiling",
+    "d": "Het verdwijnen van de scheiding tussen groepen op basis van geloof of ideologie."
+   },
+   {
+    "t": "secularisatie",
+    "d": "Het afnemen van de invloed van godsdienst op samenleving en persoonlijk leven."
+   },
+   {
+    "t": "tweede feministische golf",
+    "d": "Vrouwenbeweging vanaf de jaren zestig, gericht op gelijke kansen, taakverdeling en zelfbeschikking."
+   },
+   {
+    "t": "consumptiemaatschappij",
+    "d": "Een samenleving waarin het kopen van niet strikt noodzakelijke goederen een grote rol speelt."
+   }
+  ],
+  "ezel": "Geld, tijd, televisie: met een brommer en een transistorradio rijdt de jeugd de zuil uit.",
+  "verwar": "De eerste feministische golf (KA 34) streed vooral voor kiesrecht en onderwijs. De tweede (KA 48) richtte zich op rolpatronen, werk en zelfbeschikking.",
+  "open": {
+   "q": "Leg uit hoe toenemende welvaart bijdroeg aan het ontstaan van een eigen jongerencultuur in de jaren zestig.",
+   "punten": 2,
+   "model": "Door hogere lonen en langer onderwijs hadden jongeren meer geld en vrije tijd (1). Daardoor konden zij eigen muziek, kleding en media kiezen en zich losser opstellen van ouders, kerk en ander gezag (1)."
+  },
+  "mc": [
+   {
+    "q": "Welke ontwikkeling is een voorbeeld van ontzuiling?",
+    "o": [
+     "Een katholiek gezin wordt lid van een katholieke vakbond",
+     "Een katholiek gezin kiest voortaan zelf een omroep en partij",
+     "Een katholieke partij wint kiezers onder katholieke arbeiders",
+     "Een katholieke school krijgt evenveel geld als een openbare"
+    ],
+    "c": 1,
+    "why": "Ontzuiling betekent dat keuzes niet meer vanzelf door de eigen zuil worden bepaald. Gelijke bekostiging van katholieke scholen past juist bij de opbouw van de verzuiling na 1917."
+   },
+   {
+    "q": "Hoe droeg de verzorgingsstaat bij aan sociaal-culturele verandering?",
+    "o": [
+     "Mensen werden financieel afhankelijker van hun kerk",
+     "Mensen moesten vaker bij familie blijven wonen",
+     "Mensen werden minder afhankelijk van familie en kerk",
+     "Mensen kregen minder toegang tot hoger onderwijs"
+    ],
+    "c": 2,
+    "why": "Uitkeringen en voorzieningen boden zekerheid buiten gezin en kerk, waardoor eigen keuzes makkelijker werden. Kerkelijke liefdadigheid was eerder belangrijk, maar verloor juist aan betekenis."
+   }
+  ]
+ },
+ {
+  "n": 49,
+  "tv": 10,
+  "titel": "de ontwikkeling van pluriforme en multiculturele samenlevingen",
+  "kort": "Verschillende culturen in één samenleving",
+  "uitleg": "Na 1950 werden westerse samenlevingen veelvormiger: mensen met verschillende achtergronden, geloven en leefstijlen leefden naast en met elkaar. Dat kwam door migratie na de dekolonisatie, werving van arbeidsmigranten, gezinshereniging en de komst van vluchtelingen. Ook individualisering vergrootte de verscheidenheid. Voor het examen gelden pluriform en multicultureel als één begrip, dus je hoeft ze niet van elkaar te onderscheiden. De verandering bracht nieuwe culturele uitingen, maar ook discriminatie en debat over integratie, gelijkheid en identiteit.",
+  "voorbeelden": [
+   {
+    "naam": "Werving van gastarbeiders",
+    "jaar": "jaren zestig-1973",
+    "waarom": "Nederland sloot onder meer verdragen met Turkije (1964) en Marokko (1969) vanwege een tekort aan arbeiders. Velen bleven en lieten hun gezin overkomen, waardoor de bevolking diverser werd."
+   },
+   {
+    "naam": "Migratie uit Suriname",
+    "jaar": "rond 1975",
+    "waarom": "Vlak voor en na de onafhankelijkheid vertrokken veel Surinamers naar Nederland. Dit verbindt dekolonisatie met de groei van een multiculturele samenleving."
+   },
+   {
+    "naam": "Komst van de Empire Windrush naar Groot-Brittannië",
+    "jaar": "1948",
+    "waarom": "Honderden migranten uit het Caribisch gebied kwamen aan in een land met arbeidstekorten. Het schip werd een symbool van de naoorlogse migratie uit het Britse rijk."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "multiculturele of pluriforme samenleving",
+    "d": "Een samenleving waarin groepen met verschillende culturen, geloven en leefstijlen samenleven."
+   },
+   {
+    "t": "arbeidsmigratie",
+    "d": "Verhuizing naar een ander land om daar te werken."
+   },
+   {
+    "t": "gezinshereniging",
+    "d": "Het laten overkomen van gezinsleden door een migrant."
+   },
+   {
+    "t": "integratie",
+    "d": "Het proces waarin nieuwkomers en samenleving deel van elkaar worden."
+   },
+   {
+    "t": "asielzoeker",
+    "d": "Iemand die in een ander land bescherming vraagt tegen vervolging of geweld."
+   }
+  ],
+  "ezel": "WAGA: Wereldrijk valt uiteen, Arbeiders gevraagd, Gezinnen volgen, Asiel gezocht. Vier routes naar verscheidenheid.",
+  "verwar": "KA 48 gaat over verandering door welvaart, zoals ontzuiling en jongerencultuur. KA 49 gaat over culturele verscheidenheid, vaak door migratie; dekolonisatie (KA 46) kan daar een oorzaak van zijn.",
+  "open": {
+   "q": "Leg uit dat zowel dekolonisatie als economische groei bijdroeg aan het ontstaan van een multiculturele samenleving in Nederland.",
+   "punten": 2,
+   "model": "Dekolonisatie: door de onafhankelijkheid van Indonesië en Suriname kwamen veel mensen uit deze gebieden naar Nederland (1). Economische groei: door een tekort aan arbeiders wierven bedrijven en overheid mensen in onder meer Turkije en Marokko, van wie velen bleven (1)."
+  },
+  "mc": [
+   {
+    "q": "Waarom bleef het aantal inwoners van Turkse en Marokkaanse afkomst in Nederland na 1973 groeien?",
+    "o": [
+     "De werving van nieuwe arbeiders werd daarna uitgebreid",
+     "De regering verbood gastarbeiders om nog terug te keren",
+     "De landen van herkomst werden toen lid van de EEG",
+     "De arbeiders die bleven lieten vaak hun gezin overkomen"
+    ],
+    "c": 3,
+    "why": "De werving stopte rond de oliecrisis, maar gezinshereniging ging door. Uitbreiding van de werving lijkt logisch bij groei, maar door oplopende werkloosheid was daar juist geen behoefte meer aan."
+   },
+   {
+    "q": "Een gemeente viert in 1995 feesten van verschillende godsdiensten, terwijl inwoners debatteren over integratie. Wat toont dit?",
+    "o": [
+     "Een samenleving waarin meerdere culturen naast elkaar bestaan",
+     "Een samenleving waarin de verzuiling opnieuw wordt opgebouwd",
+     "Een samenleving waarin de kerk weer het bestuur overneemt",
+     "Een samenleving waarin migratie nog nauwelijks voorkomt"
+    ],
+    "c": 0,
+    "why": "Verschillende feesten en een integratiedebat zijn herkenbare kenmerken van een multiculturele samenleving. Verzuiling lijkt erop omdat groepen verschillen, maar dat was een gescheiden organisatie van bevolkingsgroepen met eigen instellingen."
+   }
+  ]
+ }
+]

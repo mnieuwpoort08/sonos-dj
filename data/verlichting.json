@@ -1,0 +1,915 @@
+{
+ "id": "verlichting",
+ "titel": "Verlichting",
+ "periode": "1650-1900",
+ "kern": "Denkers leggen de samenleving langs de meetlat van de rede: wie heeft macht, en waarom? Hun ideeën worden in Amerika en Frankrijk uitgeprobeerd in revoluties, met grote successen en scherpe tegenstrijdigheden. In de negentiende eeuw groeien er politieke stromingen uit die tot vandaag herkenbaar zijn.",
+ "vragen": [
+  {
+   "nr": 1,
+   "vraag": "Welke ideeën ontstonden tijdens de Verlichting over een meer rechtvaardige samenleving (1650-1789)?",
+   "periode": "1650-1789",
+   "ka": [
+    23,
+    26,
+    27,
+    28
+   ],
+   "antwoord": "De wetenschappelijke revolutie leerde mensen om kennis te baseren op rede en waarneming. Verlichte denkers pasten die aanpak toe op de samenleving en toetsten traditie, geloof en gezag aan de redelijkheid. Daaruit kwamen ideeën voort over natuurrechten, een sociaal contract, volkssoevereiniteit, scheiding der machten en economische vrijheid. Die ideeën botsten met het absolutisme, al namen sommige vorsten er onderdelen van over.",
+   "verhaal": [
+    {
+     "kop": "De wetenschappelijke revolutie",
+     "tekst": "In de zeventiende eeuw veranderde de manier waarop geleerden kennis zochten. Vier dingen kwamen samen: **ontdekkingsreizen** brachten onbekende planten, volken en feiten, ambachtslieden leverden technieken en instrumenten zoals lenzen, **humanisten** hadden geleerd teksten kritisch te onderzoeken, en filosofen dachten na over zekere kennis. **René Descartes** vertrouwde op de rede: je moet aan alles twijfelen tot je iets zeker weet. Dat heet **rationalisme**. **John Locke** zei dat kennis uit zintuiglijke ervaring komt: **empirisme**. Samen met experiment en wiskunde leidde dit tot de **wetenschappelijke revolutie**. Oude boeken waren niet langer automatisch waar. Je moest het kunnen aantonen. Een geheugensteun: Descartes denkt, Locke kijkt."
+    },
+    {
+     "kop": "Newton en de plaats van God",
+     "tekst": "In 1687 beschreef **Isaac Newton** met **natuurwetten** hoe zowel een vallende appel als een planeet beweegt. De natuur bleek te werken volgens vaste regels die een mens met verstand kan ontdekken. Dat riep vragen op. Als de wereld draait volgens wetten, welke rol spelen wonderen, kerk en openbaring dan nog? Newton zelf was gelovig, net als veel verlichte denkers, dus de Verlichting was niet simpelweg tegen God. Wel ontstond er discussie over de plaats van godsdienst in de samenleving. Daardoor werden geloof en geweten steeds minder een zaak van staat of vorst en steeds meer een zaak van het **individu**. **Tolerantie** kreeg zo sterkere argumenten, ook in het werk van Locke."
+    },
+    {
+     "kop": "De samenleving onder de loep",
+     "tekst": "Verlichte denkers trokken een gedurfde conclusie: als je met verstand natuurwetten kunt vinden, kun je ook de samenleving onderzoeken en verbeteren. Ze toetsten **traditie**, religieuze gebruiken en bestaande gezagsverhoudingen aan de **redelijkheid**. Waarom betaalt een edelman geen belasting? Waarom martelen rechters verdachten? Dat het altijd zo was geweest, telde niet meer als argument. Ook hadden ze grote verwachtingen van opvoeding, **onderwijs** en kennisverspreiding, zoals in de **Encyclopédie** van Diderot en d'Alembert. Daaruit groeide **rationeel optimisme**: het geloof dat de maatschappij door rede vooruit kan gaan. Er klonk toen al twijfel. Sommige denkers vroegen zich af of het menselijk verstand wel zo ver reikte en of mensen zich echt door rede laten leiden."
+    },
+    {
+     "kop": "Natuurrechten en sociaal contract",
+     "tekst": "Locke en later **Jean-Jacques Rousseau** gingen uit van **natuurrechten**: rechten die ieder mens van nature heeft. Mensen spreken samen af dat ze een bestuur krijgen, het **sociaal contract**. Uiteindelijk ligt alle macht dus bij het volk: **volkssoevereiniteit**. Voor Locke moet de overheid leven, vrijheid en bezit beschermen. Doet zij dat niet, dan mag het volk in verzet komen. Rousseau ging verder. Volgens hem golden **vrijheid en gelijkheid** ook voor armen en slaven. Hij wilde **directe democratie**, waarin burgers zelf beslissen op basis van de **algemene wil**, het gezamenlijke belang. Dat is iets anders dan de optelsom van ieders eigenbelang. Over vrouwen dacht Rousseau overigens veel minder gelijk."
+    },
+    {
+     "kop": "Macht verdelen, markt vrijlaten",
+     "tekst": "De Franse edelman **Montesquieu** vroeg zich af hoe je machtsmisbruik voorkomt. Zijn antwoord: leg nooit alle macht in één hand. In 1748 pleitte hij voor **scheiding der machten** (trias politica): een wetgevende, een uitvoerende en een rechterlijke macht die elkaar in evenwicht houden. De Schot **Adam Smith** dacht in 1776 opnieuw na over de verhouding tussen overheid en economie. Volgens hem is **rationeel eigenbelang** de drijfveer. De bakker bakt niet uit liefde, maar om te verdienen, en toch krijgt iedereen zo brood. De overheid moet de markt daarom grotendeels vrijlaten, wat inging tegen het **mercantilisme**. Ze houdt wel taken, zoals verdediging, rechtspraak en bepaalde openbare voorzieningen."
+    },
+    {
+     "kop": "Praten over politiek",
+     "tekst": "Verlichte ideeën bleven niet in de studeerkamer. Boeken, brieven, pamfletten en tijdschriften verspreidden ze, en mensen bespraken ze in **salons**, koffiehuizen, genootschappen en thuis. Daardoor veranderde de **politieke cultuur**: over bestuur werd nu privé en in het openbaar gediscussieerd. Vorsten moesten voor het eerst rekening houden met een **publieke opinie** uit alle lagen van de bevolking. Dat vonden ze riskant. Overheden hielden publicaties in de gaten en verboden er soms een. Via drukkers in landen met minder strenge **censuur**, zoals de Republiek, kwam veel toch bij lezers terecht. Wie eenmaal had gelezen dat macht van het volk komt, keek anders naar zijn koning."
+    },
+    {
+     "kop": "Vorsten tussen droit divin en Verlichting",
+     "tekst": "Veel vorsten trokken steeds meer macht naar zich toe. Ze rechtvaardigden hun **centralisatie** met het **droit divin**: God had de koning aangesteld, dus hij hoefde zich alleen tegenover God te verantwoorden. Dat botste met privileges van adel en steden en met het idee van een sociaal contract. In sommige landen kozen vorsten een tussenweg, het **verlicht absolutisme**. Zo beperkte **Frederik de Grote** van Pruisen het gebruik van marteling, en gaf keizer **Jozef II** in Oostenrijk meer ruimte aan andere geloven. Zij namen elementen van de Verlichting over om hun land beter en sterker te maken, maar gaven hun absolute macht niet op. Het motto luidt daarom vaak: alles voor het volk, niets door het volk."
+    }
+   ],
+   "keten": [
+    "Ontdekkingsreizen, techniek, tekstkritiek en filosofie veranderen het zoeken naar kennis.",
+    "De wetenschappelijke revolutie toont dat de natuur vaste wetten volgt.",
+    "Denkers passen dezelfde redelijke aanpak toe op de samenleving.",
+    "Zij bedenken natuurrechten, sociaal contract en scheiding der machten.",
+    "Boeken, brieven en salons verspreiden de ideeën en vormen publieke opinie.",
+    "Absolute vorsten reageren met censuur of met beperkte hervormingen."
+   ],
+   "tijdlijn": [
+    {
+     "j": 1637,
+     "jt": "1637",
+     "t": "Descartes publiceert zijn methode",
+     "u": "Hij neemt twijfel en rede als startpunt voor zekere kennis. Dit loopt vooruit op de periode.",
+     "key": false
+    },
+    {
+     "j": 1687,
+     "jt": "1687",
+     "t": "Newton beschrijft de zwaartekracht",
+     "u": "Zijn natuurwetten laten zien dat aarde en hemel dezelfde regels volgen.",
+     "key": false
+    },
+    {
+     "j": 1689,
+     "jt": "1689",
+     "t": "Locke over overheid en tolerantie",
+     "u": "Hij verdedigt natuurrechten, een bestuur met instemming van het volk en verdraagzaamheid.",
+     "key": false
+    },
+    {
+     "j": 1748,
+     "jt": "1748",
+     "t": "Montesquieu: scheiding der machten",
+     "u": "In Over de geest van de wetten legt hij uit hoe je machtsmisbruik voorkomt.",
+     "key": false
+    },
+    {
+     "j": 1751,
+     "jt": "1751",
+     "t": "Eerste deel van de Encyclopédie",
+     "u": "Diderot en d'Alembert willen kennis ordenen en verspreiden om de samenleving te verbeteren.",
+     "key": false
+    },
+    {
+     "j": 1762,
+     "jt": "1762",
+     "t": "Rousseau: Het sociaal contract",
+     "u": "Hij legt de soevereiniteit bij het volk en introduceert de algemene wil als richtsnoer.",
+     "key": false
+    },
+    {
+     "j": 1776,
+     "jt": "1776",
+     "t": "Smith over de rijkdom",
+     "u": "Adam Smith pleit voor een vrijere markt met eigenbelang als motor.",
+     "key": false
+    },
+    {
+     "j": 1781,
+     "jt": "1781",
+     "t": "Tolerantie-edict van Jozef II",
+     "u": "Protestanten en orthodoxen krijgen meer geloofsruimte. Een voorbeeld van verlicht absolutisme.",
+     "key": false
+    }
+   ],
+   "begrippen": [
+    {
+     "t": "Rationalisme",
+     "d": "Opvatting dat de rede de belangrijkste bron van zekere kennis is."
+    },
+    {
+     "t": "Empirisme",
+     "d": "Opvatting dat kennis voortkomt uit waarneming en ervaring."
+    },
+    {
+     "t": "Natuurwet",
+     "d": "Vaste regel waarmee je verschijnselen in de natuur kunt verklaren en voorspellen."
+    },
+    {
+     "t": "Wetenschappelijke revolutie",
+     "d": "Omslag in de zeventiende eeuw naar kennis op basis van waarneming, experiment en rede."
+    },
+    {
+     "t": "Rationeel optimisme",
+     "d": "Vertrouwen dat de samenleving door gebruik van de rede beter wordt."
+    },
+    {
+     "t": "Natuurrechten",
+     "d": "Rechten die ieder mens van nature heeft, zoals leven en vrijheid."
+    },
+    {
+     "t": "Sociaal contract",
+     "d": "Denkbeeldige afspraak waarmee mensen samen een bestuur instellen dat hun belangen dient."
+    },
+    {
+     "t": "Volkssoevereiniteit",
+     "d": "Idee dat de hoogste macht uiteindelijk bij het volk ligt."
+    },
+    {
+     "t": "Algemene wil",
+     "d": "Bij Rousseau: het gezamenlijke belang van het volk, dat de basis moet zijn van alle wetten."
+    },
+    {
+     "t": "Scheiding der machten",
+     "d": "Verdeling van wetgevende, uitvoerende en rechterlijke macht om misbruik te voorkomen."
+    },
+    {
+     "t": "Publieke opinie",
+     "d": "Wat mensen in een samenleving openlijk vinden en bespreken over politiek en maatschappij."
+    },
+    {
+     "t": "Droit divin",
+     "d": "Leer dat een vorst zijn macht rechtstreeks van God heeft gekregen."
+    },
+    {
+     "t": "Ancien régime",
+     "d": "De samenleving van vóór de Franse Revolutie, met standen, privileges en een machtige vorst."
+    },
+    {
+     "t": "Verlicht absolutisme",
+     "d": "Bestuur waarbij een vorst verlichte hervormingen doorvoert maar alle macht zelf houdt."
+    }
+   ],
+   "personen": [
+    {
+     "naam": "René Descartes",
+     "rol": "Filosoof die twijfel en rede als basis van kennis nam (rationalisme)."
+    },
+    {
+     "naam": "John Locke",
+     "rol": "Engelse denker van empirisme, natuurrechten, sociaal contract en tolerantie."
+    },
+    {
+     "naam": "Isaac Newton",
+     "rol": "Engelse natuurkundige die met natuurwetten de beweging van dingen op aarde en in de ruimte verklaarde."
+    },
+    {
+     "naam": "Montesquieu",
+     "rol": "Franse denker die de scheiding der machten uitwerkte."
+    },
+    {
+     "naam": "Jean-Jacques Rousseau",
+     "rol": "Denker uit Genève die pleitte voor directe democratie op basis van de algemene wil."
+    },
+    {
+     "naam": "Adam Smith",
+     "rol": "Schotse econoom die eigenbelang en een vrijere markt centraal stelde."
+    },
+    {
+     "naam": "Frederik de Grote",
+     "rol": "Koning van Pruisen en voorbeeld van een verlicht absoluut vorst."
+    }
+   ],
+   "mc": [
+    {
+     "q": "Wat is het verschil tussen het rationalisme van Descartes en het empirisme van Locke?",
+     "o": [
+      "Descartes ging uit van de rede en Locke van de ervaring",
+      "Descartes ging uit van de Bijbel en Locke van de natuur",
+      "Descartes ging uit van het volk en Locke van de koning",
+      "Descartes ging uit van de proef en Locke van de twijfel"
+     ],
+     "c": 0,
+     "why": "Rationalisme vertrouwt op het denken, empirisme op waarneming. De omgekeerde combinatie met proef en twijfel is fout, want juist Descartes begon met twijfelen."
+    },
+    {
+     "q": "Waarom leidden Newtons natuurwetten tot discussie over godsdienst?",
+     "o": [
+      "Newton riep zijn lezers op om de kerken in Engeland te sluiten",
+      "Newton toonde met een experiment aan dat God niet kon bestaan",
+      "De natuur bleek verklaarbaar met vaste wetten in plaats van wonderen",
+      "De paus gebruikte de wetten om zijn gezag over vorsten te bewijzen"
+     ],
+     "c": 2,
+     "why": "Als vaste wetten de natuur verklaren, verandert de rol van geloof in het denken. Newton heeft het bestaan van God nooit weerlegd, hij was zelf gelovig."
+    },
+    {
+     "q": "Welke gedachte hoort bij Rousseau?",
+     "o": [
+      "Wetten moeten berusten op de goddelijke wil van de vorst",
+      "Wetten moeten berusten op de algemene wil van het volk",
+      "De markt werkt het best als ieder zijn eigenbelang volgt",
+      "De rechter moet los staan van wetgever en uitvoerder"
+     ],
+     "c": 1,
+     "why": "Rousseau legde de macht rechtstreeks bij het volk, dat de algemene wil volgt. Het idee van een aparte rechterlijke macht is het bekende punt van Montesquieu."
+    },
+    {
+     "q": "Welk probleem wilde Montesquieu oplossen met de scheiding der machten?",
+     "o": [
+      "Gebrek aan wetenschappelijke kennis bij rechters",
+      "Armoede door te hoge invoerrechten van de staat",
+      "Oorlog tussen katholieke en protestantse vorsten",
+      "Misbruik van macht door één persoon of instelling"
+     ],
+     "c": 3,
+     "why": "Door macht te spreiden houden de delen elkaar in evenwicht. Kritiek op invoerrechten past eerder bij Adam Smith."
+    },
+    {
+     "q": "Wat zag Adam Smith als de drijfveer van de economie?",
+     "o": [
+      "Het rationele eigenbelang van mensen",
+      "De algemene wil van alle burgers",
+      "De planning door een sterke vorst",
+      "De naastenliefde binnen de kerk"
+     ],
+     "c": 0,
+     "why": "Volgens Smith levert het nastreven van eigenbelang ook anderen voordeel op. De algemene wil is een politiek begrip van Rousseau."
+    },
+    {
+     "q": "Waarom is de opkomst van de publieke opinie een verandering in de politieke cultuur?",
+     "o": [
+      "Vorsten lieten voortaan alle wetten via verkiezingen keuren",
+      "Vorsten moesten rekening houden met wat de bevolking vond",
+      "Vorsten schaften de censuur af en lieten elke krant verschijnen",
+      "Vorsten verloren hun troon zodra een salon tegen hen stemde"
+     ],
+     "c": 1,
+     "why": "Politiek werd onderwerp van openbaar gesprek, zodat vorsten daar niet omheen konden. Censuur bleef bestaan: publicaties werden gecontroleerd en soms verboden."
+    },
+    {
+     "q": "Wat maakt Frederik de Grote een verlicht absoluut vorst?",
+     "o": [
+      "Hij gaf het volk een grondwet en een gekozen volksvertegenwoordiging",
+      "Hij verwierp de Verlichting en regeerde alleen met het droit divin",
+      "Hij hervormde volgens verlichte ideeën maar hield alle macht zelf",
+      "Hij deed afstand van de troon om een republiek mogelijk te maken"
+     ],
+     "c": 2,
+     "why": "Verlichte absolutisten voerden redelijke hervormingen van bovenaf door. Een grondwet met volksvertegenwoordiging zou zijn eigen absolute macht hebben beperkt."
+    }
+   ],
+   "open": [
+    {
+     "q": "Leg uit hoe de wetenschappelijke revolutie heeft bijgedragen aan het ontstaan van de Verlichting.",
+     "punten": 2,
+     "model": "In de wetenschappelijke revolutie bleek dat de mens door rede en waarneming wetten in de natuur kon ontdekken (1). Verlichte denkers wilden deze werkwijze ook toepassen op de samenleving en toetsten daarom traditie, geloof en gezag aan de redelijkheid (1).",
+     "ka": 26
+    },
+    {
+     "q": "Beredeneer dat het idee van een sociaal contract in strijd was met het droit divin.",
+     "punten": 2,
+     "model": "Volgens het droit divin krijgt de vorst zijn macht van God en hoeft hij zich niet tegenover het volk te verantwoorden (1). Volgens het sociaal contract komt de macht van het volk, dat het bestuur instelt en bij Locke zelfs in verzet mag komen als het zijn rechten schendt (1).",
+     "ka": 27
+    },
+    {
+     "q": "Verlichte absolute vorsten waren vernieuwend en behoudend tegelijk. Leg beide kanten uit met een voorbeeld.",
+     "punten": 3,
+     "model": "Vernieuwend: zij voerden hervormingen door op basis van rede (1), bijvoorbeeld de godsdienstige tolerantie van Jozef II of de beperking van marteling door Frederik de Grote (1). Behoudend: zij hielden vast aan het absolutisme en gaven het volk geen politieke invloed (1).",
+     "ka": 28
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "vraag": "Hoe werden verlichte ideeën tijdens de democratische revoluties in de Verenigde Staten en Frankrijk in de praktijk gebracht (1776-1813)?",
+   "periode": "1776-1813",
+   "ka": [
+    27,
+    29,
+    30
+   ],
+   "antwoord": "In Amerika en Frankrijk kwamen grondwetten, burgerrechten en volkssoevereiniteit in de plaats van een koning met grote macht. De praktijk bleef achter bij de idealen: in de Verenigde Staten golden gelijke rechten niet voor vrouwen, slaafgemaakten en de oorspronkelijke bevolking, en in Frankrijk ontspoorde de revolutie in de Terreur. Napoleon maakte een einde aan de politieke vrijheid, maar verspreidde met zijn wetboek wel veel revolutionaire ideeën over Europa.",
+   "verhaal": [
+    {
+     "kop": "Amerika wordt boos",
+     "tekst": "Via boeken, pamfletten en brieven bereikten verlichte ideeën de Britse koloniën in Noord-Amerika. Kolonisten lazen bij Locke dat een regering de instemming van het volk nodig heeft. Dat versterkte hun wens tot **zelfbeschikking**. Na een dure oorlog wilde Londen meer geld uit de koloniën halen. Het parlement legde nieuwe **belastingen** op, zoals de **Stamp Act** van 1765 en een heffing op thee. De kolonisten hadden geen vertegenwoordigers in dat parlement en verzetten zich in brede kring: geen belasting zonder vertegenwoordiging. In 1773 gooiden zij bij de **Boston Tea Party** thee in de haven. Koning **George III** bleef onbuigzaam en Londen strafte Boston. Daardoor sloeg protest tegen belastingen om in verzet tegen het Britse gezag zelf."
+    },
+    {
+     "kop": "Dertien koloniën, één verklaring",
+     "tekst": "De koloniën waren los van elkaar ontstaan, dus samenwerken moest georganiseerd worden. Dat deden de **committees of correspondence**: comités die elkaar brieven stuurden over Britse maatregelen en het verzet afstemden. Zij namen het initiatief voor gezamenlijke actie. Begin 1776 schreef **Thomas Paine** het pamflet **Common Sense**. In gewone taal legde hij uit dat erfelijk koningschap onzin was en onafhankelijkheid logisch. Daardoor raakten veel kolonisten overtuigd. In juli 1776 verklaarden dertien koloniën zich samen **onafhankelijk**. In die **Onafhankelijkheidsverklaring** klinkt Locke duidelijk door: mensen hebben onvervreemdbare rechten en mogen een regering die deze schendt vervangen. **George Washington** leidde de strijd. In 1783 erkende Groot-Brittannië de Verenigde Staten."
+    },
+    {
+     "kop": "Een grondwet met gaten",
+     "tekst": "De Amerikaanse **grondwet** van 1787 zette de Verlichting op papier: volkssoevereiniteit, een **scheiding der machten** tussen Congres, president en rechters, en vanaf 1791 een lijst met grondrechten. In de praktijk was het lastig de belangen van het noorden en het zuiden tegelijk te dienen. Het zuiden dreef op **plantages** met slavernij, een erfenis van de Europese koloniën en de **trans-Atlantische slavenhandel**, en wilde die beschermen. Het compromis liet de slavernij bestaan. Burgers kregen gelijke rechten, maar vrouwen, **slaafgemaakten** en de **oorspronkelijke bevolking** vielen daarbuiten. Kolonisten en overheid gebruikten geweld tegen inheemse volken om hun land in bezit te nemen. Dat is een belangrijke spanning voor het examen: universele idealen bestonden naast uitsluiting. **Abolitionisten** gebruikten dezelfde idealen om de slavenhandel en slavernij aan te vallen."
+    },
+    {
+     "kop": "Frankrijk: drie standen, één probleem",
+     "tekst": "Ook in Frankrijk ondermijnden verlichte ideeën in de achttiende eeuw de bestaande orde. In de **standensamenleving** hadden geestelijkheid en adel **privileges**. De **derde stand**, veruit de meeste Fransen, betaalde het grootste deel van de belastingen en had nauwelijks invloed. Rijke burgers vonden dat onredelijk, boeren en arbeiders vonden het vooral zwaar. Door oorlogen, waaronder steun aan de Amerikanen, en hoge uitgaven kwam er een acute **financiële crisis**. Daarom riep **Lodewijk XVI** in 1789 de **Staten-Generaal** bijeen, voor het eerst sinds 1614. De elite was verdeeld en had geen antwoord. Vertegenwoordigers van de derde stand riepen zich daarop uit tot **Nationale Vergadering**. De koning verloor de regie, en op 14 juli bestormden Parijzenaars de Bastille."
+    },
+    {
+     "kop": "De eerste revolutie: rechten en een grondwet",
+     "tekst": "De eerste Franse revolutie, die van 1789, maakte een einde aan de standenprivileges. In augustus kwam de **Verklaring van de rechten van de mens en de burger**: mensen zijn vrij en gelijk in rechten, en de soevereiniteit ligt bij de natie. De **grondwet van 1791** maakte van Frankrijk een **constitutionele monarchie**. De koning bleef, maar was gebonden aan de wet en deelde de macht met een gekozen vergadering. Gelijkheid had wel grenzen, want er gold **censuskiesrecht**: alleen mannen die genoeg belasting betaalden mochten stemmen. **Olympe de Gouges** legde een ander gat bloot. In 1791 schreef zij de **Verklaring van de rechten van de vrouw**, omdat vrouwen in de officiële tekst waren vergeten."
+    },
+    {
+     "kop": "De tweede revolutie: gelijkheid en Terreur",
+     "tekst": "In 1792 volgde een tweede, radicalere revolutie. De koning werd gevangengezet, voor de rechter gebracht en in januari 1793 onthoofd. Frankrijk werd een **republiek**, waarin de **jakobijnen** de leiding kregen. Zij wilden **algemeen stemrecht** voor mannen en streefden ook naar economische gelijkheid, bijvoorbeeld met maximumprijzen voor voedsel. De jonge republiek vocht tegen buitenlandse legers en opstanden in eigen land. Daardoor zag de regering overal verraad. Onder **Robespierre** werden vermeende tegenstanders massaal vervolgd en onthoofd: de **Terreur**, ook schrikbewind genoemd. Ook Olympe de Gouges eindigde onder de guillotine. In 1794 viel Robespierre zelf. Daarna duurde het nog jaren voordat er weer rust kwam."
+    },
+    {
+     "kop": "Napoleon: einde of voltooiing?",
+     "tekst": "In 1799 greep generaal **Napoleon Bonaparte** de macht. Hij beloofde orde na tien jaar onrust. In 1804 kroonde hij zichzelf tot **keizer**, wat haaks stond op de volkssoevereiniteit. Hij beperkte de pers en duldde weinig tegenspraak. Toch gooide hij niet alles weg. In de veroverde gebieden, een groot deel van Europa, voerde hij de **Code Napoléon** in. Dat wetboek bevatte veel revolutionaire ideeën, zoals **gelijkheid voor de wet**, bescherming van eigendom en het verdwijnen van standsvoorrechten. Voor mannen dan: getrouwde vrouwen stonden onder gezag van hun man. In de Franse koloniën voerde hij in 1802 de slavernij, die in 1794 was afgeschaft, weer in. Na nederlagen in Rusland en in 1813 bij Leipzig stortte zijn rijk in."
+    }
+   ],
+   "keten": [
+    "Verlichte ideeën bereiken via boeken, brieven en pamfletten een breed publiek.",
+    "Britse belastingen maken kolonisten boos en brengen dertien koloniën samen.",
+    "In 1776 volgt onafhankelijkheid en daarna een verlichte grondwet.",
+    "In Frankrijk dwingt een financiële crisis de koning tot de Staten-Generaal.",
+    "In 1789 verdwijnen de standenprivileges en komt er een rechtenverklaring.",
+    "In 1792 volgt een republiek die ontspoort in de Terreur.",
+    "Vanaf 1799 herstelt Napoleon de orde en verspreidt hij zijn wetboek."
+   ],
+   "tijdlijn": [
+    {
+     "j": 1765,
+     "jt": "1765",
+     "t": "Stamp Act",
+     "u": "Nieuwe Britse belasting zonder inspraak van de koloniën. Het verzet groeit.",
+     "key": false
+    },
+    {
+     "j": 1776,
+     "jt": "1776",
+     "t": "Amerikaanse Onafhankelijkheidsverklaring",
+     "u": "Dertien koloniën maken zich in juli los van Groot-Brittannië met een beroep op verlichte rechten.",
+     "key": true
+    },
+    {
+     "j": 1787,
+     "jt": "1787",
+     "t": "Amerikaanse grondwet",
+     "u": "Volkssoevereiniteit en machtenscheiding worden vastgelegd, maar de slavernij blijft bestaan.",
+     "key": false
+    },
+    {
+     "j": 1789,
+     "jt": "1789",
+     "t": "Franse Revolutie breekt uit",
+     "u": "De Staten-Generaal komen bijeen, de standenprivileges verdwijnen en er komt een rechtenverklaring.",
+     "key": true
+    },
+    {
+     "j": 1791,
+     "jt": "1791",
+     "t": "Franse grondwet",
+     "u": "Frankrijk wordt een constitutionele monarchie met censuskiesrecht.",
+     "key": true
+    },
+    {
+     "j": 1792,
+     "jt": "1792",
+     "t": "Tweede revolutie: de republiek",
+     "u": "De monarchie valt. De koning wordt berecht en in januari 1793 onthoofd.",
+     "key": true
+    },
+    {
+     "j": 1794,
+     "jt": "1794",
+     "t": "Val van Robespierre",
+     "u": "De Terreur eindigt. Hetzelfde jaar had Frankrijk de slavernij in zijn koloniën afgeschaft.",
+     "key": false
+    },
+    {
+     "j": 1799,
+     "jt": "1799",
+     "t": "Napoleon grijpt de macht",
+     "u": "Een staatsgreep beëindigt de instabiele jaren na de Terreur.",
+     "key": true
+    },
+    {
+     "j": 1804,
+     "jt": "1804",
+     "t": "Code Napoléon en keizerskroon",
+     "u": "Napoleon legt gelijkheid voor de wet vast, maar maakt zichzelf ook keizer.",
+     "key": false
+    },
+    {
+     "j": 1813,
+     "jt": "1813",
+     "t": "Slag bij Leipzig",
+     "u": "Napoleon verliest van een grote coalitie en zijn macht in Europa stort in.",
+     "key": true
+    }
+   ],
+   "begrippen": [
+    {
+     "t": "Zelfbeschikking",
+     "d": "Het recht van een volk om zelf te bepalen hoe en door wie het wordt bestuurd."
+    },
+    {
+     "t": "Committees of correspondence",
+     "d": "Comités in de Britse koloniën die via brieven het verzet tegen Londen op elkaar afstemden."
+    },
+    {
+     "t": "Common Sense",
+     "d": "Pamflet van Thomas Paine uit 1776 dat veel kolonisten overtuigde van onafhankelijkheid."
+    },
+    {
+     "t": "Grondwet",
+     "d": "Hoogste wet van een staat, met de inrichting van het bestuur en vaak ook grondrechten."
+    },
+    {
+     "t": "Abolitionisme",
+     "d": "Beweging die streed voor de afschaffing van slavenhandel en slavernij."
+    },
+    {
+     "t": "Trans-Atlantische slavenhandel",
+     "d": "Handel waarbij Europeanen Afrikanen tot slaaf maakten of kochten en onder dwang naar plantagekoloniën in Amerika vervoerden."
+    },
+    {
+     "t": "Standensamenleving",
+     "d": "Samenleving waarin geboorte in een stand bepaalt welke rechten en plichten iemand heeft."
+    },
+    {
+     "t": "Derde stand",
+     "d": "Alle Fransen die niet tot de geestelijkheid of de adel hoorden."
+    },
+    {
+     "t": "Staten-Generaal",
+     "d": "In Frankrijk: vergadering van vertegenwoordigers van de drie standen, bijeengeroepen door de koning."
+    },
+    {
+     "t": "Constitutionele monarchie",
+     "d": "Staat waarin de macht van de vorst door een grondwet is beperkt."
+    },
+    {
+     "t": "Censuskiesrecht",
+     "d": "Kiesrecht dat alleen geldt voor wie een bepaald bedrag aan belasting betaalt."
+    },
+    {
+     "t": "Jakobijnen",
+     "d": "Radicale revolutionairen die streden voor een republiek met meer gelijkheid."
+    },
+    {
+     "t": "Terreur",
+     "d": "Periode in 1793 en 1794 waarin vermeende tegenstanders van de revolutie op grote schaal werden gedood."
+    },
+    {
+     "t": "Code Napoléon",
+     "d": "Frans burgerlijk wetboek uit 1804, gebaseerd op onder meer gelijkheid voor de wet."
+    }
+   ],
+   "personen": [
+    {
+     "naam": "George Washington",
+     "rol": "Bevelhebber in de onafhankelijkheidsstrijd en eerste president van de Verenigde Staten."
+    },
+    {
+     "naam": "Thomas Paine",
+     "rol": "Schrijver van Common Sense, waarmee hij veel kolonisten voor onafhankelijkheid won."
+    },
+    {
+     "naam": "George III",
+     "rol": "Britse koning die niet wilde toegeven aan de eisen van de koloniën."
+    },
+    {
+     "naam": "Lodewijk XVI",
+     "rol": "Franse koning die in 1789 de Staten-Generaal bijeenriep en in 1793 werd onthoofd."
+    },
+    {
+     "naam": "Maximilien Robespierre",
+     "rol": "Jakobijnse leider die het gezicht werd van de Terreur."
+    },
+    {
+     "naam": "Olympe de Gouges",
+     "rol": "Schrijfster van de Verklaring van de rechten van de vrouw, in 1793 onthoofd."
+    },
+    {
+     "naam": "Napoleon Bonaparte",
+     "rol": "Generaal die in 1799 de macht greep, keizer werd en zijn wetboek over Europa verspreidde."
+    }
+   ],
+   "mc": [
+    {
+     "q": "Wat was de rol van de committees of correspondence?",
+     "o": [
+      "Zij inden namens de Britse koning belastingen in de koloniën",
+      "Zij schreven de grondwet van 1787 en kozen de eerste president",
+      "Zij voerden als legerleiding het bevel in de strijd tegen Londen",
+      "Zij stemden het verzet van de koloniën via brieven op elkaar af"
+     ],
+     "c": 3,
+     "why": "De comités verbonden losse koloniën en namen het initiatief tot samen optreden. Het militaire bevel lag bij George Washington."
+    },
+    {
+     "q": "Waarom was Common Sense van Thomas Paine zo invloedrijk?",
+     "o": [
+      "Het gaf de Britse koning advies over een eerlijkere verdeling van belasting",
+      "Het maakte in begrijpelijke taal duidelijk waarom onafhankelijkheid nodig was",
+      "Het beschreef voor geleerden hoe de scheiding der machten moest werken",
+      "Het verdedigde de slavernij, waardoor het zuiden zich bij het noorden voegde"
+     ],
+     "c": 1,
+     "why": "Paine bereikte met gewone taal veel mensen en won hen voor een breuk met Londen. De theorie over scheiding der machten kwam van Montesquieu en was bedoeld voor een geleerder publiek."
+    },
+    {
+     "q": "Welke spanning zit er in de Amerikaanse praktijk na 1776?",
+     "o": [
+      "Gelijke rechten golden niet voor vrouwen, slaafgemaakten en inheemse volken",
+      "Gelijke rechten golden wel in het zuiden, maar in het noorden nog helemaal niet",
+      "De koning bleef staatshoofd, terwijl de grondwet hem geen macht meer toekende",
+      "De burgers kregen een republiek, terwijl de meerderheid een monarchie wilde"
+     ],
+     "c": 0,
+     "why": "De idealen waren universeel geformuleerd, maar grote groepen vielen erbuiten. Noord en zuid verschilden sterk over slavernij, maar het zuiden was zeker niet gelijker."
+    },
+    {
+     "q": "Waarom riep Lodewijk XVI in 1789 de Staten-Generaal bijeen?",
+     "o": [
+      "De koning wilde het absolutisme afschaffen",
+      "De jakobijnen hadden Parijs overgenomen",
+      "De staat had een acute financiële crisis",
+      "De adel eiste een oorlog tegen Amerika"
+     ],
+     "c": 2,
+     "why": "De schatkist was leeg en de koning had steun nodig voor nieuwe belastingen. De jakobijnen kwamen pas later aan de macht, na de tweede revolutie van 1792."
+    },
+    {
+     "q": "Welke staatsvorm kreeg Frankrijk door de grondwet van 1791?",
+     "o": [
+      "Een republiek met algemeen kiesrecht voor mannen",
+      "Een keizerrijk met een wetboek voor alle burgers",
+      "Een absolute monarchie met drie erkende standen",
+      "Een constitutionele monarchie met censuskiesrecht"
+     ],
+     "c": 3,
+     "why": "In 1791 bleef de koning, maar met beperkte macht en een kiesrecht op basis van belasting. De republiek kwam pas met de tweede revolutie in 1792."
+    },
+    {
+     "q": "Welk streven onderscheidde de jakobijnen van de revolutionairen van 1789 tot 1791?",
+     "o": [
+      "Zij wilden ook meer economische gelijkheid en breed stemrecht",
+      "Zij wilden de privileges van adel en kerk weer invoeren",
+      "Zij wilden de koning behouden met een beperkte grondwet",
+      "Zij wilden vrouwen dezelfde politieke rechten geven als mannen"
+     ],
+     "c": 0,
+     "why": "De jakobijnen gingen verder dan gelijkheid voor de wet, met algemeen stemrecht en ingrepen in de economie. Rechten voor vrouwen hoorden daar niet bij: Olympe de Gouges werd onthoofd."
+    },
+    {
+     "q": "Waarom kun je Napoleon ook een verspreider van de revolutie noemen?",
+     "o": [
+      "Zijn legers riepen overal republieken uit met algemeen kiesrecht",
+      "Zijn wetboek bracht gelijkheid voor de wet naar veroverde gebieden",
+      "Zijn keizerskroning gaf het volk de hoogste macht in de staat terug",
+      "Zijn bestuur schafte de slavernij in alle Franse koloniën voorgoed af"
+     ],
+     "c": 1,
+     "why": "Met de Code Napoléon kwamen revolutionaire beginselen in veel landen terecht. De slavernij voerde hij juist weer in, en zijn keizerschap beperkte de volksmacht."
+    }
+   ],
+   "open": [
+    {
+     "q": "Leg uit dat de Amerikaanse Onafhankelijkheidsverklaring op ideeën van Locke steunt.",
+     "punten": 2,
+     "model": "Locke stelde dat mensen natuurrechten hebben en dat een regering die rechten moet beschermen en alleen mag regeren met instemming van het volk (1). De kolonisten beriepen zich daarop: omdat de Britse koning hun rechten schond, mochten zij het gezag opzeggen en een eigen bestuur vormen (1).",
+     "ka": 27
+    },
+    {
+     "q": "Beredeneer of de Franse Revolutie tussen 1789 en 1799 de verlichte idealen heeft waargemaakt. Gebruik een argument voor en een argument tegen.",
+     "punten": 4,
+     "model": "Voor: de standenprivileges verdwenen (1) en de rechtenverklaring en grondwet van 1791 legden vrijheid en gelijkheid in rechten vast (1). Tegen: tijdens de Terreur werden vermeende tegenstanders zonder eerlijk proces gedood (1), wat inging tegen vrijheid en rechtszekerheid (1). Ook goed als argument tegen: vrouwen kregen geen gelijke politieke rechten (1), terwijl de rechtenverklaring gelijkheid beloofde, zoals Olympe de Gouges liet zien (1).",
+     "ka": 30
+    },
+    {
+     "q": "Leg uit hoe verlichte idealen en slavernij in de Verenigde Staten naast elkaar konden bestaan.",
+     "punten": 2,
+     "model": "De idealen spraken van vrijheid en gelijke rechten, maar die golden in de praktijk alleen voor wie als burger telde, en slaafgemaakten vielen daarbuiten (1). Het zuiden was economisch afhankelijk van plantages met slavernij en kreeg in het compromis met het noorden ruimte om die te behouden (1).",
+     "ka": 29
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "vraag": "In welke mate bepaalden verlichtingsideeën de politieke cultuur in Europa (1813-1900)?",
+   "periode": "1813-1900",
+   "ka": [
+    31,
+    32,
+    34,
+    35,
+    36
+   ],
+   "antwoord": "In grote mate, maar niet zonder tegenkracht. Het Congres van Wenen wilde de oude orde herstellen, maar liberalen, socialisten, nationalisten en feministen bouwden voort op verlichte idealen als vrijheid, gelijkheid en broederschap. Grondwetten en kiesrecht werden stap voor stap uitgebreid. Religieuze en aristocratische groepen verzetten zich, maar gebruikten daarbij zelf ook partijen, verkiezingen en bonden.",
+   "verhaal": [
+    {
+     "kop": "Wenen: terug naar rust",
+     "tekst": "Na de nederlaag van Napoleon kwamen de overwinnaars bijeen op het **Congres van Wenen** (1814-1815). Zij wilden een stabiele politieke orde en nooit meer een revolutie die heel Europa in brand zet. Daarom herstelden ze veel van de situatie van vóór 1789: de **restauratie**. Vorsten kregen hun troon terug en een **machtsevenwicht** moest voorkomen dat één land weer te sterk werd. Zo ontstond ook het Koninkrijk der Nederlanden, met het latere België erbij, als buffer tegen Frankrijk. Volledig terugdraaien lukte niet. In Nederland bleven veel maatregelen uit de Franse tijd gelden, waaronder de **Code Napoléon**. Wie eenmaal gelijkheid voor de wet had meegemaakt, wilde die niet zomaar kwijt. Daar begon de spanning van de negentiende eeuw."
+    },
+    {
+     "kop": "Vier stromingen, één bron",
+     "tekst": "In de negentiende eeuw ontstonden **politiek-maatschappelijke stromingen** die op verlichte ideeën steunden: **liberalisme**, **socialisme**, **nationalisme** en **feminisme**. Ze reageerden op drie dingen. Ten eerste de restauratie, die burgers weer buiten de politiek hield. Ten tweede de **industrialisatie**, die fabrieken, spoorwegen en snelgroeiende steden bracht. Ten derde de **sociale kwestie**: de vraag wat er moest gebeuren aan lage lonen, kinderarbeid, lange werkdagen en slechte woningen. Een handig houvast is de leus van de Franse Revolutie. Liberalen leggen de nadruk op vrijheid, socialisten op gelijkheid, nationalisten op broederschap. Feministen vragen waarom die idealen alleen voor mannen gelden. Ze delen dus een bron, maar trekken er heel verschillende conclusies uit."
+    },
+    {
+     "kop": "Liberalen: vrijheid op papier",
+     "tekst": "Voor **liberalen** stond de vrijheid van het individu tegenover de overheid voorop. Een **grondwet** moest de macht van de vorst beperken. Ze streden voor gelijke burgerrechten en uitbreiding van het kiesrecht, al wilden velen dat voorlopig beperken tot mannen met bezit of opleiding. Twee voorbeelden moet je kennen. In 1830 maakte **België** zich los van het koninkrijk van Willem I, uit onvrede over zijn eigenmachtige bestuur, en kreeg het een liberale grondwet. In 1848 gingen er revoluties door Europa. Koning Willem II schrok en liet **Thorbecke** de Nederlandse **grondwet** herzien. Ministers werden verantwoordelijk aan het parlement en de Tweede Kamer werd rechtstreeks gekozen, via **censuskiesrecht**. Daardoor verschoof de macht van koning naar parlement."
+    },
+    {
+     "kop": "Nationalisten: één volk, één staat",
+     "tekst": "**Nationalisten** wilden dat elk volk een eigen staat had. Drie invloeden kwamen samen. Rousseau had de macht bij het volk gelegd, maar wie is dan dat volk? De veroveringen van Napoleon wekten verzet tegen vreemde overheersing en dus wij-gevoel. De **Romantiek** gaf dat gevoel kleur met volksverhalen, taal en een roemrijk verleden. Nationalisme ging uit van **broederschap** binnen één volk of staat. Het kon samenvoegen: het was een drijfveer achter de eenwording van **Italië** (1861) en **Duitsland** (1871), waar **Bismarck** ook oorlog en machtspolitiek inzette. Het kon ook splitsen: nieuwe landen als Griekenland en België werden onafhankelijk. De keerzijde is dat wie niet bij het volk werd gerekend, buiten de broederschap viel."
+    },
+    {
+     "kop": "Socialisten: gelijkheid ook in de portemonnee",
+     "tekst": "**Socialisten** vonden gelijkheid voor de wet te mager voor wie twaalf uur per dag in de fabriek stond. De gemeenschap of de staat moest gelijkheid ook **materieel** garanderen. Arbeiders werden zich politiek bewuster en organiseerden zich in **coöperaties**, **vakbonden** en politieke partijen. Over de weg naar verandering waren ze het oneens. **Communisten** en anarchisten wilden een sociale **revolutie**. **Karl Marx** voorspelde die: volgens hem leidt de **klassenstrijd** tussen arbeiders en bezitters tot het einde van het kapitalisme. Anarchisten wilden daarbij ook van de staat zelf af. **Sociaaldemocraten** kozen voor geleidelijke verbetering via verkiezingen en wetten. In Nederland deed de SDAP dat vanaf 1894. Daarom was uitbreiding van het **kiesrecht** voor hen zo belangrijk."
+    },
+    {
+     "kop": "Feministen: waar blijven de vrouwen?",
+     "tekst": "Het **feminisme** had lange tijd weinig aanhang. Dat kwam door het **burgerlijk gezinsideaal**: de man werkte buitenshuis, de vrouw zorgde voor huis en kinderen. In de tweede helft van de negentiende eeuw ontstonden in Europa toch feministische bewegingen, vooral onder welgestelde vrouwen en mannen. Zij hadden de tijd, het geld en de opleiding om zich te organiseren. Ze eisten **vrouwenkiesrecht** en meer kansen om zich te ontwikkelen, zoals studie en betaald werk. In Nederland werd **Aletta Jacobs** hun bekendste gezicht. Zij was de eerste vrouwelijke arts van het land en probeerde in 1883 vergeefs om te mogen stemmen. Ook hield zij zich bezig met prostitutie, drankmisbruik en opvoeding. **Emancipatie** ging dus over meer dan het stembiljet."
+    },
+    {
+     "kop": "Tegenstanders leren het spel",
+     "tekst": "Religieuze en aristocratische kringen zagen deze stromingen als bedreiging. Volgens hen berustte gezag op God, traditie en een natuurlijke orde, niet op volkssoevereiniteit. Toen het kiesrecht werd uitgebreid, moesten ook zij kiezers winnen. Daarom organiseerden ze zich in **conservatieve** en **confessionele** partijen. In Nederland richtte **Abraham Kuyper** in 1879 de Anti-Revolutionaire Partij op. Ook de sociale kwestie dwong hen tot actie. Ze stichtten religieuze arbeidersbewegingen, mede om te voorkomen dat arbeiders naar de socialisten overliepen. Eind negentiende eeuw ontwikkelden ze een **christelijk-sociale politiek**: werkgevers en arbeiders moesten samenwerken in plaats van strijden. De paus steunde dat in 1891 met **Rerum Novarum**. Zelfs tegenstanders van de Verlichting deden dus mee aan de moderne massapolitiek."
+    }
+   ],
+   "keten": [
+    "Het Congres van Wenen herstelt in 1815 veel van de oude orde.",
+    "Vrijheid en gelijkheid blijven aantrekkelijk en wetten uit de Franse tijd blijven.",
+    "Industrialisatie veroorzaakt een sociale kwestie in de steden.",
+    "Liberalen, socialisten, nationalisten en feministen eisen verandering.",
+    "Revoluties en druk leiden tot nieuwe staten en grondwetten.",
+    "Het kiesrecht wordt uitgebreid en partijen zoeken kiezers.",
+    "Ook conservatieven en confessionelen vormen partijen en arbeidersbonden."
+   ],
+   "tijdlijn": [
+    {
+     "j": 1815,
+     "jt": "1814-1815",
+     "t": "Congres van Wenen",
+     "u": "De overwinnaars van Napoleon herstellen vorsten en scheppen een machtsevenwicht.",
+     "key": true
+    },
+    {
+     "j": 1830,
+     "jt": "1830",
+     "t": "Belgische afscheiding",
+     "u": "België maakt zich los van Willem I en krijgt een liberale grondwet. Liberalisme en nationalisme werken samen.",
+     "key": true
+    },
+    {
+     "j": 1848,
+     "jt": "1848",
+     "t": "Thorbeckes grondwet",
+     "u": "Onder druk van revoluties in Europa wordt de macht van de koning beperkt. Ook het Communistisch Manifest verschijnt.",
+     "key": true
+    },
+    {
+     "j": 1861,
+     "jt": "1861",
+     "t": "Koninkrijk Italië uitgeroepen",
+     "u": "Nationalisme brengt losse staten samen in één land.",
+     "key": false
+    },
+    {
+     "j": 1871,
+     "jt": "1871",
+     "t": "Duitse eenwording",
+     "u": "Onder Pruisische leiding ontstaat het Duitse Keizerrijk, na drie oorlogen.",
+     "key": false
+    },
+    {
+     "j": 1874,
+     "jt": "1874",
+     "t": "Kinderwetje van Van Houten",
+     "u": "Fabrieksarbeid door kinderen onder twaalf wordt verboden. Een eerste stap in de aanpak van de sociale kwestie.",
+     "key": false
+    },
+    {
+     "j": 1879,
+     "jt": "1879",
+     "t": "Kuyper richt ARP op",
+     "u": "Confessionelen organiseren zich in een moderne politieke partij.",
+     "key": false
+    },
+    {
+     "j": 1883,
+     "jt": "1883",
+     "t": "Aletta Jacobs eist stemrecht",
+     "u": "Haar verzoek wordt afgewezen. In 1887 komt het woord mannelijk in de grondwet te staan.",
+     "key": false
+    },
+    {
+     "j": 1891,
+     "jt": "1891",
+     "t": "Rerum Novarum",
+     "u": "De paus wijst op de noden van arbeiders. Dit stimuleert de christelijk-sociale politiek.",
+     "key": false
+    },
+    {
+     "j": 1894,
+     "jt": "1894",
+     "t": "Oprichting SDAP",
+     "u": "Nederlandse sociaaldemocraten kiezen voor verandering via het parlement.",
+     "key": false
+    }
+   ],
+   "begrippen": [
+    {
+     "t": "Restauratie",
+     "d": "Herstel van de orde van vóór de Franse Revolutie na de val van Napoleon."
+    },
+    {
+     "t": "Machtsevenwicht",
+     "d": "Verdeling van macht waarbij geen enkel land de andere kan overheersen."
+    },
+    {
+     "t": "Liberalisme",
+     "d": "Stroming die individuele vrijheid, burgerrechten en een beperkte overheid vooropstelt."
+    },
+    {
+     "t": "Socialisme",
+     "d": "Stroming die gelijkheid vooropstelt, ook in inkomen, bezit en leefomstandigheden."
+    },
+    {
+     "t": "Nationalisme",
+     "d": "Stroming die uitgaat van de verbondenheid van een volk en het recht op een eigen staat."
+    },
+    {
+     "t": "Feminisme",
+     "d": "Stroming die streeft naar gelijke rechten en kansen voor vrouwen."
+    },
+    {
+     "t": "Confessionalisme",
+     "d": "Stroming die politiek wil bedrijven op basis van het geloof."
+    },
+    {
+     "t": "Conservatisme",
+     "d": "Stroming die waarde hecht aan traditie en gezag en verandering hooguit geleidelijk wil."
+    },
+    {
+     "t": "Sociale kwestie",
+     "d": "Het vraagstuk van de slechte leef- en werkomstandigheden van arbeiders door de industrialisatie."
+    },
+    {
+     "t": "Klassenstrijd",
+     "d": "Bij Marx: de botsing tussen bezitters en arbeiders die de geschiedenis vooruitdrijft."
+    },
+    {
+     "t": "Sociaaldemocratie",
+     "d": "Socialistische richting die via verkiezingen en wetten geleidelijk verandering wil."
+    },
+    {
+     "t": "Coöperatie",
+     "d": "Onderneming waarvan de leden samen eigenaar zijn, bijvoorbeeld een winkel van arbeiders."
+    },
+    {
+     "t": "Burgerlijk gezinsideaal",
+     "d": "Opvatting dat de man de kost verdient en de vrouw voor huis en kinderen zorgt."
+    },
+    {
+     "t": "Christelijk-sociale politiek",
+     "d": "Politiek die de sociale kwestie wil oplossen vanuit christelijke waarden en samenwerking."
+    }
+   ],
+   "personen": [
+    {
+     "naam": "Johan Rudolph Thorbecke",
+     "rol": "Liberale staatsman die de Nederlandse grondwetsherziening van 1848 ontwierp."
+    },
+    {
+     "naam": "Karl Marx",
+     "rol": "Denker die een revolutie van arbeiders tegen het kapitalisme voorspelde."
+    },
+    {
+     "naam": "Aletta Jacobs",
+     "rol": "Eerste vrouwelijke arts van Nederland en voorvechtster van vrouwenkiesrecht."
+    },
+    {
+     "naam": "Abraham Kuyper",
+     "rol": "Protestantse voorman die in 1879 de Anti-Revolutionaire Partij oprichtte."
+    },
+    {
+     "naam": "Otto von Bismarck",
+     "rol": "Pruisische politicus die de Duitse eenwording van 1871 tot stand bracht."
+    }
+   ],
+   "mc": [
+    {
+     "q": "Wat was het hoofddoel van het Congres van Wenen?",
+     "o": [
+      "Een Europese republiek met algemeen kiesrecht",
+      "Een stabiele orde met machtsevenwicht in Europa",
+      "Een verdeling van Afrika tussen de grote landen",
+      "Een verbod op alle wetten uit de Franse tijd"
+     ],
+     "c": 1,
+     "why": "De overwinnaars van Napoleon wilden rust en evenwicht tussen de staten. Niet alle Franse wetten verdwenen: in Nederland bleef de Code Napoléon van kracht."
+    },
+    {
+     "q": "Welke combinatie van stroming en verlicht ideaal klopt?",
+     "o": [
+      "Liberalisme en gelijkheid, vooral in inkomen en bezit",
+      "Nationalisme en vrijheid, vooral van buitenlandse handel",
+      "Feminisme en broederschap, vooral binnen het eigen volk",
+      "Socialisme en gelijkheid, ook in materieel opzicht"
+     ],
+     "c": 3,
+     "why": "Socialisten vonden dat gemeenschap of staat ook materiële gelijkheid moet garanderen. Liberalen wilden wel gelijke burgerrechten, maar geen gelijk bezit."
+    },
+    {
+     "q": "Waarom past de grondwetsherziening van 1848 bij het liberalisme?",
+     "o": [
+      "Zij gaf alle mannen en vrouwen kiesrecht voor de Tweede Kamer",
+      "Zij verdeelde de fabrieken onder de arbeiders die er werkten",
+      "Zij beperkte de macht van de koning en versterkte het parlement",
+      "Zij maakte de kerk verantwoordelijk voor armenzorg en onderwijs"
+     ],
+     "c": 2,
+     "why": "Liberalen wilden vrijheid beschermen door de vorst aan regels te binden. Algemeen kiesrecht kwam er nog niet, want er gold censuskiesrecht."
+    },
+    {
+     "q": "Hoe droeg Napoleon bij aan het negentiende-eeuwse nationalisme?",
+     "o": [
+      "Zijn veroveringen riepen verzet en saamhorigheid bij volken op",
+      "Zijn wetboek verbood het gebruik van andere talen dan het Frans",
+      "Zijn verdragen gaven Italië en Duitsland direct een eigen eenheidsstaat",
+      "Zijn nederlaag maakte volgens het Congres van Wenen elk volk zelfstandig"
+     ],
+     "c": 0,
+     "why": "Vreemde overheersing versterkte het gevoel samen één volk te zijn. De eenwording van Italië en Duitsland volgde pas in 1861 en 1871, en in Wenen telden vorsten zwaarder dan volken."
+    },
+    {
+     "q": "Waarin verschilden sociaaldemocraten van communisten?",
+     "o": [
+      "Zij wilden de belangen van fabrikanten boven die van arbeiders",
+      "Zij wilden verandering via verkiezingen in plaats van revolutie",
+      "Zij wilden gelijkheid alleen voor de wet en niet in inkomen",
+      "Zij wilden de staat direct afschaffen in plaats van veroveren"
+     ],
+     "c": 1,
+     "why": "Sociaaldemocraten kozen de geleidelijke, parlementaire weg. Het direct afschaffen van de staat is juist een doel van anarchisten."
+    },
+    {
+     "q": "Waarom kreeg het feminisme lange tijd weinig aanhang?",
+     "o": [
+      "De meeste landen hadden het vrouwenkiesrecht al rond 1850 ingevoerd",
+      "De feministen richtten zich alleen op arbeidsters in de grote fabrieken",
+      "Het burgerlijk gezinsideaal zag het huis als plaats van de vrouw",
+      "De Code Napoléon gaf getrouwde vrouwen dezelfde rechten als hun man"
+     ],
+     "c": 2,
+     "why": "Het ideaal van de zorgende moeder maakte eisen voor kiesrecht of studie verdacht. De beweging leefde vooral onder welgestelden, niet onder arbeidsters."
+    },
+    {
+     "q": "Waarom richtten confessionelen eigen arbeidersbewegingen op?",
+     "o": [
+      "Zij wilden de klassenstrijd van Karl Marx sneller laten slagen",
+      "Zij wilden het kiesrecht voor arbeiders weer ongedaan maken",
+      "Zij wilden de industrialisatie stoppen en gilden herinvoeren",
+      "Zij wilden de sociale kwestie aanpakken vanuit het geloof"
+     ],
+     "c": 3,
+     "why": "Zij zochten een christelijk antwoord en wilden arbeiders weghouden bij de socialisten. Klassenstrijd wezen ze af: werkgevers en arbeiders moesten samenwerken."
+    }
+   ],
+   "open": [
+    {
+     "q": "Leg uit dat liberalisme en socialisme allebei op de Verlichting steunen, maar toch tegenover elkaar konden staan.",
+     "punten": 3,
+     "model": "Beide gaan terug op verlichte idealen als vrijheid en gelijkheid (1). Liberalen legden de nadruk op vrijheid van het individu tegenover de overheid (1). Socialisten legden de nadruk op gelijkheid en vonden dat gemeenschap of staat die ook materieel moest garanderen, dus met ingrijpen dat liberalen als bedreiging van de vrijheid zagen (1).",
+     "ka": 36
+    },
+    {
+     "q": "Geef een oorzaak en een gevolg van de sociale kwestie in de negentiende eeuw.",
+     "punten": 2,
+     "model": "Oorzaak, bijvoorbeeld: door de industrialisatie werkten veel mensen voor lage lonen in fabrieken en woonden ze slecht in snelgroeiende steden (1). Gevolg, bijvoorbeeld: arbeiders organiseerden zich in coöperaties, vakbonden en politieke partijen (1).",
+     "ka": 32
+    },
+    {
+     "q": "Beredeneer dat ook tegenstanders van verlichte ideeën bijdroegen aan een moderne politieke cultuur.",
+     "punten": 3,
+     "model": "Religieuze en aristocratische kringen verzetten zich tegen stromingen die op de Verlichting steunden (1). Door de uitbreiding van het kiesrecht moesten zij zelf kiezers winnen en richtten zij conservatieve en confessionele partijen op (1). Ook stichtten zij religieuze arbeidersbewegingen, waardoor meer groepen georganiseerd aan de politiek deelnamen (1).",
+     "ka": 35
+    }
+   ]
+  }
+ ]
+}

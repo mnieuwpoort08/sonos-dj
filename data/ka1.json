@@ -1,0 +1,1897 @@
+[
+ {
+  "n": 1,
+  "tv": 1,
+  "titel": "de levenswijze van jagers-verzamelaars",
+  "kort": "Rondtrekken, jagen en verzamelen",
+  "uitleg": "Het grootste deel van de menselijke geschiedenis leefden mensen van jacht, visvangst en het verzamelen van planten, noten en vruchten. Omdat het voedsel op één plek opraakte of met de seizoenen verschoof, trokken zij rond in kleine groepen. Daardoor hadden zij weinig bezit en bleven de sociale verschillen meestal klein. Er was wel taakverdeling en er was ook cultuur: denk aan vuur, stenen werktuigen, begrafenissen en grotschilderingen. Omdat er geen schrift bestond, kennen we deze mensen alleen via archeologische vondsten.",
+  "voorbeelden": [
+   {
+    "naam": "Grotschilderingen van Lascaux",
+    "jaar": "ca. 17.000 jaar geleden",
+    "waarom": "De schilderingen tonen vooral grote dieren zoals paarden en oerossen. Ze laten zien dat dieren centraal stonden in de wereld van jagers-verzamelaars en dat zij een rijke cultuur hadden."
+   },
+   {
+    "naam": "Rendierjagers van de Hamburgcultuur",
+    "jaar": "ca. 13.000 v.Chr.",
+    "waarom": "Deze groepen jaagden in het koude noorden van Europa, ook in het huidige Nederland, op trekkende rendieren. Hun tijdelijke kampen laten zien dat het voedsel bepaalde waar mensen verbleven."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Jagers-verzamelaars",
+    "d": "Mensen die leven van jacht, visvangst en het verzamelen van eetbare planten."
+   },
+   {
+    "t": "Nomadisch bestaan",
+    "d": "Leefwijze waarbij een groep rondtrekt en geen vaste woonplaats heeft."
+   },
+   {
+    "t": "Prehistorie",
+    "d": "De periode waaruit geen geschreven bronnen zijn overgeleverd."
+   },
+   {
+    "t": "Archeologie",
+    "d": "Wetenschap die het verleden onderzoekt aan de hand van materiële resten."
+   }
+  ],
+  "ezel": "JAGER: Jacht, Altijd onderweg, Geen akkers, Eenvoudig bezit, Rondtrekkende groepjes.",
+  "verwar": "Verwar dit niet met KA 2. Jagers-verzamelaars nemen wat de natuur biedt, terwijl boeren zelf voedsel produceren en daardoor meestal op een vaste plek wonen.",
+  "open": {
+   "q": "Archeologen vinden een kampplaats met vuurstenen pijlpunten, rendierbotten en sporen van tenten, maar zonder graanresten of zware voorraadpotten. Leg met twee gegevens uit dat deze vondst past bij de levenswijze van jagers-verzamelaars.",
+   "punten": 2,
+   "model": "Voorbeeld van een goed antwoord: De pijlpunten en rendierbotten wijzen op jacht als voedselbron (1 punt). De tentsporen, zonder graan en zware potten, wijzen op een tijdelijk verblijf van een rondtrekkende groep die geen akkers bewerkte (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waardoor hadden jagers-verzamelaars over het algemeen weinig persoonlijk bezit?",
+    "o": [
+     "Zij moesten hun goederen afstaan aan een vorst",
+     "Zij moesten al hun spullen zelf kunnen meedragen",
+     "Zij kenden nog geen werktuigen en geen kleding",
+     "Zij ruilden hun overschotten op stedelijke markten"
+    ],
+    "c": 1,
+    "why": "Wie steeds verder trekt, kan alleen het nodigste meenemen. Dat zij geen werktuigen kenden klopt niet: juist hun stenen werktuigen zijn vaak teruggevonden."
+   },
+   {
+    "q": "Welke vondst is het sterkste bewijs dat een groep als jagers-verzamelaars leefde?",
+    "o": [
+     "Een grote kuil met opgeslagen graankorrels",
+     "Een kleitablet met een lijst van belastingen",
+     "Een reeks korte kampplaatsen met jachtresten",
+     "Een muur rond een groep van stenen huizen"
+    ],
+    "c": 2,
+    "why": "Korte kampplaatsen met jachtresten passen bij rondtrekken en leven van wild. De graankuil lijkt ook over voedsel te gaan, maar wijst juist op oogsten en opslaan door boeren."
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "tv": 1,
+  "titel": "het ontstaan van landbouw en landbouwsamenlevingen",
+  "kort": "Van verzamelen naar zelf verbouwen",
+  "uitleg": "Vanaf ongeveer 10.000 v.Chr. gingen mensen in de Vruchtbare Halvemaan in het Midden-Oosten zelf gewassen telen en dieren houden. Het warmere klimaat na de laatste ijstijd en de aanwezigheid van wilde granen en temmbare dieren maakten dat mogelijk; mogelijk speelde ook bevolkingsgroei mee. Daardoor gingen veel mensen op een vaste plek wonen en ontstonden dorpen. Er konden voorraden worden aangelegd, waardoor de bevolking groeide en bezit en sociale verschillen belangrijker werden. De overgang heet de landbouwrevolutie, maar verliep heel geleidelijk en gebeurde in verschillende delen van de wereld los van elkaar.",
+  "voorbeelden": [
+   {
+    "naam": "Eerste boeren in de Vruchtbare Halvemaan",
+    "jaar": "vanaf ca. 10.000 v.Chr.",
+    "waarom": "In dit gebied teelden mensen als eersten tarwe en gerst en hielden zij schapen en geiten. Zo maakten zij hun voedselvoorziening minder afhankelijk van wat de natuur toevallig bood."
+   },
+   {
+    "naam": "Bandkeramiekers in Zuid-Limburg",
+    "jaar": "ca. 5300 v.Chr.",
+    "waarom": "Zij waren de eerste boeren in het huidige Nederland. Hun grote boerderijen op vruchtbare lössgrond en hun versierde aardewerk passen bij een vast bestaan met voorraden."
+   },
+   {
+    "naam": "Trechterbekercultuur en de hunebedden",
+    "jaar": "ca. 3400 v.Chr.",
+    "waarom": "Deze boeren bouwden in Drenthe grote stenen grafmonumenten. Zulke bouwwerken vroegen om samenwerking en een sterke band met een vaste woonomgeving."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Landbouwrevolutie",
+    "d": "De geleidelijke maar ingrijpende overgang van jagen en verzamelen naar akkerbouw en veeteelt."
+   },
+   {
+    "t": "Domesticatie",
+    "d": "Het geschikt maken van wilde dieren en planten voor gebruik door de mens."
+   },
+   {
+    "t": "Sedentair",
+    "d": "Wonend op een vaste plaats."
+   },
+   {
+    "t": "Vruchtbare Halvemaan",
+    "d": "Boogvormig gebied in het Midden-Oosten waar heel vroeg landbouw ontstond."
+   }
+  ],
+  "ezel": "ZAAI: Zelf telen, Aan één plek gebonden, Aanleggen van voorraden, Inwonertal stijgt.",
+  "verwar": "Verwar dit niet met KA 3. In een landbouwsamenleving werkt bijna iedereen als boer; van een stedelijke gemeenschap spreek je pas bij specialisatie, bestuur en een centrum met veel niet-boeren.",
+  "open": {
+   "q": "De overgang naar landbouw wordt een revolutie genoemd, hoewel zij duizenden jaren duurde. Geef een argument vóór en een argument tegen het gebruik van het woord revolutie.",
+   "punten": 2,
+   "model": "Voor: de gevolgen waren zeer ingrijpend, want mensen gingen op vaste plekken wonen, legden voorraden aan en de bevolking groeide (1 punt). Tegen: het was geen plotselinge omslag, want de landbouw ontwikkelde en verspreidde zich heel geleidelijk en bestond lang naast de jacht (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Welk gevolg had het ontstaan van landbouw voor de samenleving?",
+    "o": [
+     "Groepen werden kleiner omdat er minder voedsel was",
+     "Mensen trokken vaker rond om nieuw land te zoeken",
+     "Bezit verloor betekenis omdat alles werd gedeeld",
+     "Verschillen in bezit konden groter worden door voorraden"
+    ],
+    "c": 3,
+    "why": "Wie meer grond, vee of voorraad had, kreeg een sterkere positie. Dat groepen kleiner werden is onjuist: landbouw voedde juist meer mensen op dezelfde oppervlakte."
+   },
+   {
+    "q": "Welke omstandigheid hielp de landbouw in de Vruchtbare Halvemaan te ontstaan?",
+    "o": [
+     "Wilde granen en temmbare dieren kwamen er al voor",
+     "Romeinse ingenieurs legden er de eerste akkers aan",
+     "Steden dwongen het omliggende land graan te leveren",
+     "De ijstijd bereikte daar juist toen haar hoogtepunt"
+    ],
+    "c": 0,
+    "why": "Mensen konden daar bestaande wilde soorten gaan telen en temmen. Het idee dat steden de boeren dwongen draait de volgorde om: steden ontstonden pas dankzij de landbouw."
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "tv": 1,
+  "titel": "het ontstaan van de eerste stedelijke gemeenschappen",
+  "kort": "Overschotten maken steden mogelijk",
+  "uitleg": "Rond 3500 v.Chr. ontstonden in Mesopotamië de eerste echte steden, later ook in Egypte en elders. Irrigatie in vruchtbare rivierdalen zorgde voor voedseloverschotten, waardoor niet iedereen meer boer hoefde te zijn. Daardoor ontstonden gespecialiseerde beroepen zoals ambachtsman, priester, soldaat en schrijver, en groeiden handel en sociale ongelijkheid. Politiek veranderde er ook veel: vorsten en priesters gingen besturen, belasting heffen, wetten maken en grote werken organiseren. Voor de administratie werd het schrift ontwikkeld, waarmee in deze gebieden de prehistorie eindigde.",
+  "voorbeelden": [
+   {
+    "naam": "Uruk in Mesopotamië",
+    "jaar": "ca. 3500 tot 3100 v.Chr.",
+    "waarom": "Uruk groeide uit tot een stad met tempels, ambachtslieden en bestuurders. Kleitabletten met vroeg schrift laten zien dat goederen en belastingen werden geregistreerd."
+   },
+   {
+    "naam": "Hiërakonpolis in Egypte",
+    "jaar": "ca. 3600 tot 3100 v.Chr.",
+    "waarom": "In deze vroege stad langs de Nijl werkten gespecialiseerde bierbrouwers en ambachtslieden. Een aparte begraafplaats met rijke graven laat zien dat er een machtige elite was, dus specialisatie en ongelijkheid gingen samen."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Irrigatie",
+    "d": "Kunstmatige bevloeiing van akkers met water uit bijvoorbeeld een rivier."
+   },
+   {
+    "t": "Voedseloverschot",
+    "d": "Voedsel dat overblijft nadat de boeren zelf zijn gevoed."
+   },
+   {
+    "t": "Specialisatie",
+    "d": "Het verschijnsel dat mensen zich toeleggen op één beroep of taak."
+   },
+   {
+    "t": "Sociale gelaagdheid",
+    "d": "Indeling van een samenleving in groepen met verschillend aanzien, bezit en macht."
+   },
+   {
+    "t": "Spijkerschrift",
+    "d": "Mesopotamisch schrift dat met een rietstift in klei werd gedrukt."
+   }
+  ],
+  "ezel": "SOBER: Surplus aan voedsel, Ongelijkheid, Bestuur, Eigen beroepen, Registratie in schrift.",
+  "verwar": "Verwar dit niet met KA 13 en 14. Hier ontstaan steden voor het eerst, terwijl het in tijdvak 4 om de herleving van steden in West-Europa gaat.",
+  "open": {
+   "q": "Leg uit hoe een voedseloverschot leidde tot één sociaaleconomische en één politieke verandering in de eerste stedelijke gemeenschappen.",
+   "punten": 2,
+   "model": "Sociaaleconomisch: door het overschot hoefde niet iedereen op het land te werken, waardoor mensen zich konden specialiseren in bijvoorbeeld ambacht of handel (1 punt). Politiek: het overschot moest worden geïnd, bewaard en verdeeld en irrigatie moest worden geregeld, waardoor bestuurders en vorsten macht kregen (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Wat verklaart het best dat in de eerste steden het schrift ontstond?",
+    "o": [
+     "Bestuurders wilden goederen en belastingen vastleggen",
+     "Boeren wilden hun kennis aan andere dorpen verkopen",
+     "Filosofen wilden hun debatten voor later bewaren",
+     "Kooplieden wilden Griekse teksten kunnen vertalen"
+    ],
+    "c": 0,
+    "why": "De vroegste teksten uit Mesopotamië zijn grotendeels administratief. Het vastleggen van filosofische debatten past bij de Griekse wereld, duizenden jaren later."
+   },
+   {
+    "q": "Welke volgorde van oorzaak naar gevolg is juist voor de eerste steden in Mesopotamië?",
+    "o": [
+     "Schrift, specialisatie, voedseloverschot, irrigatie",
+     "Specialisatie, irrigatie, schrift, voedseloverschot",
+     "Irrigatie, voedseloverschot, specialisatie, schrift",
+     "Voedseloverschot, schrift, irrigatie, specialisatie"
+    ],
+    "c": 2,
+    "why": "Irrigatie vergrootte de oogst, het overschot maakte andere beroepen mogelijk en het bestuur daarvan vroeg om schrift. Volgordes waarin specialisatie vóór het overschot komt kloppen niet, want niet-boeren moeten eerst gevoed kunnen worden."
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "tv": 2,
+  "titel": "de ontwikkeling van wetenschappelijk denken en het denken over burgerschap en politiek in de Griekse stadstaat",
+  "kort": "Griekse filosofie en Atheense democratie",
+  "uitleg": "In de Griekse stadstaten zochten denkers vanaf de zesde eeuw v.Chr. steeds vaker natuurlijke en logische verklaringen, naast de mythen over goden. Debat, waarneming en redenering werden daardoor belangrijke wegen naar kennis. Ook over de beste bestuursvorm werd nagedacht: poleis kenden bijvoorbeeld monarchie, aristocratie, tirannie of democratie. In Athene kregen burgers na de hervormingen van Kleisthenes en later Perikles direct invloed via de volksvergadering, loting en volksrechtbanken. Vrouwen, slaafgemaakten en vreemdelingen (metoiken) waren daarvan uitgesloten, zodat maar een minderheid van de inwoners meebesliste.",
+  "voorbeelden": [
+   {
+    "naam": "Hervormingen van Kleisthenes in Athene",
+    "jaar": "508 v.Chr.",
+    "waarom": "Hij verdeelde de burgers in nieuwe, gemengde groepen, waardoor de macht van adellijke families afnam. Dat vormde een basis voor de Atheense democratie."
+   },
+   {
+    "naam": "Proces tegen Socrates",
+    "jaar": "399 v.Chr.",
+    "waarom": "De filosoof die gangbare meningen kritisch bevroeg, werd door een volksrechtbank ter dood veroordeeld. Dit toont zowel het nieuwe kritische denken als de macht en grenzen van de democratie."
+   },
+   {
+    "naam": "Aristoteles en zijn onderzoek",
+    "jaar": "4e eeuw v.Chr.",
+    "waarom": "Hij ordende kennis over de natuur en vergeleek de staatsvormen van poleis. Zo verbindt hij het wetenschappelijke denken met het denken over politiek."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Polis",
+    "d": "Griekse stadstaat met eigen bestuur, wetten en leger."
+   },
+   {
+    "t": "Democratie",
+    "d": "Bestuursvorm waarin de burgers meebeslissen over het bestuur."
+   },
+   {
+    "t": "Burgerschap",
+    "d": "Het lidmaatschap van een staat met bijbehorende rechten en plichten."
+   },
+   {
+    "t": "Filosofie",
+    "d": "Het met de rede zoeken naar kennis over mens, natuur en samenleving."
+   },
+   {
+    "t": "Volksvergadering",
+    "d": "Bijeenkomst waarin Atheense burgers debatteerden en stemden over besluiten."
+   }
+  ],
+  "ezel": "Denk aan de drie D's van Athene: Denken met de rede, Debatteren op de agora, Deelnemen aan het bestuur.",
+  "verwar": "Verwar de Atheense democratie niet met onze parlementaire democratie. In Athene stemden burgers zelf over besluiten en was burgerschap beperkt; nu kiezen vrijwel alle volwassen burgers vertegenwoordigers.",
+  "open": {
+   "q": "Een historicus stelt dat Athene in de vijfde eeuw v.Chr. tegelijk wel en niet democratisch was. Ondersteun beide delen van deze stelling met een argument.",
+   "punten": 2,
+   "model": "Wel: burgers mochten, ook als zij niet rijk waren, in de volksvergadering spreken en stemmen en konden door loting een functie krijgen (1 punt). Niet: vrouwen, slaafgemaakten en metoiken hadden geen politieke rechten, zodat de meerderheid van de inwoners was uitgesloten (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarin verschilt de verklaring van een Griekse natuurfilosoof van een mythische verklaring?",
+    "o": [
+     "Hij baseert zich op de uitspraken van priesters",
+     "Hij zoekt een natuurlijke oorzaak met redenering",
+     "Hij beschrijft de wil en de ruzies van de goden",
+     "Hij neemt de kennis over uit de heilige boeken"
+    ],
+    "c": 1,
+    "why": "Natuurfilosofen zochten oorzaken in de natuur zelf en onderbouwden die met argumenten. De wil van de goden is juist de kern van een mythische verklaring."
+   },
+   {
+    "q": "Wie mocht in de vijfde eeuw v.Chr. meestemmen in de Atheense volksvergadering?",
+    "o": [
+     "Elke vrije inwoner die in Athene belasting betaalde",
+     "Elke volwassen inwoner die in Athene was geboren",
+     "Elke rijke man die een groot stuk grond bezat",
+     "Elke volwassen man die Atheens burgerrecht had"
+    ],
+    "c": 3,
+    "why": "Het burgerrecht was beslissend en gold politiek alleen voor volwassen mannen, ook als zij arm waren. Alleen belasting betalen was niet genoeg: metoiken betaalden wel, maar mochten niet stemmen."
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "tv": 2,
+  "titel": "de klassieke vormentaal van de Grieks-Romeinse cultuur",
+  "kort": "Harmonie in gebouwen en beelden",
+  "uitleg": "Griekse bouwmeesters en beeldhouwers zochten naar harmonie, evenwicht en ideale verhoudingen. Tempels kregen zuilen en een driehoekig fronton, en beelden toonden steeds natuurgetrouwer het menselijk lichaam, vaak in geïdealiseerde vorm. De Romeinen bewonderden deze kunst en namen haar over nadat zij in contact kwamen met de Griekse wereld. Zij voegden er eigen elementen aan toe, zoals bogen, gewelven, koepels en beton, en maakten vaak realistische portretten. Daardoor ontstond een herkenbare vormentaal die later, vooral in de renaissance, opnieuw als voorbeeld diende.",
+  "voorbeelden": [
+   {
+    "naam": "Parthenon in Athene",
+    "jaar": "447 tot 432 v.Chr.",
+    "waarom": "De marmeren tempel voor Athena heeft zuilenrijen, een fronton en zorgvuldig gekozen verhoudingen. Zo is het streven naar harmonie in de Griekse bouwkunst goed zichtbaar."
+   },
+   {
+    "naam": "Pantheon in Rome",
+    "jaar": "ca. 125 n.Chr.",
+    "waarom": "De voorkant heeft Griekse zuilen en een fronton, maar daarachter ligt een enorme betonnen koepel. Het gebouw toont daardoor zowel overname als Romeinse vernieuwing."
+   },
+   {
+    "naam": "Discuswerper van Myron",
+    "jaar": "ca. 450 v.Chr.",
+    "waarom": "Het beeld toont een atleet midden in zijn beweging met een ideaal gevormd lichaam. Wij kennen het vooral uit Romeinse kopieën, wat de Romeinse bewondering voor Griekse kunst bewijst."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Fronton",
+    "d": "Driehoekig vlak boven de ingang of zuilenrij van een klassiek gebouw."
+   },
+   {
+    "t": "Zuilenorden",
+    "d": "De Dorische, Ionische en Korinthische stijl, herkenbaar aan onder meer het kapiteel."
+   },
+   {
+    "t": "Idealisering",
+    "d": "Iets mooier of volmaakter afbeelden dan het in werkelijkheid is."
+   },
+   {
+    "t": "Contrapost",
+    "d": "Houding waarbij een beeld op één been steunt, zodat het lichaam natuurlijk oogt."
+   }
+  ],
+  "ezel": "Grieken geven de Zuil, Romeinen de Ronding: rechte lijnen in Athene, bogen en koepels in Rome.",
+  "verwar": "Verwar dit niet met KA 20. KA 5 gaat over de kunst uit de Oudheid zelf, KA 20 over kunstenaars en humanisten die daar vanaf de renaissance opnieuw inspiratie in zochten.",
+  "open": {
+   "q": "Het Pantheon in Rome heeft een zuilenfront met fronton en daarachter een ronde zaal met betonnen koepel. Leg uit dat dit gebouw zowel Griekse invloed als Romeinse eigenheid laat zien.",
+   "punten": 2,
+   "model": "Griekse invloed: de zuilen en het driehoekige fronton komen uit de Griekse tempelbouw (1 punt). Romeinse eigenheid: de grote koepel van beton is een Romeinse bouwtechniek, waarmee zij een enorme binnenruimte konden maken (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Welk kenmerk past het best bij Griekse beelden uit de klassieke periode?",
+    "o": [
+     "Een plat lichaam zonder diepte of beweging",
+     "Een sober lichaam dat afkeer van aardse schoonheid toont",
+     "Een geïdealiseerd lichaam met evenwichtige verhoudingen",
+     "Een vervormd lichaam dat vooral heftige emotie uitdrukt"
+    ],
+    "c": 2,
+    "why": "Griekse beeldhouwers streefden naar een natuurlijk maar volmaakt lichaam. Afkeer van aardse schoonheid past eerder bij delen van de middeleeuwse christelijke kunst."
+   },
+   {
+    "q": "Welke combinatie toont het best hoe Romeinen de Griekse bouwkunst overnamen en uitbreidden?",
+    "o": [
+     "Een tempel met zuilen en een betonnen koepel",
+     "Een kerk met spitsbogen en gekleurde ramen",
+     "Een grafheuvel met gangen en houten balken",
+     "Een paleis met torens en brede slotgrachten"
+    ],
+    "c": 0,
+    "why": "De zuilen zijn Grieks van oorsprong en de betonnen koepel is een Romeinse vernieuwing. Spitsbogen en gekleurde ramen horen bij de gotiek uit de middeleeuwen."
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "tv": 2,
+  "titel": "de groei van het Romeinse imperium waardoor de Grieks-Romeinse cultuur zich in Europa verspreidde",
+  "kort": "Romeinse expansie en romanisering",
+  "uitleg": "Rome groeide van stadstaat uit tot een wereldrijk rond de Middellandse Zee, dat rond 117 n.Chr. zijn grootste omvang bereikte. Oorzaken waren een sterk en gedisciplineerd leger, bondgenootschappen, het verlangen naar buit en roem en de wens om grenzen te beveiligen. Via legerkampen, wegen, steden, het Latijn en het burgerrecht raakte de Grieks-Romeinse cultuur in Europa verspreid. De beïnvloeding ging twee kanten op: de Romeinen namen veel over van de Grieken en ook goden en gebruiken uit andere gebieden. Lokale elites werkten vaak mee, omdat romanisering hun aanzien en kansen opleverde.",
+  "voorbeelden": [
+   {
+    "naam": "Verovering van Gallië door Caesar",
+    "jaar": "58 tot 50 v.Chr.",
+    "waarom": "Caesar won hiermee land, buit en politiek aanzien. Daarna werd Gallië geleidelijk geromaniseerd, met steden, wegen en het Latijn als bestuurstaal."
+   },
+   {
+    "naam": "Nijmegen als Romeinse nederzetting",
+    "jaar": "ca. 19 v.Chr. tot 4e eeuw",
+    "waarom": "Eerst kwamen er legerplaatsen, later groeide er een stad met onder meer badhuizen en tempels. De plaats laat zien hoe leger en stedelijk leven Romeinse cultuur naar het noorden brachten."
+   },
+   {
+    "naam": "Tempel van Hercules Magusanus in Empel",
+    "jaar": "1e en 2e eeuw n.Chr.",
+    "waarom": "Hier vereerden Bataven een eigen god die werd gelijkgesteld aan de Romeinse Hercules. Dat is een goed voorbeeld van vermenging in plaats van eenzijdige overname."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Imperium",
+    "d": "Groot rijk waarin één staat over vele gebieden en volken heerst."
+   },
+   {
+    "t": "Romanisering",
+    "d": "Proces waarbij inwoners van het rijk Romeinse taal, gebruiken en cultuur overnamen."
+   },
+   {
+    "t": "Pax Romana",
+    "d": "Lange periode van betrekkelijke rust binnen het rijk, vanaf keizer Augustus."
+   },
+   {
+    "t": "Romeins burgerrecht",
+    "d": "Rechtspositie met voorrechten, die in 212 aan vrijwel alle vrije inwoners werd toegekend."
+   },
+   {
+    "t": "Provincie",
+    "d": "Veroverd gebied dat door een Romeinse gouverneur werd bestuurd."
+   }
+  ],
+  "ezel": "LEGER bracht cultuur: Latijn, Elites doen mee, Grieks voorbeeld, Eigen goden vermengd, Rechte wegen.",
+  "verwar": "Verwar dit niet met KA 7. Bij KA 6 gaat het om uitbreiding en culturele verspreiding door Rome, bij KA 7 om de confrontatie met Germaanse groepen en de druk op het rijk in de late oudheid.",
+  "open": {
+   "q": "Leg uit dat er in het Romeinse rijk sprake was van wederzijdse culturele beïnvloeding. Geef daarbij een voorbeeld van invloed van Rome op een veroverd gebied en een voorbeeld van invloed in omgekeerde richting.",
+   "punten": 2,
+   "model": "Van Rome op een veroverd gebied: in Gallië gingen inwoners Latijn spreken en in steden naar Romeins model wonen (1 punt). Omgekeerd: na de verovering van de Griekse wereld namen Romeinen Griekse bouwkunst, filosofie en verhalen over goden over (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom werkten veel lokale elites in veroverde gebieden mee aan de romanisering?",
+    "o": [
+     "Zij kregen zo de leiding over het gehele Romeinse rijk",
+     "Zij konden zo hun gebied buiten het rijk houden",
+     "Zij wilden zo de verspreiding van het Latijn tegengaan",
+     "Zij konden zo hun positie behouden en aanzien winnen"
+    ],
+    "c": 3,
+    "why": "Wie met Rome samenwerkte, kon bestuursfuncties en burgerrecht krijgen. Het gebied buiten het rijk houden lukte zo juist niet: het werd onderdeel van een provincie."
+   },
+   {
+    "q": "Welke factor was een oorzaak van de groei van het Romeinse rijk?",
+    "o": [
+     "De afkeer van oorlog bij de Romeinse senatoren",
+     "De kans voor veldheren op buit, roem en macht",
+     "De wens van de keizer om het christendom te verspreiden",
+     "De steun van een Germaans leger bij de stichting van Rome"
+    ],
+    "c": 1,
+    "why": "Overwinningen leverden leiders rijkdom en politiek gewicht op, wat nieuwe veroveringen stimuleerde. Het verspreiden van het christendom kan geen oorzaak zijn: het rijk was al grotendeels gevormd toen keizers christen werden."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "tv": 2,
+  "titel": "de confrontatie tussen de Grieks-Romeinse cultuur en de Germaanse cultuur van Noordwest-Europa",
+  "kort": "Romeinen en Germanen botsen en mengen",
+  "uitleg": "Aan de Rijn en Donau ontmoetten Romeinen en Germaanssprekende groepen elkaar. De Germaanse samenlevingen kenden geen grote steden of centrale staat en droegen hun cultuur vooral mondeling over. Er was strijd, maar ook handel, en Germanen dienden in het Romeinse leger. In de late oudheid trokken groepen het rijk binnen, onder meer door de druk van de Hunnen en de aantrekkingskracht van Romeinse welvaart, terwijl het rijk verzwakt was door burgeroorlogen en geldgebrek. Daardoor viel het westelijke rijksdeel uiteindelijk uiteen in Germaanse koninkrijken; het oostelijke deel bleef bestaan.",
+  "voorbeelden": [
+   {
+    "naam": "Slag in het Teutoburgerwoud",
+    "jaar": "9 n.Chr.",
+    "waarom": "Een Germaans verbond onder Arminius, die zelf in Romeinse dienst was geweest, vernietigde drie legioenen. Mede daardoor werd de Rijn op den duur de noordgrens van het rijk."
+   },
+   {
+    "naam": "Overgang van Visigoten over de Donau",
+    "jaar": "376",
+    "waarom": "Op de vlucht voor de Hunnen kregen zij toegang tot het rijk, maar slechte behandeling leidde tot opstand. In 378 versloegen zij bij Adrianopel het Romeinse leger."
+   },
+   {
+    "naam": "Afzetting van Romulus Augustulus",
+    "jaar": "476",
+    "waarom": "De Germaanse legerleider Odoaker zette de laatste keizer in het westen af. Dit jaar geldt als symbolisch einde van het West-Romeinse rijk, dat al langer uiteenviel."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Limes",
+    "d": "De versterkte en bewaakte grens van het Romeinse rijk."
+   },
+   {
+    "t": "Germanen",
+    "d": "Verzamelnaam voor verschillende groepen in Noord- en Midden-Europa met verwante talen."
+   },
+   {
+    "t": "Grote Volksverhuizing",
+    "d": "Verplaatsing van vooral Germaanssprekende groepen in de vierde tot zesde eeuw."
+   },
+   {
+    "t": "Foederati",
+    "d": "Bondgenoten die in ruil voor bijvoorbeeld land militaire steun aan Rome gaven."
+   }
+  ],
+  "ezel": "HUNG: Hunnen duwen, Uitgeput rijk, Naar binnen trekkende groepen, Germaanse koninkrijken.",
+  "verwar": "Verwar de confrontatie niet met alleen oorlog. Ook handel, legerdienst en overname van gebruiken horen erbij. Romanisering door expansie hoort vooral bij KA 6.",
+  "open": {
+   "q": "Geef een oorzaak buiten het Romeinse rijk en een oorzaak binnen het Romeinse rijk voor het uiteenvallen van het westelijke rijksdeel in de vijfde eeuw.",
+   "punten": 2,
+   "model": "Buiten: Germaanssprekende groepen trokken het rijk binnen, onder meer doordat de Hunnen hen onder druk zetten (1 punt). Binnen: burgeroorlogen en geldtekort verzwakten het leger en het gezag van de keizer, waardoor de grenzen slechter werden verdedigd (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom geeft het beeld van een eeuwige oorlog tussen Romeinen en Germanen een vertekend beeld?",
+    "o": [
+     "Germanen en Romeinen spraken vanouds dezelfde taal",
+     "Germanen kwamen pas na 476 met Romeinen in contact",
+     "Germanen dreven ook handel en dienden in het leger",
+     "Germanen woonden vrijwel allemaal in grote Romeinse steden"
+    ],
+    "c": 2,
+    "why": "Er waren eeuwenlang ook vreedzame contacten en samenwerking. Dat het contact pas na 476 begon is onjuist: al in de eerste eeuw v.Chr. ontmoetten zij elkaar."
+   },
+   {
+    "q": "Wat bedoelen historici als zij het jaar 476 een symbolisch einde noemen?",
+    "o": [
+     "Het westelijke rijk was al langer bezig uiteen te vallen",
+     "Het oostelijke rijk werd in dat jaar geheel verwoest",
+     "De Romeinse cultuur was daarna overal direct verdwenen",
+     "De volksverhuizingen begonnen pas na dat bewuste jaar"
+    ],
+    "c": 0,
+    "why": "Het gezag van de westelijke keizer was al decennia sterk uitgehold. Dat de Romeinse cultuur direct verdween klopt niet: het Latijn, het recht en de kerk werkten door."
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "tv": 2,
+  "titel": "de ontwikkeling van het jodendom en het christendom als de eerste monotheïstische godsdiensten",
+  "kort": "Van jodendom naar christelijke staatsgodsdienst",
+  "uitleg": "In het oude Israël ontstond geleidelijk het geloof in één God, met wie het joodse volk zich door een verbond verbonden voelde. Dat week af van de polytheïstische godsdiensten eromheen. In de eerste eeuw ontstond binnen het jodendom een beweging rond Jezus van Nazareth, die door zijn volgelingen als messias werd gezien. Doordat predikers zoals Paulus ook niet-joden aanspraken, werd het christendom een aparte, snel groeiende godsdienst. Christenen werden soms vervolgd, onder meer omdat zij weigerden aan goden en keizer te offeren, maar in de vierde eeuw kreeg het geloof vrijheid en werd het uiteindelijk staatsgodsdienst.",
+  "voorbeelden": [
+   {
+    "naam": "Reizen en brieven van Paulus",
+    "jaar": "ca. 45 tot 60 n.Chr.",
+    "waarom": "Paulus stichtte gemeenten in het oosten van het rijk en vond dat niet-joden niet alle joodse wetten hoefden te volgen. Zo groeide het christendom uit tot een godsdienst voor iedereen."
+   },
+   {
+    "naam": "Edict van Milaan",
+    "jaar": "313",
+    "waarom": "Keizer Constantijn en medekeizer Licinius gaven inwoners godsdienstvrijheid. Daardoor eindigde de vervolging en kon de kerk openlijk groeien."
+   },
+   {
+    "naam": "Christendom als staatsgodsdienst onder Theodosius",
+    "jaar": "380 en 391",
+    "waarom": "In 380 schreef hij het christelijke geloof van de bisschop van Rome voor, vanaf 391 verbood hij heidense offers. Het christendom veranderde zo van een vervolgd in een bevoorrecht geloof."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Monotheïsme",
+    "d": "Geloof in het bestaan van één God."
+   },
+   {
+    "t": "Polytheïsme",
+    "d": "Verering van meerdere goden."
+   },
+   {
+    "t": "Diaspora",
+    "d": "Verspreiding van joden over gebieden buiten het oude Israël."
+   },
+   {
+    "t": "Messias",
+    "d": "Door God gezonden verlosser; christenen herkennen die in Jezus, joden niet."
+   },
+   {
+    "t": "Staatsgodsdienst",
+    "d": "Godsdienst die door de staat als officieel geloof is aangewezen."
+   }
+  ],
+  "ezel": "313 mag het, 380 moet het: eerst vrijheid onder Constantijn, daarna staatsgodsdienst onder Theodosius.",
+  "verwar": "Verwar dit niet met KA 9. KA 8 gaat over ontstaan en erkenning binnen het Romeinse rijk, KA 9 over de latere kerstening van heel Europa.",
+  "open": {
+   "q": "Leg uit welk verschil er bestaat tussen de positie van christenen na 313 en die na 380.",
+   "punten": 2,
+   "model": "Na 313 mochten christenen hun geloof vrij belijden, naast andere godsdiensten (1 punt). Vanaf 380 was het christendom het officiële, door de keizer voorgeschreven geloof, waardoor andere godsdiensten hun gelijke positie verloren (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waardoor kwamen vroege christenen in conflict met de Romeinse overheid?",
+    "o": [
+     "Zij wilden Latijn als bestuurstaal volledig afschaffen",
+     "Zij weigerden offers te brengen aan goden en keizer",
+     "Zij stelden één Romeinse god boven alle andere goden",
+     "Zij steunden Germaanse aanvallen op de noordgrens"
+    ],
+    "c": 1,
+    "why": "Wie niet offerde, leek ontrouw aan rijk en keizer. Dat zij één Romeinse god boven de rest stelden klopt niet: zij erkenden geen enkele Romeinse god."
+   },
+   {
+    "q": "Welke uitspraak over de verhouding tussen jodendom en christendom is juist?",
+    "o": [
+     "Beide zijn ontstaan uit de Romeinse godenwereld",
+     "Het jodendom is een afsplitsing van het christendom",
+     "Beide werden in dezelfde eeuw als godsdienst gesticht",
+     "Het christendom kwam voort uit het joodse geloof"
+    ],
+    "c": 3,
+    "why": "De eerste volgelingen van Jezus waren joden en deelden hun heilige geschriften. De omgekeerde volgorde is fout: het jodendom is vele eeuwen ouder."
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "tv": 3,
+  "titel": "de verspreiding van het christendom in geheel Europa",
+  "kort": "Kerstening van bovenaf en geleidelijk",
+  "uitleg": "Tussen ongeveer 500 en 1000 werd het grootste deel van Europa christelijk. Missionarissen en monniken trokken naar heidense gebieden, vaak beschermd door vorsten die in het geloof ook een middel zagen om hun gezag te versterken. Als een vorst zich liet dopen, volgde zijn volk meestal: dat is kerstening van bovenaf. De verandering in het hoofd van mensen ging veel langzamer. Oude gebruiken bleven bestaan of kregen een christelijke betekenis, waardoor syncretisme ontstond.",
+  "voorbeelden": [
+   {
+    "naam": "Doop van Clovis",
+    "jaar": "ca. 500",
+    "waarom": "De Frankische koning koos voor het katholieke christendom en won daarmee steun van bisschoppen. Zijn doop laat zien hoe geloof en politiek belang samengingen."
+   },
+   {
+    "naam": "Willibrord bij de Friezen",
+    "jaar": "vanaf 690",
+    "waarom": "De Angelsaksische monnik predikte met steun van de Frankische hofmeier Pepijn. Missie en Frankische machtsuitbreiding versterkten elkaar daardoor."
+   },
+   {
+    "naam": "Karel de Grote en de Saksen",
+    "jaar": "772 tot 804",
+    "waarom": "Na veroveringen dwong Karel de Saksen zich te laten dopen, soms op straffe van de dood. Dit toont dat kerstening ook met geweld kon gebeuren."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Kerstening",
+    "d": "Het proces waarbij mensen tot het christendom worden bekeerd."
+   },
+   {
+    "t": "Missionaris",
+    "d": "Geestelijke die het geloof verspreidt onder mensen die het nog niet aanhangen."
+   },
+   {
+    "t": "Klooster",
+    "d": "Gemeenschap van monniken of nonnen die volgens vaste regels leven."
+   },
+   {
+    "t": "Syncretisme",
+    "d": "Vermenging van elementen uit verschillende godsdiensten."
+   },
+   {
+    "t": "Heidendom",
+    "d": "Christelijke verzamelnaam voor niet-christelijke godsdiensten met meerdere goden."
+   }
+  ],
+  "ezel": "Monnik en Macht: de monnik overtuigt, de vorst beschermt. Eerst de doop, later pas het denken.",
+  "verwar": "Verwar dit niet met KA 16. Kerstening gaat over de verspreiding binnen Europa, KA 16 over de expansie van de christelijke wereld naar buiten, zoals de kruistochten.",
+  "open": {
+   "q": "Paus Gregorius de Grote adviseerde rond 600 om heidense heiligdommen niet af te breken, maar als kerk te gaan gebruiken. Leg uit waarom dit advies de kerstening kon bevorderen en hoe het tot syncretisme kon leiden.",
+   "punten": 2,
+   "model": "Bevorderen: mensen konden naar hun vertrouwde plek blijven gaan, waardoor de overstap naar het nieuwe geloof kleiner werd (1 punt). Syncretisme: door de vertrouwde plaats en rituelen bleven oude gebruiken voortbestaan en vermengden zij zich met christelijke ideeën (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom steunden Frankische vorsten vaak het werk van missionarissen?",
+    "o": [
+     "Bekering kon hun gezag in nieuwe gebieden versterken",
+     "Bekering maakte een einde aan het gezag van bisschoppen",
+     "Bekering ontsloeg hen van de plicht om oorlog te voeren",
+     "Bekering zorgde direct voor een einde aan oude gebruiken"
+    ],
+    "c": 0,
+    "why": "Een gedeeld geloof en een kerkelijke organisatie hielpen om veroverd gebied te besturen. Oude gebruiken verdwenen niet direct, want de mentale kerstening verliep traag."
+   },
+   {
+    "q": "Welke situatie is een voorbeeld van syncretisme?",
+    "o": [
+     "Een koning laat zich dopen na een gewonnen veldslag",
+     "Een monnik schrijft in een klooster de Bijbel over",
+     "Een oud heidens feest krijgt een christelijke betekenis",
+     "Een bisschop krijgt van zijn vorst een stuk grond"
+    ],
+    "c": 2,
+    "why": "Bij syncretisme vermengen elementen van verschillende godsdiensten zich. De doop van een koning is een voorbeeld van kerstening van bovenaf, niet per se van vermenging."
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "tv": 3,
+  "titel": "het ontstaan en de verspreiding van de islam",
+  "kort": "Mohammed, vijf zuilen, snelle uitbreiding",
+  "uitleg": "Volgens de islam ontving Mohammed vanaf ongeveer 610 in Mekka openbaringen van de ene God, die later in de Koran werden opgetekend. Kern van het geloof zijn het strikte monotheïsme, overgave aan God en de vijf zuilen. In 622 week Mohammed uit naar Medina, waar hij niet alleen profeet maar ook bestuurder werd. Na zijn dood in 632 veroverden kaliefen snel een groot gebied, mede doordat het Byzantijnse en het Perzische rijk elkaar hadden uitgeput. De bekering van de bevolking ging veel geleidelijker, via onder meer handel, bestuur en de voordelen die moslims genoten; joden en christenen konden tegen betaling van een belasting hun geloof behouden.",
+  "voorbeelden": [
+   {
+    "naam": "Hidjra",
+    "jaar": "622",
+    "waarom": "Mohammed trok met zijn volgelingen van Mekka naar Medina en vormde daar een geloofsgemeenschap met politieke macht. De islamitische jaartelling begint met deze gebeurtenis."
+   },
+   {
+    "naam": "Moorse verovering van Spanje",
+    "jaar": "vanaf 711",
+    "waarom": "Legers uit Noord-Afrika veroverden het grootste deel van het Iberisch schiereiland. In Al-Andalus leefden moslims, joden en christenen naast elkaar, zij het niet als gelijken."
+   },
+   {
+    "naam": "Bagdad onder de Abbasiden",
+    "jaar": "vanaf 762",
+    "waarom": "De nieuwe hoofdstad werd een centrum van handel en geleerdheid. Hier werden veel Griekse teksten vertaald en verder ontwikkeld."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Koran",
+    "d": "Het heilige boek van de islam."
+   },
+   {
+    "t": "Vijf zuilen",
+    "d": "Geloofsbelijdenis, gebed, armenbelasting, vasten en bedevaart naar Mekka."
+   },
+   {
+    "t": "Kalief",
+    "d": "Opvolger van Mohammed als leider van de islamitische gemeenschap."
+   },
+   {
+    "t": "Dhimmi",
+    "d": "Beschermde niet-moslim, zoals een jood of christen, die een aparte belasting betaalde."
+   },
+   {
+    "t": "Soennieten en sjiieten",
+    "d": "De twee hoofdstromingen, ontstaan uit onenigheid over de opvolging van Mohammed."
+   }
+  ],
+  "ezel": "Zuilen in vijf G's: Getuigen, Gebed, Geven, Gematigd eten (vasten), Gaan naar Mekka.",
+  "verwar": "Verwar verovering niet met bekering. De legers veroverden binnen een eeuw een enorm gebied, maar de meeste inwoners werden pas in de loop van eeuwen moslim.",
+  "open": {
+   "q": "Geef een militair-politieke verklaring voor de snelle uitbreiding van het islamitische rijk na 632 en leg uit waarom de bevolking zich veel langzamer bekeerde.",
+   "punten": 2,
+   "model": "Snelle uitbreiding: het Byzantijnse en Perzische rijk waren verzwakt door onderlinge oorlogen, waardoor zij weinig weerstand konden bieden (1 punt). Langzame bekering: joden en christenen mochten tegen betaling van een belasting hun eigen geloof houden, zodat directe bekering niet nodig was (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Wat hebben jodendom, christendom en islam met elkaar gemeen?",
+    "o": [
+     "Zij erkennen alle drie Jezus als de zoon van God",
+     "Zij zijn alle drie in de stad Mekka ontstaan",
+     "Zij beschouwen alle drie de Koran als heilig boek",
+     "Zij gaan alle drie uit van het geloof in één God"
+    ],
+    "c": 3,
+    "why": "Alle drie zijn monotheïstisch. Jezus geldt in de islam wel als belangrijke profeet, maar niet als zoon van God; dat laatste is een christelijk geloofspunt."
+   },
+   {
+    "q": "Waarom was de Hidjra van 622 een keerpunt voor de vroege islam?",
+    "o": [
+     "Mohammed ontving toen zijn allereerste openbaring",
+     "Mohammed kreeg in Medina ook politieke leiding",
+     "Mohammed veroverde toen de Byzantijnse hoofdstad",
+     "Mohammed liet toen het Iberisch schiereiland innemen"
+    ],
+    "c": 1,
+    "why": "In Medina werd de geloofsgemeenschap ook een politieke gemeenschap. De eerste openbaring wordt eerder geplaatst, rond 610 in Mekka."
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "tv": 3,
+  "titel": "de vrijwel volledige vervanging in West-Europa van de agrarisch-urbane cultuur door een zelfvoorzienende agrarische cultuur, georganiseerd via hofstelsel en horigheid",
+  "kort": "Steden krimpen, domeinen verzorgen zichzelf",
+  "uitleg": "Toen het West-Romeinse rijk uiteenviel, verdwenen het centrale bestuur, het beroepsleger en de veiligheid op de wegen. Daardoor kromp de handel over lange afstand, raakte geld minder in gebruik en liepen veel steden grotendeels leeg. Mensen moesten nu vooral zelf produceren wat zij nodig hadden: een zelfvoorzienende landbouwsamenleving. Grootgrondbezitters organiseerden dat via het hofstelsel, met domeinen die uit vroonland en hoevenland bestonden. Boeren zochten bescherming of werden onderworpen en raakten als horigen aan de grond gebonden; in ruil voor een stuk land leverden zij herendiensten en een deel van hun oogst.",
+  "voorbeelden": [
+   {
+    "naam": "Krimp van de stad Rome",
+    "jaar": "4e tot 6e eeuw",
+    "waarom": "Het inwonertal daalde van honderdduizenden tot enkele tienduizenden. Zonder rijksbestuur en graanaanvoer kon een grote stad niet meer worden gevoed."
+   },
+   {
+    "naam": "Einde van Dorestad als handelsplaats",
+    "jaar": "9e eeuw",
+    "waarom": "Deze belangrijke handelsplaats verviel na plunderingen door Vikingen en een veranderde rivierloop. Dit laat zien dat handel niet volledig verdween, maar wel kwetsbaar was."
+   },
+   {
+    "naam": "Capitulare de villis",
+    "jaar": "ca. 800",
+    "waarom": "In deze voorschriften staat hoe Frankische koninklijke domeinen beheerd moesten worden. Voedsel, gereedschap en kleding moesten zo veel mogelijk op het domein zelf worden gemaakt."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Agrarisch-urbane cultuur",
+    "d": "Samenleving waarin landbouw en steden met handel en nijverheid naast elkaar bestaan."
+   },
+   {
+    "t": "Autarkie",
+    "d": "Situatie waarin een gemeenschap vrijwel alles wat zij nodig heeft zelf maakt."
+   },
+   {
+    "t": "Hofstelsel",
+    "d": "Organisatie van een domein in land voor de heer en land voor de boeren."
+   },
+   {
+    "t": "Vroonland",
+    "d": "Het deel van het domein dat direct voor de heer werd bewerkt."
+   },
+   {
+    "t": "Horige",
+    "d": "Onvrije boer die aan de grond gebonden was en diensten en opbrengsten verschuldigd was."
+   }
+  ],
+  "ezel": "ROME weg: Routes onveilig, Omzet daalt, Munten schaars, Eigen voedsel eerst.",
+  "verwar": "Verwar dit niet met KA 12. Het hofstelsel regelt de economische band tussen heer en boer, het leenstelsel de bestuurlijke band tussen leenheer en leenman.",
+  "open": {
+   "q": "Leg in twee stappen uit dat er een verband bestaat tussen de ondergang van het West-Romeinse rijk en het ontstaan van een zelfvoorzienende samenleving.",
+   "punten": 2,
+   "model": "Stap 1: door het wegvallen van het centrale gezag en het leger werden wegen onveilig, waardoor de handel sterk afnam en steden krompen (1 punt). Stap 2: doordat goederen nauwelijks meer via handel verkrijgbaar waren, moesten mensen op domeinen zelf produceren wat zij nodig hadden (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Wat was de positie van een horige binnen het hofstelsel?",
+    "o": [
+     "Hij ontving een gebied om namens de koning te besturen",
+     "Hij was een vrije pachter die altijd kon vertrekken",
+     "Hij was gebonden aan de grond en leverde diensten",
+     "Hij was het bezit van zijn heer en had geen eigen land"
+    ],
+    "c": 2,
+    "why": "Een horige kreeg land in gebruik, maar mocht het domein niet zomaar verlaten en moest herendiensten doen. Iemand die volledig bezit was, was een slaafgemaakte; dat is een andere rechtspositie."
+   },
+   {
+    "q": "Waarom spreken historici van een vrijwel volledige en niet van een volledige vervanging?",
+    "o": [
+     "Er bleef op beperkte schaal nog handel en stadsleven over",
+     "Er kwam al in de zesde eeuw overal nieuwe stedelijke bloei",
+     "Er bleven overal in Europa Romeinse legioenen gelegerd",
+     "Er waren in West-Europa nauwelijks boeren op domeinen"
+    ],
+    "c": 0,
+    "why": "Plaatsen als Dorestad en bisschopssteden bleven functioneren, maar op kleine schaal. Van nieuwe stedelijke bloei was pas vanaf ongeveer de elfde eeuw sprake."
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "tv": 3,
+  "titel": "het ontstaan van feodale verhoudingen in het bestuur",
+  "kort": "Land in leen voor trouw",
+  "uitleg": "In de vroege middeleeuwen konden vorsten hun grote rijk niet met betaalde ambtenaren besturen, want er was weinig geld en vervoer ging traag. Daarom gaven zij gebieden in leen aan vertrouwelingen, die als vazal trouw, raad en militaire hulp beloofden. Zo ontstond bestuur op basis van persoonlijke banden. Leenmannen gaven delen van hun gebied soms weer uit aan achterleenmannen. Toen lenen in de praktijk erfelijk werden en het centrale gezag verzwakte, gingen veel leenmannen zich als zelfstandige heersers gedragen, waardoor de macht versnipperde.",
+  "voorbeelden": [
+   {
+    "naam": "Bestuur van Karel de Grote",
+    "jaar": "768 tot 814",
+    "waarom": "Karel liet graven delen van zijn rijk besturen en controleerde hen met zendgraven. Dat toont dat hij afhankelijk was van persoonlijke trouw en die trouw niet vanzelfsprekend vond."
+   },
+   {
+    "naam": "Verdrag van Verdun",
+    "jaar": "843",
+    "waarom": "Het Frankische rijk werd verdeeld onder drie kleinzoons van Karel de Grote. Door hun strijd om steun kregen leenmannen meer ruimte om eigen macht op te bouwen."
+   },
+   {
+    "naam": "Vikingleider Rollo in Normandië",
+    "jaar": "911",
+    "waarom": "De West-Frankische koning gaf hem land in ruil voor trouw en verdediging tegen andere Vikingen. Een leen was dus ook een middel om een dreiging te beheersen."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Leenheer",
+    "d": "Heer die een gebied of ambt in leen geeft in ruil voor trouw en steun."
+   },
+   {
+    "t": "Leenman of vazal",
+    "d": "Persoon die een leen ontvangt en daarvoor trouw, raad en militaire hulp belooft."
+   },
+   {
+    "t": "Leen",
+    "d": "Gebied, ambt of recht dat een leenman in gebruik krijgt."
+   },
+   {
+    "t": "Achterleenman",
+    "d": "Leenman die zijn leen niet van de vorst zelf, maar van een andere leenman krijgt."
+   },
+   {
+    "t": "Zendgraaf",
+    "d": "Afgezant van Karel de Grote die het bestuur van graven controleerde."
+   }
+  ],
+  "ezel": "LEEN: Land gegeven, Eed gezworen, Erfelijk geworden, Naar eigen macht gestreefd.",
+  "verwar": "Verwar dit niet met KA 11 (hofstelsel, dus heer en boer) of met KA 17. Bij staatsvorming proberen vorsten de feodale versnippering juist terug te dringen met ambtenaren en belastingen.",
+  "open": {
+   "q": "Leg uit waarom het leenstelsel eerst een oplossing was voor het bestuur van een vorst, maar later zijn macht kon ondermijnen.",
+   "punten": 2,
+   "model": "Oplossing: de vorst had weinig geld en kon een groot rijk niet zelf besturen, dus gaf hij land aan vazallen die in ruil trouw en militaire hulp boden (1 punt). Ondermijning: lenen werden erfelijk, waardoor leenmannen hun gebied als eigen bezit gingen zien en zich minder van de vorst aantrokken (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom beloonden vroegmiddeleeuwse vorsten hun bestuurders met land en niet met salaris?",
+    "o": [
+     "De kerk had het betalen van salaris verboden",
+     "De bestuurders waren als horigen aan land gebonden",
+     "De steden hielden alle belastingen voor zichzelf",
+     "De economie draaide nauwelijks nog op geld"
+    ],
+    "c": 3,
+    "why": "In een overwegend agrarische samenleving was grond de belangrijkste bron van rijkdom. Bestuurders waren geen horigen: horigheid hoort bij de boeren op een domein."
+   },
+   {
+    "q": "Welke relatie hoort bij de feodale verhoudingen in het bestuur?",
+    "o": [
+     "Een horige verricht herendiensten voor een landheer",
+     "Een graaf zweert trouw aan de koning voor een gebied",
+     "Een ambtenaar krijgt salaris van een centrale overheid",
+     "Een koopman betaalt aan een stad tol voor zijn goederen"
+    ],
+    "c": 1,
+    "why": "De persoonlijke band tussen leenheer en leenman is de kern. De horige en zijn landheer lijken erop, maar hun relatie is economisch en hoort bij het hofstelsel."
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "tv": 4,
+  "titel": "de opkomst van handel en ambacht die de basis legde voor het herleven van een agrarisch-urbane samenleving",
+  "kort": "Handel en steden leven weer op",
+  "uitleg": "Vanaf ongeveer 1000 steeg in West-Europa de voedselproductie door ontginningen, betere ploegen en het drieslagstelsel, en ook door rustiger omstandigheden. Daardoor groeide de bevolking en ontstonden overschotten die op markten verkocht konden worden. Niet iedereen hoefde meer boer te zijn, waardoor mensen zich toelegden op handel en ambacht. Bij kruispunten van wegen, rivieren, burchten en kloosters groeiden steden. Stad en platteland werden zo van elkaar afhankelijk: het platteland leverde voedsel en grondstoffen, de stad producten en een afzetmarkt.",
+  "voorbeelden": [
+   {
+    "naam": "Vlaamse lakennijverheid",
+    "jaar": "11e tot 13e eeuw",
+    "waarom": "Gent, Brugge en Ieper verwerkten vooral Engelse wol tot laken dat over heel Europa werd verkocht. Ambacht en langeafstandshandel lieten deze steden sterk groeien."
+   },
+   {
+    "naam": "Jaarmarkten van Champagne",
+    "jaar": "12e en 13e eeuw",
+    "waarom": "Kooplieden uit de Lage Landen en Italië troffen elkaar hier volgens een vaste kalender. Zo raakten twee welvarende handelsgebieden met elkaar verbonden."
+   },
+   {
+    "naam": "Hanzesteden aan de IJssel",
+    "jaar": "13e tot 15e eeuw",
+    "waarom": "Steden als Deventer en Kampen sloten aan bij een netwerk rond Noordzee en Oostzee. Samenwerking maakte de handel veiliger en leverde privileges op."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Drieslagstelsel",
+    "d": "Akkers in drie delen met wisselend wintergraan, zomergraan en braak, voor een hogere opbrengst."
+   },
+   {
+    "t": "Gilde",
+    "d": "Organisatie van beroepsgenoten die kwaliteit, opleiding en onderlinge zorg regelde."
+   },
+   {
+    "t": "Hanze",
+    "d": "Samenwerkingsverband van kooplieden en steden rond Noordzee en Oostzee."
+   },
+   {
+    "t": "Nijverheid",
+    "d": "Het met de hand of eenvoudige werktuigen maken van goederen voor verkoop."
+   },
+   {
+    "t": "Ontginning",
+    "d": "Het geschikt maken van woeste grond voor landbouw."
+   }
+  ],
+  "ezel": "PLOEG: Productie stijgt, Landbouwoverschot, Overal markten, Eigen ambacht, Groei van steden.",
+  "verwar": "Verwar dit niet met KA 14. KA 13 gaat over de economische groei van handel, ambacht en steden, KA 14 over de burgers en de rechten die steden verwierven.",
+  "open": {
+   "q": "Leg uit hoe vernieuwingen in de landbouw na 1000 bijdroegen aan de groei van steden in West-Europa.",
+   "punten": 2,
+   "model": "Door bijvoorbeeld het drieslagstelsel en ontginningen steeg de voedselproductie, waardoor er overschotten ontstonden en de bevolking groeide (1 punt). Daardoor hoefde niet iedereen boer te zijn en konden mensen in steden leven van handel en ambacht, gevoed door het platteland (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom spreken historici over het herleven van een agrarisch-urbane samenleving?",
+    "o": [
+     "In de Romeinse tijd was er al een netwerk van steden",
+     "In de vroege middeleeuwen was er nergens landbouw",
+     "In de prehistorie waren er al steden in West-Europa",
+     "In de elfde eeuw woonde bijna iedereen in een stad"
+    ],
+    "c": 0,
+    "why": "Onder Rome bestonden landbouw en steden al naast elkaar; dat patroon kwam terug. Rond de elfde eeuw woonde nog altijd de grote meerderheid op het platteland."
+   },
+   {
+    "q": "Welke rol speelde een middeleeuws ambachtsgilde in de stad?",
+    "o": [
+     "Het bestuurde lenen namens de graaf of hertog",
+     "Het verzorgde de verdediging van kruisvaardersstaten",
+     "Het bewaakte de kwaliteit en regelde de opleiding",
+     "Het verdeelde landbouwgrond onder horige boeren"
+    ],
+    "c": 2,
+    "why": "Gilden stelden eisen aan producten en aan de weg van leerling naar meester. Lenen besturen hoort bij het feodale stelsel en niet bij beroepsorganisaties."
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "tv": 4,
+  "titel": "de opkomst van de stedelijke burgerij en de toenemende zelfstandigheid van steden",
+  "kort": "Burgers krijgen stadsrechten en macht",
+  "uitleg": "In de groeiende steden ontstond een nieuwe groep: burgers, die leefden van handel en ambacht en niet onder een heer op een domein vielen. Zij wilden eigen rechtspraak, bestuur en belastingen, omdat dat hun handel en veiligheid ten goede kwam. Vorsten en heren verleenden stadsrechten in ruil voor geld en steun, vaak ook tegen de macht van de adel. Daardoor werden steden steeds zelfstandiger. Binnen de stad was de macht niet gelijk verdeeld: rijke patriciërs bestuurden vaak, tot ambachtslieden via hun gilden meer inspraak eisten.",
+  "voorbeelden": [
+   {
+    "naam": "Stadsrecht van Haarlem",
+    "jaar": "1245",
+    "waarom": "Graaf Willem II van Holland gaf de stad een eigen rechtspositie en bestuur. De graaf kreeg daar steun en inkomsten voor terug, zodat beide partijen voordeel hadden."
+   },
+   {
+    "naam": "Guldensporenslag bij Kortrijk",
+    "jaar": "1302",
+    "waarom": "Een leger van vooral Vlaamse stedelingen versloeg een Frans ridderleger. Daarna kregen ambachten in verschillende Vlaamse steden meer politieke invloed."
+   },
+   {
+    "naam": "Lakenhal en belfort van Brugge",
+    "jaar": "vanaf 13e eeuw",
+    "waarom": "De hal toonde de rijkdom uit de handel en het belfort het zelfbewustzijn van de stad. In het belfort werden ook de privileges bewaard."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Stadsrechten",
+    "d": "Voorrechten waarmee een stad onder meer eigen bestuur en rechtspraak kreeg."
+   },
+   {
+    "t": "Burgerij",
+    "d": "Inwoners van een stad met burgerrecht, vaak kooplieden en ambachtslieden."
+   },
+   {
+    "t": "Patriciaat",
+    "d": "Kleine groep rijke en voorname families die het stadsbestuur beheerste."
+   },
+   {
+    "t": "Schepenen",
+    "d": "Stadsbestuurders die ook recht spraken."
+   },
+   {
+    "t": "Privilege",
+    "d": "Door een heer verleend voorrecht voor een persoon, groep of stad."
+   }
+  ],
+  "ezel": "RUIL: Rechten voor de stad, Uitkering aan de heer, Inspraak voor burgers, Losser van de adel.",
+  "verwar": "Verwar burgerij niet met alle stadsbewoners: velen, zoals armen en nieuwkomers, hadden geen burgerrecht. En anders dan bij KA 13 gaat het hier om politieke zelfstandigheid, niet om de economische groei zelf.",
+  "open": {
+   "q": "In 1245 kreeg Haarlem stadsrechten van de graaf van Holland. Leg uit welk belang de stad had bij stadsrechten en welk belang de graaf had bij het verlenen ervan.",
+   "punten": 2,
+   "model": "Belang van de stad: met eigen bestuur en rechtspraak konden burgers zaken als handel en veiligheid zelf regelen en waren zij minder afhankelijk van heren (1 punt). Belang van de graaf: hij kreeg geld en steun van de stad, waarmee hij zijn positie kon versterken (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom veranderde de machtsverdeling in Vlaamse steden na de slag van 1302?",
+    "o": [
+     "De Franse koning kreeg alle steden direct in handen",
+     "De patriciërs schaften alle gilden en ambachten af",
+     "De bisschoppen namen er het wereldlijk bestuur over",
+     "De ambachten hadden gevochten en eisten invloed op"
+    ],
+    "c": 3,
+    "why": "Ambachtslieden hadden een groot aandeel in de overwinning en kregen daarna plaatsen in het bestuur. De Franse koning verloor deze slag juist, dus zijn greep werd toen niet volledig."
+   },
+   {
+    "q": "Welke ontwikkeling laat het best de toenemende zelfstandigheid van steden zien?",
+    "o": [
+     "Een klooster verhuurt grond aan boeren uit de streek",
+     "Een schepenbank spreekt recht volgens eigen stadsrecht",
+     "Een hertog benoemt een vazal als heer over een dorp",
+     "Een horige verricht minder diensten door een goede oogst"
+    ],
+    "c": 1,
+    "why": "Eigen rechtspraak betekent dat de stad niet meer geheel van een heer afhangt. Het benoemen van een vazal hoort bij de feodale verhoudingen van KA 12."
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "tv": 4,
+  "titel": "het conflict in de christelijke wereld over de vraag of de wereldlijke dan wel de geestelijke macht het primaat behoorde te hebben",
+  "kort": "Paus of keizer: wie staat hoger?",
+  "uitleg": "In de hoge middeleeuwen eisten pausen meer onafhankelijkheid en gezag, terwijl keizers en koningen de kerk in hun gebied wilden beheersen. Het conflict spitste zich toe op de investituur: wie mocht bisschoppen benoemen? Voor de keizer was dat van groot belang, omdat bisschoppen ook gebieden bestuurden en geen wettige erfgenamen hadden, zodat hij hun gebied opnieuw kon toewijzen. Paus Gregorius VII verbood benoeming door leken, waarna een felle strijd met Hendrik IV volgde. Het Concordaat van Worms bracht in 1122 een compromis, maar de vraag wie het hoogste gezag had bleef terugkomen.",
+  "voorbeelden": [
+   {
+    "naam": "Dictatus Papae",
+    "jaar": "1075",
+    "waarom": "In deze stellingen claimde Gregorius VII dat alleen de paus bisschoppen kon afzetten en dat hij zelfs keizers mocht afzetten. Dit is een duidelijke aanspraak op het geestelijke primaat."
+   },
+   {
+    "naam": "Hendrik IV in Canossa",
+    "jaar": "1077",
+    "waarom": "Na zijn excommunicatie vroeg Hendrik de paus als boeteling om vergeving. Daarmee redde hij zijn positie tegenover opstandige vorsten, maar het conflict laaide later weer op."
+   },
+   {
+    "naam": "Concordaat van Worms",
+    "jaar": "1122",
+    "waarom": "De kerk kreeg de geestelijke benoeming met ring en staf, de keizer verleende de wereldlijke bevoegdheden. Zo werden beide machten beter onderscheiden."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Investituur",
+    "d": "Plechtige benoeming van een bisschop in zijn ambt."
+   },
+   {
+    "t": "Primaat",
+    "d": "Voorrang of hoogste gezag."
+   },
+   {
+    "t": "Excommunicatie",
+    "d": "Uitsluiting uit de kerkelijke gemeenschap."
+   },
+   {
+    "t": "Tweezwaardenleer",
+    "d": "Leer dat God een geestelijke en een wereldlijke macht op aarde heeft gegeven."
+   },
+   {
+    "t": "Concordaat",
+    "d": "Verdrag tussen de kerk en een wereldlijke overheid."
+   }
+  ],
+  "ezel": "STAF: Strijd om benoeming, Tegenover elkaar paus en keizer, Alsnog compromis in Worms, Functies gescheiden.",
+  "verwar": "Verwar dit niet met KA 21. In de Investituurstrijd vechten paus en keizer om het gezag binnen één kerk; bij de reformatie gaat het om de leer en scheurt de kerk.",
+  "open": {
+   "q": "Leg uit waarom zowel de paus als de keizer in de elfde eeuw bisschoppen wilde benoemen. Geef voor elk een argument.",
+   "punten": 2,
+   "model": "Paus: bisschoppen waren geestelijken, dus hun benoeming moest volgens hem een kerkelijke zaak zijn, vrij van leken en handel in ambten (1 punt). Keizer: bisschoppen bestuurden ook gebieden, dus hij wilde trouwe mensen op die plekken om zijn rijk te kunnen besturen (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom waren bisschoppen als bestuurders aantrekkelijk voor de Duitse keizer?",
+    "o": [
+     "Zij hadden volgens de kerk geen gezag over gelovigen",
+     "Zij waren verplicht hun land aan boeren af te staan",
+     "Zij hadden geen wettige kinderen die konden erven",
+     "Zij werden door de burgers van hun stad verkozen"
+    ],
+    "c": 2,
+    "why": "Na hun dood kwam het gebied weer beschikbaar, zodat de keizer een nieuwe vertrouweling kon plaatsen. Verkiezing door burgers was niet de praktijk waar de keizer op steunde."
+   },
+   {
+    "q": "Wat was de kern van het compromis van Worms in 1122?",
+    "o": [
+     "Geestelijke en wereldlijke bevoegdheden werden onderscheiden",
+     "De keizer kreeg de volledige zeggenschap over de benoeming",
+     "De paus kreeg het bestuur over het gehele Duitse keizerrijk",
+     "Bisschoppen moesten al hun wereldlijke gebieden afstaan"
+    ],
+    "c": 0,
+    "why": "De kerk gaf ring en staf, de keizer de wereldlijke rechten. Volledige zeggenschap voor de keizer was juist wat de paus had bestreden en wat hij niet toestond."
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "tv": 4,
+  "titel": "de expansie van de christelijke wereld naar buiten toe, onder andere in de vorm van de kruistochten",
+  "kort": "Kruistochten en christelijke uitbreiding",
+  "uitleg": "Rond 1100 breidde christelijk Europa zich naar buiten uit, gesteund door bevolkingsgroei, economische groei en een zelfbewuste kerk. In 1095 riep paus Urbanus II op tot een tocht om Jeruzalem op moslims te veroveren en het Byzantijnse rijk te helpen. Deelnemers gingen om uiteenlopende redenen: geloof en vergeving van zonden, maar ook land, buit, aanzien en avontuur. Er ontstonden kruisvaardersstaten, die uiteindelijk weer verloren gingen; in 1291 viel Akko. De tochten brachten veel geweld tegen moslims, joden en ook oosterse christenen, terwijl Italiaanse handelssteden van de contacten profiteerden. Ook de Reconquista en veroveringen in het Oostzeegebied horen bij deze expansie.",
+  "voorbeelden": [
+   {
+    "naam": "Eerste Kruistocht en verovering van Jeruzalem",
+    "jaar": "1096 tot 1099",
+    "waarom": "Kruisvaarders namen de stad in en doodden een groot deel van de moslims en joden daar. Daarna stichtten zij christelijke staten in het Midden-Oosten."
+   },
+   {
+    "naam": "Plundering van Constantinopel",
+    "jaar": "1204",
+    "waarom": "De Vierde Kruistocht eindigde met de inname van een christelijke stad, mede door Venetiaanse belangen en schulden. Dit toont dat naast geloof ook macht en geld telden."
+   },
+   {
+    "naam": "Reconquista",
+    "jaar": "tot 1492",
+    "waarom": "Christelijke vorsten veroverden in de loop van eeuwen het Iberisch schiereiland op moslimheersers. Met de val van Granada was dat proces voltooid."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Kruistocht",
+    "d": "Door de paus gesteunde gewapende tocht met een godsdienstig doel."
+   },
+   {
+    "t": "Aflaat",
+    "d": "Kwijtschelding door de kerk van straf voor zonden."
+   },
+   {
+    "t": "Kruisvaardersstaten",
+    "d": "Christelijke staten die kruisvaarders in het Midden-Oosten stichtten."
+   },
+   {
+    "t": "Reconquista",
+    "d": "Verovering door christelijke vorsten van het islamitische deel van het Iberisch schiereiland."
+   },
+   {
+    "t": "Pogrom",
+    "d": "Gewelddadige aanval op een joodse gemeenschap, zoals in het Rijnland in 1096."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Verwar dit niet met KA 18. De kruistochten richten zich vooral op gebieden rond de Middellandse Zee en worden religieus gerechtvaardigd; KA 18 gaat over oceaanreizen vanaf de vijftiende eeuw met handel en kolonisatie.",
+  "open": {
+   "q": "Geef een religieus en een niet-religieus motief voor deelname aan de Eerste Kruistocht en licht beide toe.",
+   "punten": 2,
+   "model": "Religieus: de paus beloofde vergeving van straf voor zonden, waardoor gelovigen hoopten hun ziel te redden (1 punt). Niet-religieus: ridders konden land, buit of aanzien verwerven, wat aantrekkelijk was als zij thuis weinig te erven hadden (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Welk belang had paus Urbanus II bij zijn oproep van 1095?",
+    "o": [
+     "Hij wilde de handel met moslims vrijwillig beperken",
+     "Hij wilde de keizer het gezag over de kerk teruggeven",
+     "Hij wilde de macht van Venetië in Constantinopel breken",
+     "Hij wilde zijn leiding over de christelijke wereld tonen"
+    ],
+    "c": 3,
+    "why": "Door ridders uit vele landen te mobiliseren versterkte de paus zijn gezag. Het gezag aan de keizer teruggeven is onwaarschijnlijk, want de Investituurstrijd was toen nog gaande."
+   },
+   {
+    "q": "Waarom roept de Vierde Kruistocht twijfel op over een puur religieuze verklaring van de kruistochten?",
+    "o": [
+     "De deelnemers trokken zonder steun van een leger op",
+     "De deelnemers veroverden en plunderden een christelijke stad",
+     "De deelnemers sloten al vroeg vrede met de sultan van Egypte",
+     "De deelnemers gaven Jeruzalem vrijwillig terug aan de moslims"
+    ],
+    "c": 1,
+    "why": "De inname van Constantinopel in 1204 is moeilijk uit strijd voor het geloof te verklaren; schulden en handelsbelangen speelden mee. Jeruzalem werd op deze tocht helemaal niet bereikt."
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "tv": 4,
+  "titel": "het begin van staatsvorming en centralisatie",
+  "kort": "Vorsten trekken macht naar zich toe",
+  "uitleg": "In de late middeleeuwen probeerden vorsten de versnipperde feodale macht te vervangen door één centraal bestuur. Dat werd mogelijk doordat steden en handel geld opleverden: met belastingen konden zij ambtenaren en soldaten betalen en werden zij minder afhankelijk van leenmannen. Zij richtten centrale raden en rechtbanken op en vergrootten hun gebied door huwelijken, erfenissen en oorlog. Edelen en steden verdedigden hun privileges, waardoor vorsten moesten onderhandelen in standenvergaderingen. Staatsvorming was dus een langdurig proces met terugslagen, geen rechte lijn.",
+  "voorbeelden": [
+   {
+    "naam": "Eerste Staten-Generaal van de Lage Landen",
+    "jaar": "1464",
+    "waarom": "Afgevaardigden van gewesten kwamen in Brugge bijeen, waarna hertog Filips de Goede dit overleg ook kon gebruiken om geld te vragen. Zo ontstond een gezamenlijk orgaan voor losse gewesten."
+   },
+   {
+    "naam": "Groot Privilege",
+    "jaar": "1477",
+    "waarom": "Na de dood van Karel de Stoute dwongen gewesten en steden zijn dochter Maria centrale maatregelen terug te draaien. Dit toont het verzet tegen centralisatie."
+   },
+   {
+    "naam": "Honderdjarige Oorlog en de Franse koning",
+    "jaar": "1337 tot 1453",
+    "waarom": "De lange strijd met Engeland hielp Franse koningen vaste belastingen en een staand leger in te voeren. Daardoor kwamen zij sterker tegenover de adel te staan."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Staatsvorming",
+    "d": "Het ontstaan van een afgebakend gebied met één erkend gezag en bestuur."
+   },
+   {
+    "t": "Centralisatie",
+    "d": "Het bundelen van bestuur, rechtspraak en belasting in één centrum."
+   },
+   {
+    "t": "Particularisme",
+    "d": "Streven van steden en gewesten om eigen rechten boven het gemeenschappelijke belang te stellen."
+   },
+   {
+    "t": "Standenvergadering",
+    "d": "Bijeenkomst van vertegenwoordigers van de standen, waarmee een vorst onder meer over belasting overlegde."
+   },
+   {
+    "t": "Bede",
+    "d": "Verzoek van een vorst om geld aan standen of gewesten."
+   }
+  ],
+  "ezel": "BAAS: Belasting innen, Ambtenaren aanstellen, Adel afremmen, Soldaten betalen.",
+  "verwar": "Verwar dit niet met KA 23. Hier begint de centralisatie en moeten vorsten voortdurend onderhandelen; bij het absolutisme claimen zij onbeperkte macht die alleen aan God verantwoording schuldig is.",
+  "open": {
+   "q": "Leg uit waarom de opkomst van steden vorsten kon helpen bij de centralisatie, maar die centralisatie ook kon hinderen.",
+   "punten": 2,
+   "model": "Helpen: steden betaalden belasting en beden, waarmee vorsten ambtenaren en soldaten konden betalen en minder van de adel afhankelijk werden (1 punt). Hinderen: steden hechtten aan hun privileges en verzetten zich als de vorst hun bestuur of rechtspraak wilde inperken, zoals in 1477 (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom stelden vorsten in de late middeleeuwen liever ambtenaren dan leenmannen aan?",
+    "o": [
+     "Ambtenaren waren afzetbaar en van de vorst afhankelijk",
+     "Ambtenaren kregen hun ambt en gebied in erfelijk bezit",
+     "Ambtenaren betaalden zelf de kosten van het leger",
+     "Ambtenaren werden door de gewesten zelf gekozen"
+    ],
+    "c": 0,
+    "why": "Wie loon krijgt en ontslagen kan worden, volgt eerder de wil van de vorst. Erfelijk bezit was juist het probleem bij leenmannen."
+   },
+   {
+    "q": "Waarvan is het Groot Privilege van 1477 een voorbeeld?",
+    "o": [
+     "Van het streven van de paus naar het hoogste gezag",
+     "Van de volledige onderwerping van steden aan de vorst",
+     "Van verzet van gewesten en steden tegen centralisatie",
+     "Van het ontstaan van leenbanden in het Frankische rijk"
+    ],
+    "c": 2,
+    "why": "De gewesten gebruikten de zwakke positie van Maria van Bourgondië om oude rechten terug te krijgen. Van volledige onderwerping was dus geen sprake, eerder van het omgekeerde."
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "tv": 5,
+  "titel": "het begin van de Europese overzeese expansie",
+  "kort": "Portugezen en Spanjaarden over zee",
+  "uitleg": "In de vijftiende eeuw zochten eerst Portugezen en daarna Spanjaarden zeewegen naar Afrika en Azië. Zij wilden specerijen en goud verwerven zonder tussenhandelaren, het christendom verspreiden en hun macht vergroten. Betere schepen, kaarten en navigatie maakten lange reizen mogelijk. In Amerika leidde de komst van Europeanen tot verovering, gedwongen arbeid en massale sterfte onder de inheemse bevolking, vooral door ziekten waartegen zij geen weerstand had. Europeanen gingen vervolgens steeds meer tot slaaf gemaakte Afrikanen over de oceaan vervoeren, terwijl gewassen, dieren en zilver de wereld over gingen.",
+  "voorbeelden": [
+   {
+    "naam": "Reis van Columbus",
+    "jaar": "1492",
+    "waarom": "In Spaanse dienst zocht hij een westelijke route naar Azië en bereikte hij Caribische eilanden. Dit was het begin van blijvende Europese verovering en kolonisatie in Amerika."
+   },
+   {
+    "naam": "Vasco da Gama bereikt India",
+    "jaar": "1498",
+    "waarom": "Hij voer om Afrika heen naar Calicut, waardoor Portugal een directe zeeroute naar de specerijenhandel kreeg. De Portugezen bouwden daarna versterkte handelsposten."
+   },
+   {
+    "naam": "Verovering van het Azteekse rijk",
+    "jaar": "1519 tot 1521",
+    "waarom": "Cortés versloeg de Azteken met hulp van inheemse bondgenoten, terwijl pokken de bevolking troffen. Het laat zien dat expansie snel in overheersing kon overgaan."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Overzeese expansie",
+    "d": "Uitbreiding van macht en handel naar gebieden aan de andere kant van de zee."
+   },
+   {
+    "t": "Conquistador",
+    "d": "Spaanse veroveraar in Amerika."
+   },
+   {
+    "t": "Columbiaanse uitwisseling",
+    "d": "De overdracht van gewassen, dieren, mensen en ziekten tussen Amerika en de rest van de wereld."
+   },
+   {
+    "t": "Trans-Atlantische slavenhandel",
+    "d": "Gedwongen vervoer van tot slaaf gemaakte Afrikanen naar Amerika."
+   },
+   {
+    "t": "Verdrag van Tordesillas",
+    "d": "Afspraak uit 1494 waarin Spanje en Portugal niet-Europese gebieden onderling verdeelden."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Verwar dit niet met KA 25. KA 18 gaat over het begin, met ontdekkingsreizen en verovering door vooral Spanje en Portugal; KA 25 over wereldwijde handelsnetwerken en compagnieën in de zeventiende eeuw.",
+  "open": {
+   "q": "Geef een economische oorzaak van de Europese overzeese expansie rond 1500 en een gevolg daarvan voor de inheemse bevolking van Amerika.",
+   "punten": 2,
+   "model": "Oorzaak: Europeanen wilden rechtstreeks toegang tot specerijen en goud, zonder dure tussenhandel (1 punt). Gevolg: een groot deel van de inheemse bevolking stierf door meegebrachte ziekten, geweld en dwangarbeid, waarna Europeanen het gebied beheersten (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom zochten Portugezen in de vijftiende eeuw een zeeweg naar Azië?",
+    "o": [
+     "Zij wilden er hun industriële producten gaan verkopen",
+     "Zij wilden specerijen kopen zonder dure tussenhandel",
+     "Zij wilden er een toevlucht voor protestanten stichten",
+     "Zij wilden de Spaanse koloniën in Amerika bevoorraden"
+    ],
+    "c": 1,
+    "why": "Directe handel leverde grote winst op. Verkoop van industriële producten past bij het modern imperialisme van de negentiende eeuw."
+   },
+   {
+    "q": "Wat was de belangrijkste oorzaak van de enorme bevolkingsdaling in Amerika na 1492?",
+    "o": [
+     "Massale vrijwillige emigratie naar het Europese vasteland",
+     "Een ijstijd die de oogsten in Midden-Amerika vernietigde",
+     "Oorlogen tussen Spanje en Portugal op Amerikaanse bodem",
+     "Uit Europa meegebrachte ziekten, versterkt door geweld en dwang"
+    ],
+    "c": 3,
+    "why": "De bevolking had geen weerstand tegen onder meer pokken, en verovering en dwangarbeid maakten de gevolgen erger. Oorlogen tussen Spanje en Portugal in Amerika verklaren deze ramp niet."
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "tv": 5,
+  "titel": "het veranderende mens- en wereldbeeld van de renaissance en het begin van een nieuwe wetenschappelijke belangstelling",
+  "kort": "Mens centraal, nieuwsgierig naar de wereld",
+  "uitleg": "Vanaf het midden van de veertiende eeuw veranderde in Italiaanse steden de kijk op mens en wereld. Rijke kooplieden en stadsbestuurders gaven geld aan kunst en geleerdheid en waren trots op eigen prestaties. De aandacht verschoof van vooral het hiernamaals naar ook het leven op aarde, met waardering voor individu en talent. Geleerden en kunstenaars gingen zelf waarnemen en onderzoeken, waardoor oude gezaghebbende opvattingen ter discussie kwamen te staan. De boekdrukkunst versnelde later de verspreiding van deze ideeën, maar de meeste mensen bleven overtuigd christelijk.",
+  "voorbeelden": [
+   {
+    "naam": "Petrarca in Italië",
+    "jaar": "14e eeuw",
+    "waarom": "Deze dichter en geleerde zocht naar klassieke teksten en schreef over zijn eigen gevoelens en ervaringen. Hij geldt daardoor als vroege vertegenwoordiger van het nieuwe mensbeeld."
+   },
+   {
+    "naam": "Anatomische tekeningen van Leonardo da Vinci",
+    "jaar": "ca. 1490 tot 1513",
+    "waarom": "Leonardo bestudeerde lichamen door ontleding en legde zijn waarnemingen nauwkeurig vast. Kunst en onderzoek kwamen zo samen."
+   },
+   {
+    "naam": "Heliocentrisch model van Copernicus",
+    "jaar": "1543",
+    "waarom": "Hij stelde dat de aarde om de zon draait in plaats van andersom. Dat ging in tegen een wereldbeeld dat al sinds de Oudheid gezag had."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Renaissance",
+    "d": "Culturele beweging vanaf de veertiende eeuw met aandacht voor mens, aarde en klassieke Oudheid."
+   },
+   {
+    "t": "Individualisme",
+    "d": "Nadruk op de eigen persoon, talenten en prestaties."
+   },
+   {
+    "t": "Homo universalis",
+    "d": "Ideaal van de veelzijdig ontwikkelde mens."
+   },
+   {
+    "t": "Empirisch onderzoek",
+    "d": "Kennis verwerven door waarneming en proefneming."
+   },
+   {
+    "t": "Mecenas",
+    "d": "Rijke beschermer die kunstenaars of geleerden financieel steunt."
+   }
+  ],
+  "ezel": "MENS: Mens in het midden, Eigen talent, Nieuwsgierig onderzoek, Steden in Italië.",
+  "verwar": "Verwar dit niet met KA 20: daar gaat het om het gebruik van de Oudheid als voorbeeld, hier om een nieuwe kijk op mens en wereld. De systematische wetenschappelijke revolutie hoort bij tijdvak 6.",
+  "open": {
+   "q": "Leg uit waarom de renaissance juist in Italiaanse steden begon en noem een kenmerk van het nieuwe mensbeeld dat daar opkwam.",
+   "punten": 2,
+   "model": "Verklaring: door handel waren steden als Florence rijk, waardoor kooplieden kunst en geleerdheid konden betalen, terwijl er veel resten uit de Romeinse tijd zichtbaar waren (1 punt). Kenmerk: er kwam meer nadruk op het individu en diens talenten, zoals blijkt uit portretten en gesigneerde kunst (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Welke uitspraak past het best bij het mensbeeld van de renaissance?",
+    "o": [
+     "De mens moet zijn persoonlijke talenten verborgen houden",
+     "De mens heeft zonder adellijke titel geen eigen waarde",
+     "De mens kan zijn talenten op aarde volop ontwikkelen",
+     "De mens leeft uitsluitend als voorbereiding op de dood"
+    ],
+    "c": 2,
+    "why": "Ontplooiing en trots op prestaties werden belangrijk. Het leven alleen als voorbereiding op de dood zien past beter bij een eerder middeleeuws ideaal."
+   },
+   {
+    "q": "Waarom passen de anatomische tekeningen van Leonardo bij een nieuwe wetenschappelijke belangstelling?",
+    "o": [
+     "Hij baseerde ze op eigen waarneming van het lichaam",
+     "Hij nam ze ongewijzigd over uit middeleeuwse boeken",
+     "Hij wilde er het gezag van de kerk mee verdedigen",
+     "Hij maakte ze met behulp van een nieuwe drukpers"
+    ],
+    "c": 0,
+    "why": "Zelf kijken en vastleggen kwam naast het vertrouwen op oude teksten te staan. Overnemen uit boeken is juist de werkwijze waar hij verder dan ging."
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "tv": 5,
+  "titel": "de hernieuwde oriëntatie op het erfgoed van de klassieke Oudheid",
+  "kort": "Terug naar Grieken en Romeinen",
+  "uitleg": "In de renaissance zagen geleerden en kunstenaars de Grieks-Romeinse Oudheid als voorbeeld dat het navolgen waard was. Humanisten zochten oude handschriften, leerden goed Latijn en Grieks en bestudeerden teksten kritisch in de oorspronkelijke taal. Architecten gebruikten weer zuilen, frontons en koepels, en beeldhouwers en schilders namen klassieke verhoudingen, naaktfiguren en mythologische onderwerpen over. Het was geen simpele kopie: zij wilden de Oudheid evenaren of zelfs overtreffen en verbonden haar met het christendom. Doordat humanisten ook de Bijbel kritisch lazen, ontstond bovendien kritiek op misstanden in de kerk.",
+  "voorbeelden": [
+   {
+    "naam": "Koepel van de dom van Florence",
+    "jaar": "1420 tot 1436",
+    "waarom": "Brunelleschi bestudeerde Romeinse gebouwen en ontwierp een reusachtige koepel met een nieuwe bouwwijze. Hij liet zich dus inspireren door de Oudheid, maar vernieuwde ook."
+   },
+   {
+    "naam": "David van Michelangelo",
+    "jaar": "1501 tot 1504",
+    "waarom": "Het geïdealiseerde naakte lichaam en de ontspannen houding doen denken aan klassieke beelden. Het onderwerp komt uit de Bijbel, waardoor klassieke vorm en christelijke inhoud samenkomen."
+   },
+   {
+    "naam": "Griekse Nieuwe Testament van Erasmus",
+    "jaar": "1516",
+    "waarom": "Erasmus gaf de Griekse tekst uit met een eigen Latijnse vertaling. Zo paste hij de humanistische methode van terug naar de bronnen toe op de Bijbel."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Humanisme",
+    "d": "Geleerde beweging die klassieke teksten bestudeerde en vorming van de mens belangrijk vond."
+   },
+   {
+    "t": "Ad fontes",
+    "d": "Latijnse leus van humanisten, die terug naar de bronnen betekent."
+   },
+   {
+    "t": "Klassieke Oudheid",
+    "d": "De tijd van de Griekse en Romeinse beschaving."
+   },
+   {
+    "t": "Tekstkritiek",
+    "d": "Het vergelijken van versies om de betrouwbaarste tekst vast te stellen."
+   }
+  ],
+  "ezel": "Renaissance is wedergeboorte: wat herboren wordt, bestond al. Dus: Oudheid in een nieuw jasje.",
+  "verwar": "Verwar dit niet met KA 5, waar de klassieke kunst voor het eerst ontstaat, of KA 19, dat draait om het nieuwe mens- en wereldbeeld. Zie je zuilen uit 1500, dan is het KA 20.",
+  "open": {
+   "q": "De David van Michelangelo toont een Bijbelse held als naakt, ideaal gevormd marmeren beeld. Leg uit dat het beeld past bij de hernieuwde oriëntatie op de klassieke Oudheid en geef aan waarom het toch geen klassiek onderwerp heeft.",
+   "punten": 2,
+   "model": "Oriëntatie op de Oudheid: het naakte, geïdealiseerde lichaam met evenwichtige verhoudingen volgt Griekse en Romeinse beelden (1 punt). Geen klassiek onderwerp: David komt uit de Bijbel en niet uit de Grieks-Romeinse mythologie of geschiedenis (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Wat bedoelden humanisten met hun oproep om terug te gaan naar de bronnen?",
+    "o": [
+     "Geleerden moesten weer geheel op pauselijke uitleg vertrouwen",
+     "Geleerden moesten in de natuur naar nieuwe planten zoeken",
+     "Geleerden moesten oude teksten naar de volkstaal navertellen",
+     "Geleerden moesten teksten in de oorspronkelijke taal bestuderen"
+    ],
+    "c": 3,
+    "why": "Zij wilden fouten uit latere kopieën en vertalingen opsporen. Navertellen in de volkstaal maakt teksten toegankelijker, maar brengt je niet dichter bij de oorspronkelijke versie."
+   },
+   {
+    "q": "Welk voorbeeld past het best bij de hernieuwde oriëntatie op de klassieke Oudheid?",
+    "o": [
+     "Een Romeinse tempel uit de eerste eeuw met een fronton",
+     "Een Italiaanse villa uit de zestiende eeuw met zuilen",
+     "Een Franse kathedraal uit de dertiende eeuw met spitsbogen",
+     "Een Vlaams belfort uit de veertiende eeuw met een klokkentoren"
+    ],
+    "c": 1,
+    "why": "De villa gebruikt klassieke vormen opnieuw, vele eeuwen later. De Romeinse tempel heeft ook een fronton, maar hoort bij de Oudheid zelf en dus bij KA 5."
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "tv": 5,
+  "titel": "de protestantse reformatie die splitsing van de christelijke kerk in West-Europa tot gevolg had",
+  "kort": "Luther en Calvijn, kerk scheurt",
+  "uitleg": "In 1517 bekritiseerde Maarten Luther de aflaathandel en daarna ook het gezag van de paus. Volgens hem werd een mens alleen door geloof en Gods genade gered en was de Bijbel de enige bron van geloofswaarheid. Zijn ideeën verspreidden zich snel door de drukpers en kregen steun van vorsten, die zo ook hun macht tegenover paus en keizer konden vergroten. Daarna ontstonden andere stromingen, zoals het calvinisme, dat in Frankrijk en de Nederlanden aanhang kreeg. De katholieke kerk reageerde met vervolging en hervormingen (contrareformatie), maar de eenheid in West-Europa was blijvend verbroken, met godsdienstoorlogen als gevolg.",
+  "voorbeelden": [
+   {
+    "naam": "Stellingen van Luther",
+    "jaar": "1517",
+    "waarom": "Luther keerde zich tegen de verkoop van aflaten. Door druk en vertaling werd een geleerd debat binnen korte tijd een openbare beweging."
+   },
+   {
+    "naam": "Beeldenstorm in de Nederlanden",
+    "jaar": "1566",
+    "waarom": "Calvinisten vernielden beelden en altaren, die zij als afgoderij zagen. Het geweld toont hoe diep de religieuze splitsing ging en verscherpte ook het conflict met Filips II."
+   },
+   {
+    "naam": "Godsdienstvrede van Augsburg",
+    "jaar": "1555",
+    "waarom": "Vorsten in het Duitse rijk mochten kiezen tussen het katholieke en het lutherse geloof voor hun gebied. Daarmee werd de kerkelijke splitsing daar juridisch erkend."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Reformatie",
+    "d": "Beweging voor hervorming van de kerk die leidde tot protestantse kerken."
+   },
+   {
+    "t": "Aflaathandel",
+    "d": "Verkoop van kwijtschelding van straf voor zonden."
+   },
+   {
+    "t": "Calvinisme",
+    "d": "Protestantse stroming naar Johannes Calvijn, met nadruk op onder meer predestinatie en sobere kerkdienst."
+   },
+   {
+    "t": "Contrareformatie",
+    "d": "Katholieke reactie op de reformatie, met hervorming en bestrijding van het protestantisme."
+   },
+   {
+    "t": "Ketter",
+    "d": "Persoon die volgens de kerk een verkeerd geloof aanhangt."
+   }
+  ],
+  "ezel": "Luthers drie keer alleen: alleen geloof, alleen genade, alleen de Schrift.",
+  "verwar": "Verwar hervormers zoals Luther niet met humanisten zoals Erasmus. Beiden hadden kritiek op misstanden, maar Erasmus bleef binnen de katholieke kerk, terwijl Luther met de paus brak.",
+  "open": {
+   "q": "In 1415 werd Jan Hus wegens zijn kritiek op de kerk verbrand, terwijl de ideeën van Luther een eeuw later wel tot een blijvende splitsing leidden. Geef twee verklaringen voor het grotere succes van Luther.",
+   "punten": 2,
+   "model": "Voorbeeld: door de drukpers konden Luthers geschriften snel en in grote aantallen worden verspreid (1 punt). Bovendien beschermden Duitse vorsten hem, onder meer omdat zij zo hun macht tegenover paus en keizer konden vergroten (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom kozen sommige Duitse vorsten de kant van Luther?",
+    "o": [
+     "Zij wilden de keizer meer macht over hun gebied geven",
+     "Zij wilden de aflaathandel in eigen land gaan uitbreiden",
+     "Zij konden zo zelf meer zeggenschap over de kerk krijgen",
+     "Zij konden zo de paus tot heer over hun gebied maken"
+    ],
+    "c": 2,
+    "why": "In een lutherse staat verloor de paus zijn gezag en kreeg de vorst invloed op kerk en kerkelijk bezit. De macht van de keizer vergroten was juist niet hun doel."
+   },
+   {
+    "q": "Op welk punt verschilde Luther fundamenteel van de katholieke kerk?",
+    "o": [
+     "Hij zag de Bijbel als enige bron van geloofswaarheid",
+     "Hij zag het christendom als een vorm van bijgeloof",
+     "Hij vond dat alleen priesters de Bijbel mochten lezen",
+     "Hij vond goede werken de enige weg naar de hemel"
+    ],
+    "c": 0,
+    "why": "De katholieke kerk kende naast de Bijbel ook gezag toe aan traditie en paus. Goede werken als weg naar redding wees Luther juist af: volgens hem redt alleen het geloof."
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "tv": 5,
+  "titel": "het conflict in de Nederlanden dat resulteerde in de stichting van een Nederlandse staat",
+  "kort": "De Opstand en de Republiek",
+  "uitleg": "Filips II wilde de Nederlanden centraler besturen en vervolgde protestanten streng. Edelen en steden zagen daardoor hun privileges bedreigd, terwijl velen de geloofsvervolging te hard vonden. Na de Beeldenstorm van 1566 stuurde Filips de hertog van Alva, wiens harde optreden en nieuwe belastingen het verzet vergrootten. Vanaf 1572 kreeg Willem van Oranje steden in Holland en Zeeland achter zich. Religieuze tegenstellingen dreven de gewesten uiteen: in 1579 kwamen de Unie van Atrecht en de Unie van Utrecht tot stand. In 1581 zegden opstandige gewesten Filips de gehoorzaamheid op en in 1588 besloten zij zonder vorst verder te gaan, waarmee de Republiek ontstond.",
+  "voorbeelden": [
+   {
+    "naam": "Inname van Den Briel",
+    "jaar": "1572",
+    "waarom": "De watergeuzen namen de stad in, waarna veel steden in Holland en Zeeland de kant van Oranje kozen. De Opstand kreeg daardoor een eigen vaste basis."
+   },
+   {
+    "naam": "Plakkaat van Verlatinghe",
+    "jaar": "1581",
+    "waarom": "De opstandige gewesten verklaarden dat een vorst die zijn onderdanen onderdrukt, mag worden verlaten. Daarmee rechtvaardigden zij het afzetten van Filips II."
+   },
+   {
+    "naam": "Vrede van Munster",
+    "jaar": "1648",
+    "waarom": "Spanje erkende de Republiek als onafhankelijke staat. Daarmee werd formeel bevestigd wat in de praktijk al decennia bestond."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Plakkaten",
+    "d": "Wetten of bevelen van de overheid, onder meer tegen ketterij."
+   },
+   {
+    "t": "Raad van Beroerten",
+    "d": "Rechtbank van Alva die opstandelingen en ketters vervolgde."
+   },
+   {
+    "t": "Pacificatie van Gent",
+    "d": "Akkoord uit 1576 waarin gewesten samen wilden optreden tegen de Spaanse troepen."
+   },
+   {
+    "t": "Unie van Utrecht",
+    "d": "Verbond uit 1579 van opstandige gewesten over militaire samenwerking en eigen rechten."
+   },
+   {
+    "t": "Tachtigjarige Oorlog",
+    "d": "De strijd tussen de opstandige Nederlanden en Spanje, meestal gedateerd van 1568 tot 1648."
+   }
+  ],
+  "ezel": "79 samen (Utrecht), 81 weg ermee (Filips), 88 zonder vorst: tel in je hoofd 79, 81, 88.",
+  "verwar": "Verwar dit niet met KA 24. KA 22 gaat over het conflict en het ontstaan van de staat, KA 24 over de bijzondere staatsvorm en bloei daarna. En let op: het doel in 1566 was nog geen onafhankelijkheid.",
+  "open": {
+   "q": "De Opstand had zowel politieke als religieuze oorzaken. Leg voor elk van beide uit hoe het beleid van Filips II het verzet vergrootte.",
+   "punten": 2,
+   "model": "Politiek: Filips wilde centraliseren, waardoor edelen en steden invloed en privileges dreigden te verliezen (1 punt). Religieus: hij liet protestanten streng vervolgen, wat weerstand opriep bij calvinisten en ook bij gematigde katholieken die de vervolging te hard vonden (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Welke gedachte vormde de kern van het Plakkaat van Verlatinghe?",
+    "o": [
+     "Een volk mag zijn vorst alleen met pauselijke steun afzetten",
+     "Een vorst ontvangt zijn macht door verkiezing van alle burgers",
+     "Een vorst staat altijd boven de wetten en rechten van het land",
+     "Een vorst die zijn onderdanen onderdrukt verliest zijn recht"
+    ],
+    "c": 3,
+    "why": "De gewesten stelden dat de vorst er is voor de onderdanen en niet andersom. Verkiezing door alle burgers was niet aan de orde: de tekst kwam van de Staten, niet van een democratische beweging."
+   },
+   {
+    "q": "Waarom is 1588 een belangrijk jaar in de Nederlandse staatsvorming?",
+    "o": [
+     "Spanje erkende toen officieel de onafhankelijke Republiek",
+     "De gewesten gingen verder zonder een nieuwe vorst te zoeken",
+     "Willem van Oranje werd toen koning van alle Nederlanden",
+     "De Zuidelijke Nederlanden sloten zich aan bij de Republiek"
+    ],
+    "c": 1,
+    "why": "Na mislukte pogingen met buitenlandse heren namen de Staten het hoogste gezag op zich. De Spaanse erkenning kwam pas zestig jaar later, in 1648."
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "tv": 6,
+  "titel": "het streven van vorsten naar absolute macht",
+  "kort": "Eén vorst, alle macht",
+  "uitleg": "In de zeventiende eeuw wilden veel Europese vorsten regeren zonder hun macht te delen met adel, steden of standenvergaderingen. Zij beriepen zich vaak op het droit divin: God had hun macht gegeven, dus alleen aan Hem waren zij verantwoording schuldig. Met ambtenaren, belastingen, een staand leger, controle op religie en een indrukwekkend hof versterkten zij hun positie. Oorlogen en binnenlandse opstanden maakten een sterke vorst voor velen aanvaardbaar. In de praktijk bleef de macht begrensd door privileges, geldgebrek en trage communicatie, en in Engeland mislukte het streven zelfs.",
+  "voorbeelden": [
+   {
+    "naam": "Lodewijk XIV en Versailles",
+    "jaar": "1661 tot 1715",
+    "waarom": "Hij regeerde zonder eerste minister en liet de hoge adel aan zijn hof om zijn gunst dingen. Zo maakte hij mogelijke tegenstanders van hem afhankelijk."
+   },
+   {
+    "naam": "Herroeping van het Edict van Nantes",
+    "jaar": "1685",
+    "waarom": "Lodewijk XIV nam protestanten hun godsdienstige rechten af, omdat hij één geloof in één staat wilde. Veel hugenoten vluchtten, onder andere naar de Republiek."
+   },
+   {
+    "naam": "Glorious Revolution in Engeland",
+    "jaar": "1688 en 1689",
+    "waarom": "Jacobus II werd verdreven en Willem III en Maria aanvaardden de Bill of Rights. Dat is een tegenvoorbeeld: het parlement beperkte de macht van de vorst blijvend."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Absolutisme",
+    "d": "Regeringsvorm waarin de vorst alle macht in handen heeft of wil hebben."
+   },
+   {
+    "t": "Droit divin",
+    "d": "Idee dat een vorst zijn macht rechtstreeks van God heeft."
+   },
+   {
+    "t": "Mercantilisme",
+    "d": "Economische politiek die export stimuleert en import beperkt om de staat rijker te maken."
+   },
+   {
+    "t": "Intendant",
+    "d": "Koninklijke ambtenaar die in een Franse provincie namens de koning toezicht hield."
+   },
+   {
+    "t": "Staand leger",
+    "d": "Leger dat ook in vredestijd in dienst blijft."
+   }
+  ],
+  "ezel": "GLAS: God gaf de macht, Leger altijd paraat, Ambtenaren in de provincie, Schitterend hof.",
+  "verwar": "Verwar dit niet met KA 17, het begin van centralisatie. Ook het verlicht absolutisme is anders: dat hoort bij KA 28, waar vorsten hun macht met rede en nut voor het volk rechtvaardigen.",
+  "open": {
+   "q": "Leg uit hoe het hof van Versailles bijdroeg aan de macht van Lodewijk XIV en noem een factor die zijn macht in de praktijk toch beperkte.",
+   "punten": 2,
+   "model": "Versailles: hoge edelen verbleven aan het hof en waren voor functies en aanzien afhankelijk van de gunst van de koning, waardoor zij minder snel in opstand kwamen (1 punt). Beperking: door bijvoorbeeld bestaande privileges, geldgebrek of trage communicatie kon hij zijn wil niet overal volledig doorvoeren (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Hoe rechtvaardigde een absolute vorst met het droit divin zijn macht?",
+    "o": [
+     "God had hem aangesteld, dus onderdanen mochten hem niet afzetten",
+     "Het volk had hem gekozen, dus hij voerde de algemene wil uit",
+     "Het parlement had hem benoemd, dus hij moest de wet gehoorzamen",
+     "De rede had hem overtuigd, dus hij voerde nuttige hervormingen door"
+    ],
+    "c": 0,
+    "why": "Wie zich op God beroept, hoeft aan mensen geen verantwoording af te leggen. Een beroep op rede en nut past bij verlichte vorsten in de achttiende eeuw."
+   },
+   {
+    "q": "Waarom is Engeland na 1689 een uitzondering op het streven naar absolutisme?",
+    "o": [
+     "De koning kreeg daar als enige vorst een staand leger",
+     "De paus benoemde daar voortaan de leden van het hof",
+     "Het parlement legde daar grenzen aan de koninklijke macht vast",
+     "De adel verloor daar alle invloed op het bestuur van het land"
+    ],
+    "c": 2,
+    "why": "In de Bill of Rights stond dat de koning niet zonder parlement belasting mocht heffen of wetten mocht opschorten. De adel verloor niet alle invloed: die zat juist in het parlement."
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "tv": 6,
+  "titel": "de bijzondere plaats in staatkundig opzicht en de bloei in economisch en cultureel opzicht van de Nederlandse Republiek",
+  "kort": "Statenbond zonder koning, rijk en creatief",
+  "uitleg": "Terwijl in veel landen vorsten hun macht vergrootten, was de Republiek een statenbond van zeven gewesten met veel eigen rechten. In de Staten-Generaal overlegden zij over vooral oorlog en buitenlandse zaken, terwijl regenten in steden en gewesten het dagelijks bestuur bepaalden. Economisch bloeide vooral Holland door de Oostzeehandel, de scheepvaart, nijverheid en gunstige ligging. Kapitaal en kennis van migranten uit onder meer Antwerpen versterkten die groei. De rijke burgerij kocht kunst en boeken, en door de betrekkelijke tolerantie konden vluchtelingen en denkers er werken; de welvaart was wel ongelijk verdeeld en werd mede verdiend met koloniaal geweld en slavernij.",
+  "voorbeelden": [
+   {
+    "naam": "Val van Antwerpen",
+    "jaar": "1585, met gevolgen in de 17e eeuw",
+    "waarom": "Na de Spaanse inname trokken duizenden kooplieden en ambachtslieden naar het noorden. Hun geld, kennis en contacten versnelden de groei van Amsterdam."
+   },
+   {
+    "naam": "Amsterdamse Wisselbank",
+    "jaar": "1609",
+    "waarom": "De bank maakte betalingen tussen kooplieden betrouwbaarder door vaste waarden te gebruiken. Dat versterkte de positie van Amsterdam als handelscentrum."
+   },
+   {
+    "naam": "Schuttersstuk de Nachtwacht van Rembrandt",
+    "jaar": "1642",
+    "waarom": "Amsterdamse burgers lieten zichzelf groots afbeelden. In de Republiek waren niet alleen hof en kerk, maar vooral burgers belangrijke opdrachtgevers."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Statenbond",
+    "d": "Samenwerking van gewesten die grotendeels zelfstandig blijven."
+   },
+   {
+    "t": "Regenten",
+    "d": "Rijke burgers die in steden en gewesten bestuursfuncties vervulden."
+   },
+   {
+    "t": "Stadhouder",
+    "d": "Hoge functionaris in een gewest, meestal ook legerleider, uit het huis Oranje-Nassau."
+   },
+   {
+    "t": "Moedernegotie",
+    "d": "De graan- en houthandel op de Oostzee, basis van de Hollandse handel."
+   },
+   {
+    "t": "Stapelmarkt",
+    "d": "Plaats waar goederen worden aangevoerd, opgeslagen en weer verhandeld."
+   }
+  ],
+  "ezel": "Republiek is RARE staat: Regenten, Autonome gewesten, Rijke handel, Eigen burgerkunst.",
+  "verwar": "Verwar dit niet met KA 25. KA 24 gaat over de binnenlandse bijzonderheid en bloei van de Republiek, KA 25 over het wereldwijde handelsnetwerk. En tolerantie was geen gelijkheid: katholieken mochten bijvoorbeeld niet openlijk kerken.",
+  "open": {
+   "q": "Leg uit in welk opzicht het bestuur van de Republiek in de zeventiende eeuw afweek van dat van Frankrijk en waarom dit bestuur ook een nadeel kon hebben.",
+   "punten": 2,
+   "model": "Verschil: in de Republiek lag de macht bij gewesten en stedelijke regenten, terwijl in Frankrijk de koning de macht naar zich toe trok (1 punt). Nadeel: gewesten moesten overleggen en verdedigden hun eigen belang, waardoor de besluitvorming traag kon zijn (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom waren burgers in de Republiek zulke belangrijke afnemers van schilderijen?",
+    "o": [
+     "Zij waren door de Staten verplicht kunst aan te schaffen",
+     "Zij hadden geld en er was geen dominant hof als koper",
+     "Zij wilden er de calvinistische kerken mee versieren",
+     "Zij ontvingen kunst als loon van de Oost-Indische Compagnie"
+    ],
+    "c": 1,
+    "why": "Een welvarende middenlaag kocht zelf op een vrije markt. Voor calvinistische kerken waren schilderijen juist nauwelijks bestemd, want die werden sober gehouden."
+   },
+   {
+    "q": "Welke omschrijving past het best bij de staatsvorm van de Republiek?",
+    "o": [
+     "Een centraal rijk waarin een vorst de gewesten bestuurde",
+     "Een democratie waarin alle inwoners hun bestuur kozen",
+     "Een kerkstaat waarin predikanten de hoogste macht hadden",
+     "Een bond van gewesten die grote zelfstandigheid behielden"
+    ],
+    "c": 3,
+    "why": "De soevereiniteit lag bij de gewesten, die in de Staten-Generaal overlegden. Een democratie was het niet, want een kleine groep regenten vulde de bestuursfuncties."
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "tv": 6,
+  "titel": "wereldwijde handelscontacten, handelskapitalisme en het begin van een wereldeconomie",
+  "kort": "Compagnieën verbinden werelddelen met kapitaal",
+  "uitleg": "In de zeventiende eeuw raakten Europa, Azië, Afrika en Amerika door handel steeds nauwer verbonden. Kooplieden investeerden winst en geleend geld in nieuwe ondernemingen om nog meer winst te maken: dat heet handelskapitalisme. Omdat verre reizen duur en riskant waren, spreidden aandeelhouders het risico in compagnieën zoals de VOC en de WIC. Deze kregen van de staat een monopolie en mochten ook oorlog voeren en verdragen sluiten. Daardoor ging handel vaak samen met geweld en overheersing, en werden Afrikanen op grote schaal tot slaaf gemaakt voor de plantages in Amerika.",
+  "voorbeelden": [
+   {
+    "naam": "Oprichting van de VOC",
+    "jaar": "1602",
+    "waarom": "De compagnie bundelde bestaande ondernemingen en haalde kapitaal op met aandelen. Zij is daarmee een duidelijk voorbeeld van handelskapitalisme."
+   },
+   {
+    "naam": "Verovering van de Banda-eilanden",
+    "jaar": "1621",
+    "waarom": "Onder Jan Pieterszoon Coen werd een groot deel van de bevolking gedood, verdreven of tot slaaf gemaakt om het monopolie op nootmuskaat af te dwingen. Dit toont het geweld achter de handelswinst."
+   },
+   {
+    "naam": "Trans-Atlantische driehoekshandel",
+    "jaar": "17e en 18e eeuw",
+    "waarom": "Europese goederen werden in Afrika geruild tegen gevangen mensen, die in Amerika gedwongen op plantages werkten. Suiker en andere producten gingen naar Europa, waardoor drie werelddelen economisch verbonden raakten."
+   }
+  ],
+  "begrippen": [
+   {
+    "t": "Handelskapitalisme",
+    "d": "Economisch systeem waarin kooplieden winst investeren in handel en productie om meer winst te maken."
+   },
+   {
+    "t": "Aandeel",
+    "d": "Bewijs van deelneming in het kapitaal van een onderneming, met kans op winst en verlies."
+   },
+   {
+    "t": "Monopolie",
+    "d": "Alleenrecht op de handel in een product of gebied."
+   },
+   {
+    "t": "Wereldeconomie",
+    "d": "Situatie waarin productie, handel en verbruik in verschillende werelddelen van elkaar afhankelijk zijn."
+   },
+   {
+    "t": "Plantage",
+    "d": "Groot landbouwbedrijf dat voor de export produceert, in Amerika meestal met slaafgemaakten."
+   }
+  ],
+  "ezel": "",
+  "verwar": "Verwar dit niet met KA 18 (het begin van de expansie rond 1500) of met KA 33, het modern imperialisme. In de zeventiende eeuw draait het vooral om handel en handelsposten, niet om industriële grondstoffen en afzetmarkten.",
+  "open": {
+   "q": "Leg uit dat de VOC zowel past bij het begrip handelskapitalisme als bij het begrip wereldeconomie.",
+   "punten": 2,
+   "model": "Handelskapitalisme: aandeelhouders staken geld in de VOC om met de handel winst te maken en deelden zo het risico (1 punt). Wereldeconomie: de compagnie verbond Azië met Europa en handelde ook tussen Aziatische havens, waardoor markten in verschillende werelddelen invloed op elkaar kregen (1 punt)."
+  },
+  "mc": [
+   {
+    "q": "Waarom haalden compagnieën in de zeventiende eeuw geld op met aandelen?",
+    "o": [
+     "De staat had het lenen van geld aan kooplieden verboden",
+     "De arbeiders wilden inspraak in het bestuur van fabrieken",
+     "De kosten en risico's konden zo over velen worden verdeeld",
+     "De winsten moesten gelijk onder alle burgers worden verdeeld"
+    ],
+    "c": 2,
+    "why": "Een verloren schip trof daardoor niet één koopman volledig. Winst ging naar de aandeelhouders en dus niet gelijk naar alle burgers."
+   },
+   {
+    "q": "Welk gegeven toont het best het begin van een wereldeconomie in de zeventiende eeuw?",
+    "o": [
+     "Amerikaans zilver werd in Azië gebruikt voor aankopen voor Europa",
+     "Hollandse boeren verkochten hun kaas op een markt in de buurt",
+     "Franse edelen verbleven langdurig aan het hof van hun koning",
+     "Vlaamse wevers verwerkten in de middeleeuwen Engelse wol tot laken"
+    ],
+    "c": 0,
+    "why": "Hier hangen drie werelddelen economisch met elkaar samen. De Vlaamse wolhandel was wel internationaal, maar bleef binnen Europa en valt eeuwen eerder."
+   }
+  ]
+ }
+]
