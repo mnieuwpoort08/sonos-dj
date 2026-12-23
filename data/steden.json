@@ -20,7 +20,7 @@
     },
     {
      "kop": "Vlaanderen verstedelijkt",
-     "tekst": "In het noorden van Europa sprong één gebied eruit: het graafschap **Vlaanderen**. Het werd een van de sterkst verstedelijkte gebieden van het continent. Steden hadden een **marktfunctie**. Boeren uit de omgeving verkochten er graan, wol en vlees en kochten er gereedschap en stoffen. Daardoor raakten stad en ommeland steeds fijner met elkaar verweven: de stad kon niet zonder het voedsel en de grondstoffen van het platteland, het platteland niet zonder de afzet in de stad. Ook met elkaar vormden de steden een netwerk van wegen en waterlopen. Hoe dichter dat netwerk werd, hoe goedkoper en sneller goederen van markt naar markt gingen, waardoor de handel verder groeide."
+     "tekst": "In het noorden van Europa sprong één gebied eruit: het graafschap **Vlaanderen**. Het werd een van de sterkst verstedelijkte gebieden van het continent. Steden hadden een **marktfunctie**. Boeren uit de omgeving verkochten er graan, wol en vlees en kochten er gereedschap en stoffen. Daardoor raakten stad en ommeland steeds fijner met elkaar verweven: de stad kon niet zonder het voedsel en de grondstoffen van het platteland, het platteland niet zonder de afzet in de stad. Zo kreeg elke stad een eigen **verzorgingsgebied**. Ook met elkaar vormden de steden een netwerk van wegen en waterlopen. Hoe dichter dat netwerk werd, hoe goedkoper en sneller goederen van markt naar markt gingen, waardoor de handel verder groeide."
     },
     {
      "kop": "Stadsrechten: de stad regelt het zelf",
@@ -148,6 +148,10 @@
     {
      "t": "Guldensporenslag",
      "d": "Slag bij Kortrijk op 11 juli 1302 waarin Vlaams voetvolk een Frans ridderleger versloeg."
+    },
+    {
+     "t": "Verzorgingsgebied",
+     "d": "Het gebied rond een stad dat er producten koopt en verkoopt en er dus economisch op gericht is."
     }
    ],
    "personen": [
@@ -603,7 +607,7 @@
     },
     {
      "kop": "1672 en het einde van de glans",
-     "tekst": "Het **gemeen** had minder van de welvaart geprofiteerd en werd ontevredener. Het steunde steeds vaker de Oranjes, als tegenwicht tegen de regenten. **Johan de Witt**, raadpensionaris van Holland, was juist **staatsgezind**: hij wilde geen machtige stadhouder. In het **Rampjaar** 1672 vielen Engeland, Frankrijk, Munster en Keulen aan. Willem III werd stadhouder en een woedende menigte vermoordde De Witt en zijn broer. 1672 geldt als einde van de Gouden Eeuw. De Republiek overleefde, maar daarna namen investeringen in het buitenland en **oligarchisering** toe: steeds minder families verdeelden de ambten. Door de concurrentie verloor de Republiek haar leidende positie aan Engeland. Londen volgde Amsterdam op als centrum van handel en bankwezen."
+     "tekst": "Het **gemeen** had minder van de welvaart geprofiteerd en werd ontevredener. Het steunde steeds vaker de Oranjes, als tegenwicht tegen de regenten: het was **Oranjegezind**. **Johan de Witt**, raadpensionaris van Holland, was juist **staatsgezind**: hij wilde geen machtige stadhouder. In het **Rampjaar** 1672 vielen Engeland, Frankrijk, Munster en Keulen aan. Willem III werd stadhouder en een woedende menigte vermoordde De Witt en zijn broer. 1672 geldt als einde van de Gouden Eeuw. De Republiek overleefde, maar daarna namen investeringen in het buitenland en **oligarchisering** toe: steeds minder families verdeelden de ambten. Door de concurrentie verloor de Republiek haar leidende positie aan Engeland. Londen volgde Amsterdam op als centrum van handel en bankwezen."
     }
    ],
    "keten": [
