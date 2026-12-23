@@ -1,0 +1,146 @@
+[
+ {
+  "ctx": "steden",
+  "nr": 1,
+  "bron": "Klacht van een Brugse wever, opgetekend rond 1301: De heren in het schepenhuis dragen zwaarden en laten hun dochters met ridders trouwen. Zij bepalen wat ons laken waard is en hoeveel uren wij aan het getouw zitten. Van ons vraagt niemand een stem in de raad, alleen belasting.",
+  "q": "Ambachtslieden in Vlaanderen waren rond 1300 zowel om een politieke als om een economische reden ontevreden. Leg beide redenen uit, telkens met een verwijzing naar de bron.",
+  "punten": 4,
+  "model": "Politiek: ambachtslieden waren uitgesloten van het stadsbestuur, dat in handen was van de patriciërs (1). Dat blijkt uit de klacht dat niemand hun een stem in de raad vraagt (1). Economisch: de rijke kooplieden bepaalden prijzen en werkomstandigheden (1). Dat blijkt uit de opmerking over de waarde van het laken of over de uren aan het getouw (1)."
+ },
+ {
+  "ctx": "steden",
+  "nr": 2,
+  "bron": "Brief van een koopman in Amsterdam aan zijn zwager, voorjaar 1586: Sinds de stad is overgegaan, komt er geen zeeschip meer de rivier op. Ik heb mijn geld, mijn boekhouder en twee knechten meegenomen. Hier in Holland ken ik in elke straat wel iemand uit Antwerpen, en de pakhuizen worden met de week voller.",
+  "q": "De schrijver reageert op een gebeurtenis uit 1585. Noem die gebeurtenis en leg met een verwijzing naar de bron uit welk gevolg zij had voor Antwerpen en welk gevolg voor Holland.",
+  "punten": 3,
+  "model": "De gebeurtenis is de Spaanse verovering van Antwerpen (1). Antwerpen verloor zijn functie als stapelmarkt, wat blijkt uit het feit dat er geen zeeschepen meer komen (1). Holland profiteerde doordat kapitaalkrachtige inwoners erheen trokken, wat blijkt uit het meegenomen geld en de vele Antwerpenaren of de volle pakhuizen (1)."
+ },
+ {
+  "ctx": "steden",
+  "nr": 3,
+  "bron": "Dagboek van een Hollandse regent, 1688: Mijn grootvader voer nog zelf naar Danzig en mijn vader bezat zes schepen. Ik bezit er geen. Mijn geld staat uit in Londen en brengt rustig rente op. Gisteren heb ik met mijn neven afgesproken wie van onze zonen het volgende ambt krijgt.",
+  "q": "Na 1672 veranderde de rol van de regenten in de Republiek. Noem twee van die veranderingen en verwijs bij elke verandering naar de bron.",
+  "punten": 4,
+  "model": "Regenten trokken zich terug uit de handel en belegden in het buitenland (1), want de schrijver bezit geen schepen meer en laat zijn geld in Londen renderen (1). Er was sprake van oligarchisering: steeds minder families verdeelden de macht (1), want hij spreekt met neven af wie van hun zonen een ambt krijgt (1)."
+ },
+ {
+  "ctx": "steden",
+  "nr": 3,
+  "bron": "Reisverslag van een Engelsman, 1641: Men stapt in Haarlem op een schuit die op het afgesproken uur vertrekt, vol of leeg. Bij de bakker en de smid hangen schilderijen, zoals bij ons alleen in kastelen. Niemand vroeg mij naar mijn geloof, wel naar de prijs van Engelse wol.",
+  "q": "Een historicus stelt dat niet een hof of de adel, maar de burgerij de Republiek vormgaf. Geef twee argumenten uit de bron die deze stelling ondersteunen en leg ze uit.",
+  "punten": 2,
+  "model": "Twee van de volgende: gewone burgers kopen kunst, dus de kunstmarkt draait op burgers en niet op een hof of kerk (1). Er is vast openbaar vervoer tussen steden, dat past bij de belangen van handel en burgerij (1). Men laat het geloof rusten en praat over handel, wat past bij de gewetensvrijheid die regenten goed vonden voor de welvaart (1)."
+ },
+ {
+  "ctx": "verlichting",
+  "nr": 1,
+  "bron": "Brief van een gast in een Parijse salon, 1765: Gisteravond las mevrouw voor uit een boek dat verboden is, maar dat iedereen toch blijkt te bezitten. Een advocaat zei hardop dat geen koning zijn kroon van God heeft gekregen. Vroeger had men daarop gezwegen. Nu vroeg de een na de ander het woord.",
+  "q": "Leg uit welke opvatting over koninklijke macht in de salon wordt bestreden en leg met een verwijzing naar de bron uit dat de politieke cultuur in deze tijd veranderde.",
+  "punten": 3,
+  "model": "Bestreden wordt het droit divin: het idee dat de vorst zijn macht rechtstreeks van God heeft (1). De politieke cultuur veranderde doordat mensen in het openbaar en privé over bestuur gingen discussiëren, zodat er een publieke opinie ontstond (1). Dat blijkt uit het bespreken van een verboden boek of uit de vele gasten die het woord vragen (1)."
+ },
+ {
+  "ctx": "verlichting",
+  "nr": 2,
+  "bron": "Uitspraak van een Parijse marktvrouw, genoteerd in het najaar van 1791: Zij zeggen dat de mens vrij en gelijk is geboren. Mijn man mag niet stemmen, want hij betaalt te weinig belasting. En ik? Naar mij kijkt men niet eens. Dan vraag ik u: wie is die mens waar zij het over hebben?",
+  "q": "De vrouw wijst op twee grenzen aan de gelijkheid in de Franse grondwet van 1791. Leg beide grenzen uit.",
+  "punten": 2,
+  "model": "Er gold censuskiesrecht: alleen mannen die genoeg belasting betaalden mochten stemmen, dus armere mannen niet (1). Vrouwen kregen helemaal geen politieke rechten, waardoor de rechten van de mens in de praktijk alleen voor mannen golden (1)."
+ },
+ {
+  "ctx": "verlichting",
+  "nr": 2,
+  "bron": "Brief van een plantage-eigenaar uit Virginia, 1787: Wij hebben gevochten omdat een vrij man zich niet laat regeren zonder zijn instemming. Maar wie nu over onze slaven begint, raakt aan ons bezit. Als het noorden dat in de grondwet wil regelen, tekenen wij niet.",
+  "q": "Leg met de bron uit dat de schrijver zich op een verlicht idee beroept en dat hij het tegelijk niet op iedereen toepast. Leg daarna uit waarom de slavernij na 1787 bleef bestaan.",
+  "punten": 3,
+  "model": "Hij beroept zich op volkssoevereiniteit of het sociaal contract: een regering heeft instemming van de geregeerden nodig (1). Hij past dat niet toe op slaafgemaakten, die hij als bezit ziet (1). De slavernij bleef bestaan omdat het noorden een compromis sloot om de zuidelijke staten bij de Unie te houden (1)."
+ },
+ {
+  "ctx": "verlichting",
+  "nr": 3,
+  "bron": "Toespraak van een pastoor voor een katholieke werkliedenvereniging, 1893: De socialisten beloven u de hemel op aarde, maar zij nemen u de hemel af. Uw loon is te laag, dat zeg ik ook tegen uw patroon. Toch hoort u niet tegenover hem te staan. Patroon en werkman zijn als hoofd en hand.",
+  "q": "Leg uit bij welke politiek-maatschappelijke stroming deze toespraak past en geef met een verwijzing naar de bron een reden waarom die stroming eigen arbeidersverenigingen oprichtte.",
+  "punten": 3,
+  "model": "De toespraak past bij het confessionalisme of de christelijk-sociale politiek (1). Confessionelen wilden voorkomen dat arbeiders naar de socialisten overliepen, of wilden de sociale kwestie oplossen door samenwerking in plaats van klassenstrijd (1). Dat blijkt uit de waarschuwing voor socialisten of uit het beeld van hoofd en hand (1)."
+ },
+ {
+  "ctx": "china",
+  "nr": 1,
+  "bron": "Nota van een Chinese ambtenaar aan het hof, 1896: Dertig jaar kochten wij kanonnen en stuurden wij jongens naar vreemde scholen. Japan deed hetzelfde en veranderde ook zijn bestuur. Nu hebben zij onze vloot vernietigd. Een nieuw kanon op een oud schip blijft een oud schip.",
+  "q": "De ambtenaar oordeelt over de Zelfversterkingsbeweging. Leg uit wat die beweging wilde en leg uit welke kritiek de laatste zin van de bron bevat.",
+  "punten": 2,
+  "model": "De beweging wilde leger en bestuur versterken door westerse techniek en kennis over te nemen (1). De kritiek is dat alleen de techniek werd vernieuwd, terwijl het oude bestuur grotendeels hetzelfde bleef, waardoor China toch van Japan verloor (1)."
+ },
+ {
+  "ctx": "china",
+  "nr": 2,
+  "bron": "Pamflet van studenten in Peking, mei 1919: Onze havens zijn verkocht en in Parijs geeft men ons land aan een ander. De regering buigt. Weg met de verraders! Maar ook: weg met de boeken die ons leren te gehoorzamen. China heeft wetenschap nodig en burgers die durven spreken.",
+  "q": "De 4 Meibeweging had zowel een politiek als een cultureel doel. Leg beide doelen uit met een verwijzing naar de bron.",
+  "punten": 4,
+  "model": "Politiek: de studenten verzetten zich tegen buitenlandse invloed en een zwakke regering (1), wat blijkt uit de klacht over havens, over Parijs of over verraders (1). Cultureel: zij wilden de samenleving moderniseren en breken met confucianistische tradities (1), wat blijkt uit de afwijzing van boeken die gehoorzaamheid leren of de roep om wetenschap (1)."
+ },
+ {
+  "ctx": "china",
+  "nr": 2,
+  "bron": "Herinnering van een boer uit Noord-China over 1947, opgeschreven in 1951 voor een krant van de partij: De soldaten van Chiang namen ons graan en betaalden met papier dat de volgende dag niets waard was. Toen kwamen de soldaten van Mao. Zij veegden ons erf en gaven mijn vader een stuk grond. Sindsdien kennen wij geen honger.",
+  "q": "Geef op basis van de bron een verklaring voor de overwinning van de communisten. Leg daarna uit waarom deze bron toch niet zonder meer betrouwbaar is.",
+  "punten": 3,
+  "model": "De nationalisten verloren steun door inflatie en het afpakken van voedsel, terwijl de communisten aanhang kregen door boeren grond te geven (1). De bron is niet zonder meer betrouwbaar omdat zij in 1951 in een partijkrant verscheen (1), waardoor de boer mogelijk alleen positief over de communisten kon of mocht spreken (1)."
+ },
+ {
+  "ctx": "china",
+  "nr": 3,
+  "bron": "Verslag van een dorpsbestuurder aan zijn meerdere, herfst 1959: Onze commune heeft drie keer zoveel graan geoogst als vorig jaar. In de marge staat met potlood, in een ander handschrift: Wij oogstten minder dan de helft. Als ik dat schrijf, noemen ze mij een vijand. De karren halen morgen alles op.",
+  "q": "Leg met beide delen van de bron uit hoe de Grote Sprong Voorwaarts kon uitlopen op een hongersnood.",
+  "punten": 3,
+  "model": "Bestuurders gaven te hoge oogstcijfers door, zoals het officiële deel laat zien (1), omdat zij bang waren voor straf als zij de waarheid vertelden, wat blijkt uit de notitie (1). Daardoor eiste de staat te veel graan op, zodat er voor de boeren te weinig overbleef (1)."
+ },
+ {
+  "ctx": "china",
+  "nr": 3,
+  "bron": "Redactioneel uit een Chinese staatskrant, december 2001: Honderd jaar geleden legden vreemde mogendheden ons hun verdragen op. Vandaag zitten wij als gelijke aan tafel en tekenen wij uit vrije wil. Onder leiding van de partij heeft China zijn plaats teruggenomen.",
+  "q": "Leg uit naar welke gebeurtenis de krant verwijst met vandaag, en leg uit welke boodschap de krant met de vergelijking met honderd jaar geleden wil overbrengen.",
+  "punten": 3,
+  "model": "De krant verwijst naar de toetreding tot de Wereldhandelsorganisatie (1). De vergelijking verwijst naar de ongelijke verdragen, toen China weinig te zeggen had (1). De boodschap is dat China dankzij de communistische partij weer een gelijkwaardige grootmacht is, wat het gezag van de partij rechtvaardigt (1)."
+ },
+ {
+  "ctx": "duitsland",
+  "nr": 1,
+  "bron": "Brief van een Duitse winkelier, oktober 1932: In drie jaar heb ik zeven kanselierswisselingen of verkiezingen geteld, maar geen enkele klant erbij. Mijn zoon heeft geen werk. De heren in Berlijn praten. De ander belooft tenminste brood en een land om trots op te zijn. Ik weet niet of hij het waarmaakt, maar slechter kan het niet.",
+  "q": "De NSDAP groeide door zowel economische als politieke problemen. Leg beide oorzaken uit met een verwijzing naar de bron.",
+  "punten": 4,
+  "model": "Economisch: door de crisis na de beurskrach van 1929 was er grote werkloosheid en verlies van inkomsten (1), wat blijkt uit de werkloze zoon of het uitblijven van klanten (1). Politiek: de Weimarrepubliek was instabiel, waardoor mensen het vertrouwen in de democratie verloren (1), wat blijkt uit de vele wisselingen of de opmerking dat de heren alleen praten (1)."
+ },
+ {
+  "ctx": "duitsland",
+  "nr": 2,
+  "bron": "Brief van een vrouw uit West-Berlijn aan haar zus, januari 1949: Om de paar minuten dreunt er een vliegtuig over het huis. Vier jaar geleden doken wij dan de kelder in. Nu zwaaien de kinderen, want er zitten kolen en meel in. Ik had nooit gedacht dat ik nog eens blij zou zijn met Amerikanen in de lucht.",
+  "q": "Leg uit waarom deze vliegtuigen over West-Berlijn vlogen en leg met een verwijzing naar de bron uit hoe de Koude Oorlog de verhouding tussen West-Duitsers en Amerikanen veranderde.",
+  "punten": 3,
+  "model": "De Sovjet-Unie blokkeerde de toegangswegen naar West-Berlijn, daarom werd de stad via een luchtbrug bevoorraad (1). Door de Koude Oorlog veranderden de Amerikanen van vijand of bezetter in beschermer (1). Dat blijkt uit het verschil tussen schuilen in de kelder in 1945 en zwaaiende kinderen in 1949 (1)."
+ },
+ {
+  "ctx": "duitsland",
+  "nr": 2,
+  "bron": "Uit een schoolboek uit de DDR, 1955: Ons land is gebouwd door de mannen en vrouwen die tegen het fascisme vochten. In het westen zitten de oude heren weer achter hun bureau. Daarom heeft de jeugd van onze republiek niets te verwijten en alles te verdedigen.",
+  "q": "Leg uit welk beeld het schoolboek van de DDR en welk beeld het van de BRD geeft. Leg daarna uit welk belang de leiding van de DDR bij dit beeld had.",
+  "punten": 3,
+  "model": "De DDR wordt getoond als erfgenaam van het communistische verzet tegen de nazi's (1). De BRD wordt getoond als land waar oud-nazi's nog macht hebben (1). De leiding kon zo haar eigen gezag rechtvaardigen, of hoefde het aandeel van Oost-Duitsers in het nazisme niet te bespreken (1)."
+ },
+ {
+  "ctx": "duitsland",
+  "nr": 3,
+  "bron": "Dagboek van een student in Leipzig, 16 oktober 1989: In de avond zien wij op de zender uit het westen hoe vol de winkels daar zijn. Maandag liepen wij met tienduizenden over de ring. De soldaten stonden klaar en deden niets. Iemand zei: uit Moskou komt geen tank meer. Toen pas durfde ik te zingen.",
+  "q": "Voor de val van de Muur zijn zowel oorzaken binnen de DDR als een oorzaak buiten de DDR aan te wijzen. Leg een binnenlandse en een buitenlandse oorzaak uit, telkens met een verwijzing naar de bron.",
+  "punten": 4,
+  "model": "Binnenlands: de ontevredenheid over welvaart en vrijheid leidde tot een protestbeweging (1), wat blijkt uit de westerse televisiebeelden of de demonstratie met tienduizenden (1). Buitenlands: Gorbatsjov had de Brezjnevdoctrine losgelaten, zodat de Sovjet-Unie niet ingreep (1), wat blijkt uit de opmerking dat er uit Moskou geen tank meer komt (1)."
+ },
+ {
+  "ctx": "duitsland",
+  "nr": 3,
+  "bron": "Ingezonden brief in een West-Duitse krant, 1971: De bondskanselier knielt in Warschau en praat met de heren in Oost-Berlijn. Mijn boerderij ligt nu in Polen. Wie de grens erkent, geeft mijn dorp weg. Vrede is mooi, maar wie betaalt er voor?",
+  "q": "Leg uit bij welke politiek van Brandt deze kritiek hoort, tot welke groep de schrijver waarschijnlijk behoort en waarom Brandt deze politiek toch voerde.",
+  "punten": 3,
+  "model": "De kritiek gaat over de Ostpolitik (1). De schrijver hoort waarschijnlijk bij de Heimatvertriebene, want zijn boerderij ligt nu in Polen (1). Brandt wilde de betrekkingen met de DDR en Oost-Europa verbeteren, zodat de spanning afnam en contact tussen Duitsers mogelijk bleef (1)."
+ }
+]
