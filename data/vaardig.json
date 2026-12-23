@@ -2,7 +2,7 @@
  "vaardigheden": [
   {
    "naam": "Chronologie en periodisering",
-   "wat": "Je zet gebeurtenissen in de juiste volgorde en plaatst ze in een tijdvak of periode. Een indeling in periodes is door mensen bedacht: ze hangt af van de vraag die je stelt en van je standpunt. De indeling Oudheid, Middeleeuwen en Nieuwe Tijd past bijvoorbeeld vooral bij de westerse geschiedenis.",
+   "wat": "Je zet gebeurtenissen in de juiste volgorde en plaatst ze in een tijdvak en in een van de vijf periodes: Prehistorie (tijdvak 1), Oudheid (2), Middeleeuwen (3 en 4), Vroegmoderne Tijd (5, 6 en 7) en Moderne Tijd (8, 9 en 10). Zo'n indeling is door mensen bedacht en dus een interpretatie: ze hangt af van je vraag en je standpunt en past vooral bij de westerse geschiedenis.",
    "stappen": [
     "Zoek per gebeurtenis een houvast: jaartal, persoon of kenmerkend aspect.",
     "Bepaal eerst de vroegste en de laatste gebeurtenis.",
@@ -20,7 +20,7 @@
   },
   {
    "naam": "Oorzaak en gevolg",
-   "wat": "Je verklaart waarom iets gebeurde en wat eruit voortkwam. Oorzaken verschillen: een aanleiding is de laatste druppel, een structurele oorzaak werkt lang door en een incidentele is eenmalig. Let ook op direct of indirect, bedoeld of onbedoeld, en op politiek, economisch, sociaal of cultureel.",
+   "wat": "Je verklaart waarom iets gebeurde en wat eruit voortkwam. Oorzaken verschillen: een aanleiding is de laatste druppel, een structurele oorzaak werkt lang door en een incidentele is eenmalig. Let ook op direct of indirect, bedoeld of onbedoeld, en op politiek, economisch, sociaal of cultureel. Een gebeurtenis heeft bijna altijd meer oorzaken tegelijk. Welke oorzaak je het belangrijkst noemt, is een interpretatie.",
    "stappen": [
     "Onderstreep welk soort oorzaak of gevolg de vraag wil.",
     "Noem de oorzaak zo concreet mogelijk.",
@@ -39,7 +39,7 @@
   },
   {
    "naam": "Continuïteit en verandering",
-   "wat": "Je vergelijkt twee momenten en laat zien wat hetzelfde bleef en wat anders werd. Verandering kan snel gaan, zoals bij een revolutie, of langzaam. Vaak bestaan oud en nieuw naast elkaar in dezelfde tijd.",
+   "wat": "Je vergelijkt twee momenten en laat zien wat hetzelfde bleef en wat anders werd. Verandering kan snel gaan, zoals bij een revolutie, of langzaam. Vaak bestaan oud en nieuw naast elkaar in dezelfde tijd. Let op tempo, duur, schaal en intensiteit, en op het terrein: politiek-bestuurlijk, sociaaleconomisch of cultureel-mentaal. Elke tijd draagt ook sporen van vroeger in zich, tastbare zoals gebouwen en niet-tastbare zoals gewoontes.",
    "stappen": [
     "Schrijf de twee momenten op die je vergelijkt.",
     "Kies één punt van vergelijking, bijvoorbeeld kiesrecht.",
@@ -57,7 +57,7 @@
   },
   {
    "naam": "Betrouwbaarheid van bronnen",
-   "wat": "Je beoordeelt of je kunt geloven wat een bron zegt over een bepaald onderwerp. Dat hangt af van de maker, het doel, het publiek en de afstand in tijd en plaats. Een bron is nooit in het algemeen betrouwbaar, alleen voor een bepaalde vraag.",
+   "wat": "Je beoordeelt of je kunt geloven wat een bron zegt over een bepaald onderwerp. Dat hangt af van de maker, het doel, het publiek en de afstand in tijd en plaats. Een bron is nooit in het algemeen betrouwbaar, alleen voor een bepaalde vraag. Vraag je ook af hoe goed de maker op de hoogte kon zijn en wie de opdracht gaf.",
    "stappen": [
     "Lees waarvoor de bron betrouwbaar moet zijn.",
     "Bekijk maker, datum, soort bron, doel en publiek.",
@@ -95,7 +95,7 @@
   },
   {
    "naam": "Standplaatsgebondenheid",
-   "wat": "Iedereen kijkt naar de wereld vanuit een eigen plek: tijd, land, geloof, beroep en sociale positie kleuren wat je ziet en vindt. Dat geldt voor mensen uit het verleden, voor historici en ook voor jou. Standplaatsgebonden is niet hetzelfde als liegen.",
+   "wat": "Iedereen kijkt naar de wereld vanuit een eigen plek: tijd, land, geloof, beroep en sociale positie kleuren wat je ziet en vindt. Dat geldt voor mensen uit het verleden, voor historici en ook voor jou. Standplaatsgebonden is niet hetzelfde als liegen. Verklaar gedrag vanuit wat mensen toen en daar wisten en normaal vonden. Ook gender, karakter en toeval spelen mee.",
    "stappen": [
     "Zoek wie de maker is: tijd, plaats, groep en positie.",
     "Noem de opvatting die uit de bron blijkt.",
@@ -113,7 +113,7 @@
   },
   {
    "naam": "Feiten, meningen en interpretatie",
-   "wat": "Een feit kun je controleren, een mening is een oordeel van iemand. Een interpretatie zit ertussen: een historicus legt feiten uit en verbindt ze, met argumenten. Daarom kunnen twee historici met dezelfde feiten tot verschillende verklaringen komen.",
+   "wat": "Een feit kun je controleren, een mening is een oordeel van iemand. Een interpretatie zit ertussen: een historicus legt feiten uit en verbindt ze, met argumenten. Daarom kunnen twee historici met dezelfde feiten tot verschillende verklaringen komen. Let ook op vooroordelen en stereotypen. Een geschiedverhaal is dus altijd een constructie van het verleden, nooit het verleden zelf.",
    "stappen": [
     "Vraag je af: kan ik dit controleren met bronnen?",
     "Zoek woorden die een oordeel verraden, zoals terecht of helaas.",
@@ -131,7 +131,7 @@
   },
   {
    "naam": "Betekenis nu en waardeoordelen",
-   "wat": "Je legt uit wat het verleden betekent voor het heden: wat werkt nog door, wat herdenken we en waarom? Oordelen over vroeger hangen af van waarden, en die verschillen per tijd en groep. Je mag oordelen, als je argumenten geeft en laat zien welke waarde je gebruikt.",
+   "wat": "Je legt uit wat het verleden betekent voor het heden: wat werkt nog door, wat herdenken we en waarom? Oordelen over vroeger hangen af van waarden, en die verschillen per tijd en groep. Je mag oordelen, als je argumenten geeft en laat zien welke waarde je gebruikt. Beoordeel je het verleden zonder nadenken met waarden van nu, dan is dat anachronistisch.",
    "stappen": [
     "Noem de gebeurtenis en wat die in haar eigen tijd betekende.",
     "Leg uit welk spoor je nu nog ziet.",
@@ -146,6 +146,42 @@
     "q": "Leg uit welke waarde achter het oordeel van De Wit zit en waarom de afschaffing van de slavernij volgens haar nu nog betekenis heeft.",
     "punten": 2,
     "model": "De waarde is gelijkheid of rechtvaardigheid: zij wijst erop dat eigenaren wel geld kregen en vrijgemaakten niet (1 punt). Volgens haar heeft deze geschiedenis nu betekenis, omdat je haar moet kennen om gelijkheid serieus te nemen; daarom wordt zij jaarlijks herdacht (1 punt)."
+   }
+  },
+  {
+   "naam": "Vraagstelling en hypothese",
+   "wat": "Je bedenkt bij een bron een historische onderzoeksvraag en een hypothese: een voorlopig antwoord dat je met bronnen kunt toetsen. Daarna zoek je in de bronnen bewijs dat je hypothese steunt of juist tegenspreekt.",
+   "stappen": [
+    "Kijk waar de bron over gaat: wie, wat, waar en wanneer.",
+    "Maak een open vraag die met deze bron te onderzoeken is.",
+    "Formuleer de hypothese als bewering, niet als vraag.",
+    "Noem welke informatie uit de bron de hypothese steunt."
+   ],
+   "zin": "Mijn hypothese is dat ..., want in de bron staat dat ... en dat wijst op ...",
+   "fout": "De hypothese is een vraag of een mening, waardoor je haar niet met bronnen kunt toetsen.",
+   "oefening": {
+    "bron": "(fictief) Brief van textielarbeider Hendrik Bos uit Enschede aan zijn broer, 3 maart 1889: Sinds de nieuwe weefmachines er staan, werken er minder mannen op onze zaal. De baas neemt liever jonge meisjes aan, die krijgen minder loon. Zaterdag was er een bijeenkomst in de herberg. Wel tachtig man kwam luisteren naar een spreker over een vakbond.",
+    "q": "Formuleer op basis van deze bron een hypothese over het ontstaan van vakbonden en noem informatie uit de bron die haar steunt.",
+    "punten": 2,
+    "model": "Een goede hypothese is bijvoorbeeld: arbeiders werden lid van vakbonden doordat de industrialisatie hun werk en loon onzeker maakte (1). Dat wordt gesteund doordat Hendrik schrijft dat machines en goedkopere krachten mannen vervangen en dat er daarna veel mensen naar een spreker over een vakbond kwamen (1)."
+   }
+  },
+  {
+   "naam": "Begrippen in hun eigen tijd",
+   "wat": "Een begrip heeft een algemene (generieke) betekenis en een betekenis die hoort bij één tijd en plaats (uniek). Democratie, burgerschap, centralisatie, imperialisme en oorlog betekenden niet overal en altijd hetzelfde.",
+   "stappen": [
+    "Geef de algemene betekenis van het begrip.",
+    "Leg uit wat het in deze tijd en plaats precies inhield.",
+    "Noem het verschil met een andere tijd of met nu.",
+    "Gebruik een concreet voorbeeld als bewijs."
+   ],
+   "zin": "In het algemeen betekent ..., maar in ... hield het in dat ..., terwijl het in ... ging om ...",
+   "fout": "Je gebruikt de betekenis van nu voor vroeger, waardoor je uitleg anachronistisch wordt.",
+   "oefening": {
+    "bron": "",
+    "q": "Leg uit dat het begrip democratie in Athene in de vijfde eeuw v.Chr. deels iets anders betekende dan in Nederland na 1919.",
+    "punten": 2,
+    "model": "In Athene beslisten burgers zelf in de volksvergadering, maar vrouwen, slaafgemaakten en vreemdelingen telden niet mee (1). In Nederland na 1919 kiezen volwassen mannen en vrouwen vertegenwoordigers die namens hen beslissen, dus het is een vertegenwoordigende democratie met algemeen kiesrecht (1)."
    }
   }
  ]
