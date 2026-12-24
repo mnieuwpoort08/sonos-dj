@@ -25,9 +25,11 @@ input,select,textarea{font:16px/1.4 Figtree,sans-serif;min-height:44px;padding:1
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--d);color:#fff;display:flex;gap:4px;padding:6px max(5vw,16px);overflow-x:auto}
 nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;padding:10px 13px;border-radius:9px;min-height:44px}
-nav a[aria-current]{background:var(--sun);color:var(--d)}nav .bk{margin-left:auto}
+nav a[aria-current]{background:var(--sun);color:var(--d)}
+@media(max-width:700px){nav{position:fixed;top:auto;bottom:0;left:0;right:0;gap:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));overflow:visible;box-shadow:0 -2px 14px #0004}nav a{flex:1 1 0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.1;padding:8px 2px;min-height:48px}nav .l{display:none}body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html{scroll-padding-top:12px}.rz>svg{top:0}button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}}@media(min-width:701px){nav .s{display:none}}
+
 </style>
-<nav aria-label="Hoofdmenu"><a href="#overzicht">Tijdlijn</a><a href="#oefenen">Oefenen</a><a href="#proefexamen">Proefexamen</a><a href="#plan">Mijn plan</a><a href="#vaardigheden">Vaardigheden</a><a href="#zoeken">Zoeken</a></nav>
+<nav aria-label="Hoofdmenu"><a href="#overzicht">Tijdlijn</a><a href="#oefenen">Oefenen</a><a href="#proefexamen" aria-label="Proefexamen"><span class="l">Proefexamen</span><span class="s">Examen</span></a><a href="#plan" aria-label="Mijn plan"><span class="l">Mijn plan</span><span class="s">Plan</span></a><a href="#vaardigheden" aria-label="Vaardigheden"><span class="l">Vaardigheden</span><span class="s">Skills</span></a><a href="#zoeken">Zoeken</a></nav>
 <style>
 .pan{overflow-x:auto;background:var(--d)}.map{min-width:1240px;position:relative}
 .tvs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
